@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T01:06:07.419Z",
+ "updatedAt": "2026-11-28T15:03:36.800Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -142,24 +142,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "formula-1-qatar-grand-prix-2026-arabic",
-     "title": "Formula 1: Qatar Grand Prix 2026",
-     "rating": "18TC",
-     "language": "Arabic",
-     "releaseDate": "2026-11-29",
-     "url": "https://kwt.voxcinemas.com/movies/formula-1-qatar-grand-prix-2026-arabic",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "violent-night-2",
-     "title": "Violent Night 2",
-     "rating": "18TC",
-     "language": "English",
-     "releaseDate": "2026-12-03",
-     "url": "https://kwt.voxcinemas.com/movies/violent-night-2",
-     "status": "coming_soon"
-    },
-    {
      "slug": "monster-mia",
      "title": "Monster Mia",
      "rating": "18TC",
@@ -184,15 +166,6 @@
      "language": "English",
      "releaseDate": "2026-12-03",
      "url": "https://kwt.voxcinemas.com/movies/spider-man-brand-new-brand-new-day",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "formula-1-abu-dhabi-grand-prix-2026-arabic",
-     "title": "Formula 1: Abu Dhabi Grand Prix 2026",
-     "rating": "18TC",
-     "language": "Arabic",
-     "releaseDate": "2026-12-06",
-     "url": "https://kwt.voxcinemas.com/movies/formula-1-abu-dhabi-grand-prix-2026-arabic",
      "status": "coming_soon"
     },
     {
@@ -868,12 +841,30 @@
      "status": "coming_soon"
     },
     {
+     "slug": "eetha-hindi",
+     "title": "Eetha",
+     "rating": "",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/eetha-hindi",
+     "status": "coming_soon"
+    },
+    {
      "slug": "mayan-chapter-1-malayalam",
      "title": "Mayan - Chapter 1",
      "rating": "",
      "language": "Malayalam",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/mayan-chapter-1-malayalam",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "cosmic-samson-malayalam",
+     "title": "Cosmic Samson",
+     "rating": "",
+     "language": "Malayalam",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/cosmic-samson-malayalam",
      "status": "coming_soon"
     },
     {
@@ -892,6 +883,24 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/werwulf-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "above-the-below-english",
+     "title": "Above the Below",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/above-the-below-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "jumbo-english",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/jumbo-english",
      "status": "coming_soon"
     },
     {
@@ -937,15 +946,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/shed-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "eetha-hindi",
-     "title": "Eetha",
-     "rating": "",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/eetha-hindi",
      "status": "coming_soon"
     },
     {
@@ -1278,12 +1278,30 @@
      "status": "coming_soon"
     },
     {
+     "slug": "eetha-hindi",
+     "title": "Eetha",
+     "rating": "",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/eetha-hindi",
+     "status": "coming_soon"
+    },
+    {
      "slug": "mayan-chapter-1-malayalam",
      "title": "Mayan - Chapter 1",
      "rating": "",
      "language": "Malayalam",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/mayan-chapter-1-malayalam",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "cosmic-samson-malayalam",
+     "title": "Cosmic Samson",
+     "rating": "",
+     "language": "Malayalam",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/cosmic-samson-malayalam",
      "status": "coming_soon"
     },
     {
@@ -1302,6 +1320,24 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/werwulf-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "above-the-below-english",
+     "title": "Above the Below",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/above-the-below-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "jumbo-english",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/jumbo-english",
      "status": "coming_soon"
     },
     {
@@ -1347,15 +1383,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/shed-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "eetha-hindi",
-     "title": "Eetha",
-     "rating": "",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/eetha-hindi",
      "status": "coming_soon"
     },
     {
@@ -1472,21 +1499,21 @@
    "name": "Cinescape 360",
    "films": [
     {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095318/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102161",
+     "title": "Jahim Al-Abirin",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102161/",
      "status": "now_showing"
     },
     {
@@ -1508,39 +1535,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100835",
-     "title": "Laylat Bazet Khalis",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100835/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097394",
      "title": "Focker In-Law",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096575",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096575/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103102",
-     "title": "Yeh Prem Mol Liya",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103102/",
      "status": "now_showing"
     },
     {
@@ -1553,12 +1553,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099122",
-     "title": "Forgotten Island",
+     "slug": "2103227",
+     "title": "Scorpion",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099122/",
+     "url": "https://elcinema.com/en/work/2103227/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096575",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096575/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100835",
+     "title": "Laylat Bazet Khalis",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100835/",
      "status": "now_showing"
     },
     {
@@ -1568,6 +1586,33 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095318/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103102",
+     "title": "Yeh Prem Mol Liya",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103102/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099122",
+     "title": "Forgotten Island",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099122/",
      "status": "now_showing"
     },
     {
@@ -1589,30 +1634,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102161",
-     "title": "Jahim Al-Abirin",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102161/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2101989",
      "title": "Crypto",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2101989/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103227",
-     "title": "Scorpion",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103227/",
      "status": "now_showing"
     }
    ]
@@ -1712,42 +1739,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102161",
-     "title": "Jahim Al-Abirin",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102161/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103102",
-     "title": "Yeh Prem Mol Liya",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103102/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100835",
-     "title": "Laylat Bazet Khalis",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100835/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2095116",
      "title": "The Hunger Games: Sunrise on the Reaping",
      "rating": "",
@@ -1782,6 +1773,42 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2096575/",
      "status": "now_showing"
+    },
+    {
+     "slug": "2097394",
+     "title": "Focker In-Law",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097394/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102161",
+     "title": "Jahim Al-Abirin",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102161/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103102",
+     "title": "Yeh Prem Mol Liya",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103102/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100835",
+     "title": "Laylat Bazet Khalis",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100835/",
+     "status": "now_showing"
     }
    ]
   },
@@ -1798,6 +1825,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
@@ -1807,12 +1843,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
+     "slug": "2102161",
+     "title": "Jahim Al-Abirin",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095318/",
+     "url": "https://elcinema.com/en/work/2102161/",
      "status": "now_showing"
     },
     {
@@ -1822,6 +1858,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2097394/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
@@ -1840,24 +1885,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2096575/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102161",
-     "title": "Jahim Al-Abirin",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102161/",
      "status": "now_showing"
     },
     {
@@ -1916,21 +1943,30 @@
    "name": "Cinescape Assima",
    "films": [
     {
-     "slug": "2099109",
-     "title": "I Play Rocky",
+     "slug": "2100998",
+     "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099109/",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
-     "slug": "2099122",
-     "title": "Forgotten Island",
+     "slug": "2101989",
+     "title": "Crypto",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099122/",
+     "url": "https://elcinema.com/en/work/2101989/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -1952,30 +1988,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103227",
-     "title": "Scorpion",
+     "slug": "2099122",
+     "title": "Forgotten Island",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103227/",
+     "url": "https://elcinema.com/en/work/2099122/",
      "status": "now_showing"
     },
     {
-     "slug": "2100998",
-     "title": "Hadoota",
+     "slug": "2096575",
+     "title": "Paper Tiger",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
+     "url": "https://elcinema.com/en/work/2096575/",
      "status": "now_showing"
     },
     {
-     "slug": "2101989",
-     "title": "Crypto",
+     "slug": "2099109",
+     "title": "I Play Rocky",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101989/",
+     "url": "https://elcinema.com/en/work/2099109/",
      "status": "now_showing"
     },
     {
@@ -2015,12 +2051,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
+     "slug": "2103227",
+     "title": "Scorpion",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095116/",
+     "url": "https://elcinema.com/en/work/2103227/",
      "status": "now_showing"
     },
     {
@@ -2039,15 +2075,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099108/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096575",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096575/",
      "status": "now_showing"
     }
    ]
