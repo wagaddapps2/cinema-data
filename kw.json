@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T15:03:36.800Z",
+ "updatedAt": "2026-11-28T23:22:46.202Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -140,6 +140,33 @@
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/dune-part-three-preview-screening",
      "status": "now_showing"
+    },
+    {
+     "slug": "dune-part-two-re-release",
+     "title": "Dune: Part Two (Re-Release)",
+     "rating": "18TC",
+     "language": "English",
+     "releaseDate": "2026-12-02",
+     "url": "https://kwt.voxcinemas.com/movies/dune-part-two-re-release",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "violent-night-2",
+     "title": "Violent Night 2",
+     "rating": "18TC",
+     "language": "English",
+     "releaseDate": "2026-12-03",
+     "url": "https://kwt.voxcinemas.com/movies/violent-night-2",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "maserati-the-brothers",
+     "title": "Maserati: The Brothers",
+     "rating": "18TC",
+     "language": "English",
+     "releaseDate": "2026-12-03",
+     "url": "https://kwt.voxcinemas.com/movies/maserati-the-brothers",
+     "status": "coming_soon"
     },
     {
      "slug": "monster-mia",
