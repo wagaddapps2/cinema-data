@@ -1,19 +1,10 @@
 {
- "updatedAt": "2026-11-29T05:43:16.780Z",
+ "updatedAt": "2026-11-29T15:06:47.427Z",
  "territory": "SY",
  "cinemas": {
   "elcinema-sy": {
    "name": "Cinemas in Syria",
    "films": [
-    {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
     {
      "slug": "2102960",
      "title": "Clashing Through the Snow",
@@ -24,12 +15,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
+     "slug": "2099110",
+     "title": "Hexed",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2095116/",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -39,6 +30,15 @@
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2098722/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -57,6 +57,33 @@
      "language": "",
      "releaseDate": "2026-09-17",
      "url": "https://elcinema.com/en/work/2098173/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2029150",
+     "title": "Legends of Oz: Dorothy's Return",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-05-28",
+     "url": "https://elcinema.com/en/work/2029150/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2079991",
+     "title": "Elio",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2025-06-19",
+     "url": "https://elcinema.com/en/work/2079991/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2042564",
+     "title": "Dumbo",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2024-08-28",
+     "url": "https://elcinema.com/en/work/2042564/",
      "status": "now_showing"
     },
     {
