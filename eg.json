@@ -1,53 +1,53 @@
 {
- "updatedAt": "2026-11-29T15:06:28.928Z",
+ "updatedAt": "2026-11-29T23:43:34.232Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
     {
-     "slug": "2102837",
-     "title": "The Guest",
+     "slug": "2099841",
+     "title": "The Beloved",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-29",
-     "url": "https://elcinema.com/en/work/2102837/",
+     "releaseDate": "2026-11-30",
+     "url": "https://elcinema.com/en/work/2099841/",
      "status": "now_showing"
     },
     {
-     "slug": "2102836",
-     "title": "Black Money for White Nights",
+     "slug": "2102889",
+     "title": "Ashes and Diamonds",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-29",
-     "url": "https://elcinema.com/en/work/2102836/",
+     "releaseDate": "2026-11-30",
+     "url": "https://elcinema.com/en/work/2102889/",
      "status": "now_showing"
     },
     {
-     "slug": "2102872",
-     "title": "In Cod We Trust",
+     "slug": "2102871",
+     "title": "I See Buildings Fall Like Lightning",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-29",
-     "url": "https://elcinema.com/en/work/2102872/",
+     "releaseDate": "2026-11-30",
+     "url": "https://elcinema.com/en/work/2102871/",
      "status": "now_showing"
     },
     {
-     "slug": "2102838",
-     "title": "Too Many Beasts",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-29",
-     "url": "https://elcinema.com/en/work/2102838/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100951",
-     "title": "Minotaur",
+     "slug": "2102883",
+     "title": "Tristan Forever",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-27",
-     "url": "https://elcinema.com/en/work/2100951/",
+     "url": "https://elcinema.com/en/work/2102883/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102827",
+     "title": "Gabin",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-27",
+     "url": "https://elcinema.com/en/work/2102827/",
      "status": "now_showing"
     },
     {
@@ -69,15 +69,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101718",
-     "title": "You Can See Everything",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097394",
      "title": "Focker In-Law",
      "rating": "",
@@ -87,12 +78,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097637",
-     "title": "Sophia",
+     "slug": "2101718",
+     "title": "You Can See Everything",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097637/",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2101718/",
      "status": "now_showing"
     },
     {
@@ -105,12 +96,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099109",
-     "title": "I Play Rocky",
+     "slug": "2097637",
+     "title": "Sophia",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2099109/",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2097637/",
      "status": "now_showing"
     },
     {
@@ -120,6 +111,15 @@
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099109",
+     "title": "I Play Rocky",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2099109/",
      "status": "now_showing"
     },
     {
@@ -150,15 +150,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099777",
-     "title": "How to Rob a Bank",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099777/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099108",
      "title": "Ebenezer",
      "rating": "",
@@ -168,12 +159,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099777",
+     "title": "How to Rob a Bank",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2099777/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-11",
      "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-05",
+     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
@@ -192,15 +201,6 @@
      "language": "",
      "releaseDate": "2026-11-05",
      "url": "https://elcinema.com/en/work/2102069/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
@@ -228,6 +228,15 @@
      "language": "",
      "releaseDate": "2026-10-21",
      "url": "https://elcinema.com/en/work/2099773/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100295",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-10-18",
+     "url": "https://elcinema.com/en/work/2100295/",
      "status": "now_showing"
     },
     {
