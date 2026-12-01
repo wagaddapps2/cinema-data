@@ -1,28 +1,10 @@
 {
- "updatedAt": "2026-11-30T06:18:35.995Z",
+ "updatedAt": "2026-12-01T01:07:23.170Z",
  "territory": "TN",
  "cinemas": {
   "elcinema-tn": {
    "name": "Cinemas in Tunisia",
    "films": [
-    {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-29",
-     "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096575",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2096575/",
-     "status": "now_showing"
-    },
     {
      "slug": "2100998",
      "title": "Hadoota",
@@ -33,31 +15,112 @@
      "status": "now_showing"
     },
     {
-     "slug": "2035196",
-     "title": "Shaun the Sheep Movie",
+     "slug": "2101794",
+     "title": "Dar El Eers",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-22",
-     "url": "https://elcinema.com/en/work/2035196/",
+     "releaseDate": "2026-09-18",
+     "url": "https://elcinema.com/en/work/2101794/",
      "status": "now_showing"
     },
     {
-     "slug": "2102439",
-     "title": "Bakma",
+     "slug": "2095523",
+     "title": "Maserati: The Brothers",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-10-22",
-     "url": "https://elcinema.com/en/work/2102439/",
-     "status": "now_showing"
+     "releaseDate": "2026-12-04",
+     "url": "https://elcinema.com/en/work/2095523/",
+     "status": "coming_soon"
     },
     {
-     "slug": "2102268",
-     "title": "Weekend",
+     "slug": "2096022",
+     "title": "Narnia: The Magician's Nephew",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-10-14",
-     "url": "https://elcinema.com/en/work/2102268/",
-     "status": "now_showing"
+     "releaseDate": "2027-02-12",
+     "url": "https://elcinema.com/en/work/2096022/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-18",
+     "url": "https://elcinema.com/en/work/2096404/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-17",
+     "url": "https://elcinema.com/en/work/2097036/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-11",
+     "url": "https://elcinema.com/en/work/2098162/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2098169",
+     "title": "Children of Blood and Bone",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-15",
+     "url": "https://elcinema.com/en/work/2098169/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2098170/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2099107",
+     "title": "Werwulf",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-25",
+     "url": "https://elcinema.com/en/work/2099107/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2099776",
+     "title": "Violent Night 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2099776/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2101516",
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2101516/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2102273",
+     "title": "Yugly",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102273/",
+     "status": "coming_soon"
     }
    ]
   }

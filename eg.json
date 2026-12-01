@@ -1,53 +1,44 @@
 {
- "updatedAt": "2026-11-30T06:18:22.209Z",
+ "updatedAt": "2026-12-01T01:07:09.422Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
     {
-     "slug": "2099841",
-     "title": "The Beloved",
+     "slug": "2102835",
+     "title": "Like a Fortress",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-30",
-     "url": "https://elcinema.com/en/work/2099841/",
+     "releaseDate": "2026-12-01",
+     "url": "https://elcinema.com/en/work/2102835/",
      "status": "now_showing"
     },
     {
-     "slug": "2102889",
-     "title": "Ashes and Diamonds",
+     "slug": "2102867",
+     "title": "The Loneliest Man in Town",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-30",
-     "url": "https://elcinema.com/en/work/2102889/",
+     "releaseDate": "2026-12-01",
+     "url": "https://elcinema.com/en/work/2102867/",
      "status": "now_showing"
     },
     {
-     "slug": "2102871",
-     "title": "I See Buildings Fall Like Lightning",
+     "slug": "2102865",
+     "title": "The Dreamed Adventure",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-30",
-     "url": "https://elcinema.com/en/work/2102871/",
+     "releaseDate": "2026-12-01",
+     "url": "https://elcinema.com/en/work/2102865/",
      "status": "now_showing"
     },
     {
-     "slug": "2102883",
-     "title": "Tristan Forever",
+     "slug": "2102927",
+     "title": "The Violinist",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-27",
-     "url": "https://elcinema.com/en/work/2102883/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102827",
-     "title": "Gabin",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-27",
-     "url": "https://elcinema.com/en/work/2102827/",
+     "url": "https://elcinema.com/en/work/2102927/",
      "status": "now_showing"
     },
     {
@@ -87,12 +78,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100835",
-     "title": "Laylat Bazet Khalis",
+     "slug": "2102839",
+     "title": "A Messy Tribute to Motherly Love",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2100835/",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2102839/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102874",
+     "title": "Heysel 85",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2102874/",
      "status": "now_showing"
     },
     {
@@ -102,6 +102,15 @@
      "language": "",
      "releaseDate": "2026-11-25",
      "url": "https://elcinema.com/en/work/2097637/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100835",
+     "title": "Laylat Bazet Khalis",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2100835/",
      "status": "now_showing"
     },
     {
@@ -123,6 +132,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2102527",
+     "title": "Belkis",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2102527/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099122",
      "title": "Forgotten Island",
      "rating": "",
@@ -141,12 +159,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102527",
-     "title": "Belkis",
+     "slug": "2099777",
+     "title": "How to Rob a Bank",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2102527/",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2099777/",
      "status": "now_showing"
     },
     {
@@ -159,15 +177,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099777",
-     "title": "How to Rob a Bank",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099777/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
@@ -177,12 +186,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
+     "slug": "2102069",
+     "title": "Üç Harfliler: Mühür",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2095318/",
+     "url": "https://elcinema.com/en/work/2102069/",
      "status": "now_showing"
     },
     {
@@ -195,12 +204,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102069",
-     "title": "Üç Harfliler: Mühür",
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2102069/",
+     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
@@ -228,15 +237,6 @@
      "language": "",
      "releaseDate": "2026-10-21",
      "url": "https://elcinema.com/en/work/2099773/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100295",
-     "title": "Fatherland",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-10-18",
-     "url": "https://elcinema.com/en/work/2100295/",
      "status": "now_showing"
     },
     {
@@ -520,7 +520,7 @@
     },
     {
      "slug": "2103110",
-     "title": "Nota de Voz / Voice Message",
+     "title": "Voice Message",
      "rating": "",
      "language": "",
      "releaseDate": null,

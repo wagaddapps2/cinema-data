@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T06:16:40.821Z",
+ "updatedAt": "2026-12-01T01:05:25.716Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -16,7 +16,7 @@
     {
      "slug": "the-hunger-games-sunrise-on-the-reaping",
      "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "R15",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/the-hunger-games-sunrise-on-the-reaping",
      "status": "now_showing"
@@ -24,7 +24,7 @@
     {
      "slug": "hexed",
      "title": "Hexed",
-     "rating": "PG",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/hexed",
      "status": "now_showing"
@@ -32,7 +32,7 @@
     {
      "slug": "focker-in-law",
      "title": "Focker In-Law",
-     "rating": "R18",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/focker-in-law",
      "status": "now_showing"
@@ -56,7 +56,7 @@
     {
      "slug": "the-cat-in-the-hat",
      "title": "The Cat In The Hat",
-     "rating": "PG",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/the-cat-in-the-hat",
      "status": "now_showing"
@@ -80,7 +80,7 @@
     {
      "slug": "dune-part-three",
      "title": "Dune: Part Three",
-     "rating": "R15",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/dune-part-three",
      "status": "now_showing"
@@ -104,7 +104,7 @@
     {
      "slug": "how-to-rob-a-bank",
      "title": "How to Rob a Bank",
-     "rating": "R15",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/how-to-rob-a-bank",
      "status": "now_showing"
@@ -134,6 +134,54 @@
      "status": "now_showing"
     },
     {
+     "slug": "dune-part-one-re-release",
+     "title": "Dune: Part One (Re-Release)",
+     "rating": "R15",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/dune-part-one-re-release",
+     "status": "now_showing"
+    },
+    {
+     "slug": "dune-part-two-re-release",
+     "title": "Dune: Part Two (Re-Release)",
+     "rating": "R15",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/dune-part-two-re-release",
+     "status": "now_showing"
+    },
+    {
+     "slug": "maserati-the-brothers",
+     "title": "Maserati: The Brothers",
+     "rating": "PG12",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/maserati-the-brothers",
+     "status": "now_showing"
+    },
+    {
+     "slug": "monster-mia",
+     "title": "Monster Mia",
+     "rating": "PG",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/monster-mia",
+     "status": "now_showing"
+    },
+    {
+     "slug": "spider-man-brand-new-brand-new-day",
+     "title": "Spider-Man: (Brand New) Brand New Day",
+     "rating": "PG12",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/spider-man-brand-new-brand-new-day",
+     "status": "now_showing"
+    },
+    {
+     "slug": "violent-night-2",
+     "title": "Violent Night 2",
+     "rating": "18TC",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/violent-night-2",
+     "status": "now_showing"
+    },
+    {
      "slug": "dune-part-three-preview-screening",
      "title": "Dune: Part Three -Preview Screening",
      "rating": "R15",
@@ -144,7 +192,7 @@
     {
      "slug": "dune-part-two-re-release",
      "title": "Dune: Part Two (Re-Release)",
-     "rating": "18TC",
+     "rating": "R15",
      "language": "English",
      "releaseDate": "2026-12-02",
      "url": "https://kwt.voxcinemas.com/movies/dune-part-two-re-release",
@@ -153,7 +201,7 @@
     {
      "slug": "violent-night-2",
      "title": "Violent Night 2",
-     "rating": "18TC",
+     "rating": "R18",
      "language": "English",
      "releaseDate": "2026-12-03",
      "url": "https://kwt.voxcinemas.com/movies/violent-night-2",
@@ -162,7 +210,7 @@
     {
      "slug": "maserati-the-brothers",
      "title": "Maserati: The Brothers",
-     "rating": "18TC",
+     "rating": "PG12",
      "language": "English",
      "releaseDate": "2026-12-03",
      "url": "https://kwt.voxcinemas.com/movies/maserati-the-brothers",
@@ -171,7 +219,7 @@
     {
      "slug": "monster-mia",
      "title": "Monster Mia",
-     "rating": "18TC",
+     "rating": "PG",
      "language": "English",
      "releaseDate": "2026-12-03",
      "url": "https://kwt.voxcinemas.com/movies/monster-mia",
@@ -180,7 +228,7 @@
     {
      "slug": "spider-man-brand-new-brand-new-day",
      "title": "Spider-Man: (Brand New) Brand New Day",
-     "rating": "18TC",
+     "rating": "PG12",
      "language": "English",
      "releaseDate": "2026-12-03",
      "url": "https://kwt.voxcinemas.com/movies/spider-man-brand-new-brand-new-day",
@@ -247,6 +295,15 @@
      "language": "English",
      "releaseDate": "2026-12-24",
      "url": "https://kwt.voxcinemas.com/movies/jumanji-open-world",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "athimanoharam-malayalam",
+     "title": "Athimanoharam",
+     "rating": "18TC",
+     "language": "Malayalam",
+     "releaseDate": "2026-12-24",
+     "url": "https://kwt.voxcinemas.com/movies/athimanoharam-malayalam",
      "status": "coming_soon"
     },
     {
@@ -769,30 +826,57 @@
      "status": "now_showing"
     },
     {
-     "slug": "spider-man-brand-new-brand-new-day-english",
-     "title": "Spider-Man : (Brand New) Brand New Day",
-     "rating": "PG12",
+     "slug": "grin-english",
+     "title": "Grin",
+     "rating": "",
      "language": "English",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/spider-man-brand-new-brand-new-day-english",
+     "url": "https://www.ozonecinema.com/movies/grin-english",
      "status": "coming_soon"
     },
     {
-     "slug": "maserati-the-brothers-english",
-     "title": "Maserati: The Brothers",
-     "rating": "PG12",
-     "language": "English",
+     "slug": "mayan-chapter-1-malayalam",
+     "title": "Mayan - Chapter 1",
+     "rating": "",
+     "language": "Malayalam",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/maserati-the-brothers-english",
+     "url": "https://www.ozonecinema.com/movies/mayan-chapter-1-malayalam",
      "status": "coming_soon"
     },
     {
      "slug": "hail-mary-malayalam",
      "title": "Hail Mary",
-     "rating": "",
+     "rating": "R15",
      "language": "Malayalam",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/hail-mary-malayalam",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "cosmic-samson-malayalam",
+     "title": "Cosmic Samson",
+     "rating": "",
+     "language": "Malayalam",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/cosmic-samson-malayalam",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "maatrubhumi-hindi",
+     "title": "Maatrubhumi",
+     "rating": "R15",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/maatrubhumi-hindi",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "eetha-hindi",
+     "title": "Eetha",
+     "rating": "",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/eetha-hindi",
      "status": "coming_soon"
     },
     {
@@ -814,66 +898,12 @@
      "status": "coming_soon"
     },
     {
-     "slug": "monster-mia-english",
-     "title": "Monster Mia",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/monster-mia-english",
-     "status": "coming_soon"
-    },
-    {
      "slug": "brave-cat-english",
      "title": "Brave Cat",
      "rating": "",
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/brave-cat-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "maatrubhumi-hindi",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/maatrubhumi-hindi",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "eetha-hindi",
-     "title": "Eetha",
-     "rating": "",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/eetha-hindi",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "mayan-chapter-1-malayalam",
-     "title": "Mayan - Chapter 1",
-     "rating": "",
-     "language": "Malayalam",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/mayan-chapter-1-malayalam",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "cosmic-samson-malayalam",
-     "title": "Cosmic Samson",
-     "rating": "",
-     "language": "Malayalam",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/cosmic-samson-malayalam",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "grin-english",
-     "title": "Grin",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/grin-english",
      "status": "coming_soon"
     },
     {
@@ -1089,12 +1119,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "spider-man-brand-new-brand-new-day-english",
+     "title": "Spider-Man : (Brand New) Brand New Day",
+     "rating": "PG12",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/spider-man-brand-new-brand-new-day-english",
+     "status": "now_showing"
+    },
+    {
      "slug": "violent-night-2-english",
      "title": "Violent Night 2",
      "rating": "R18",
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/violent-night-2-english",
+     "status": "now_showing"
+    },
+    {
+     "slug": "maserati-the-brothers-english",
+     "title": "Maserati: The Brothers",
+     "rating": "PG12",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/maserati-the-brothers-english",
+     "status": "now_showing"
+    },
+    {
+     "slug": "monster-mia-english",
+     "title": "Monster Mia",
+     "rating": "PG",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/monster-mia-english",
      "status": "now_showing"
     },
     {
@@ -1206,30 +1263,57 @@
      "status": "now_showing"
     },
     {
-     "slug": "spider-man-brand-new-brand-new-day-english",
-     "title": "Spider-Man : (Brand New) Brand New Day",
-     "rating": "PG12",
+     "slug": "grin-english",
+     "title": "Grin",
+     "rating": "",
      "language": "English",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/spider-man-brand-new-brand-new-day-english",
+     "url": "https://www.ozonecinema.com/movies/grin-english",
      "status": "coming_soon"
     },
     {
-     "slug": "maserati-the-brothers-english",
-     "title": "Maserati: The Brothers",
-     "rating": "PG12",
-     "language": "English",
+     "slug": "mayan-chapter-1-malayalam",
+     "title": "Mayan - Chapter 1",
+     "rating": "",
+     "language": "Malayalam",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/maserati-the-brothers-english",
+     "url": "https://www.ozonecinema.com/movies/mayan-chapter-1-malayalam",
      "status": "coming_soon"
     },
     {
      "slug": "hail-mary-malayalam",
      "title": "Hail Mary",
-     "rating": "",
+     "rating": "R15",
      "language": "Malayalam",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/hail-mary-malayalam",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "cosmic-samson-malayalam",
+     "title": "Cosmic Samson",
+     "rating": "",
+     "language": "Malayalam",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/cosmic-samson-malayalam",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "maatrubhumi-hindi",
+     "title": "Maatrubhumi",
+     "rating": "R15",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/maatrubhumi-hindi",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "eetha-hindi",
+     "title": "Eetha",
+     "rating": "",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/eetha-hindi",
      "status": "coming_soon"
     },
     {
@@ -1251,66 +1335,12 @@
      "status": "coming_soon"
     },
     {
-     "slug": "monster-mia-english",
-     "title": "Monster Mia",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/monster-mia-english",
-     "status": "coming_soon"
-    },
-    {
      "slug": "brave-cat-english",
      "title": "Brave Cat",
      "rating": "",
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/brave-cat-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "maatrubhumi-hindi",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/maatrubhumi-hindi",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "eetha-hindi",
-     "title": "Eetha",
-     "rating": "",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/eetha-hindi",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "mayan-chapter-1-malayalam",
-     "title": "Mayan - Chapter 1",
-     "rating": "",
-     "language": "Malayalam",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/mayan-chapter-1-malayalam",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "cosmic-samson-malayalam",
-     "title": "Cosmic Samson",
-     "rating": "",
-     "language": "Malayalam",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/cosmic-samson-malayalam",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "grin-english",
-     "title": "Grin",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/grin-english",
      "status": "coming_soon"
     },
     {
@@ -1544,21 +1574,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103227",
-     "title": "Scorpion",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103227/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099109",
      "title": "I Play Rocky",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099109/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103227",
+     "title": "Scorpion",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103227/",
      "status": "now_showing"
     },
     {
@@ -1673,15 +1703,6 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
-    },
-    {
-     "slug": "2100835",
-     "title": "Laylat Bazet Khalis",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100835/",
-     "status": "now_showing"
     }
    ]
   },
@@ -1689,12 +1710,12 @@
    "name": "Cinescape Ajial",
    "films": [
     {
-     "slug": "2103618",
-     "title": "Prempaatta",
+     "slug": "2100998",
+     "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103618/",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -1722,6 +1743,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103102/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103618",
+     "title": "Prempaatta",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103618/",
      "status": "now_showing"
     }
    ]
@@ -2083,6 +2113,60 @@
    "name": "SKY Cinemas Salmiya",
    "films": [
     {
+     "slug": "violent-night-2/9999001571",
+     "title": "VIOLENT NIGHT 2",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/violent-night-2/9999001571",
+     "status": "now_showing"
+    },
+    {
+     "slug": "spider-man-(brand-new)-brand-new-day/9999001570",
+     "title": "SPIDER MAN: (BRAND NEW) BRAND NEW DAY",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/spider-man-(brand-new)-brand-new-day/9999001570",
+     "status": "now_showing"
+    },
+    {
+     "slug": "maserati-the-brothers/9999001569",
+     "title": "MASERATI: THE BROTHERS",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/maserati-the-brothers/9999001569",
+     "status": "now_showing"
+    },
+    {
+     "slug": "dune/9999001567",
+     "title": "DUNE",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/dune/9999001567",
+     "status": "now_showing"
+    },
+    {
+     "slug": "dune-part-two/9999001566",
+     "title": "DUNE: PART TWO",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/dune-part-two/9999001566",
+     "status": "now_showing"
+    },
+    {
+     "slug": "monster-mia/9999001565",
+     "title": "MONSTER MIA",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/monster-mia/9999001565",
+     "status": "now_showing"
+    },
+    {
      "slug": "focker-in-law/9999001564",
      "title": "FOCKER IN LAW",
      "rating": "",
@@ -2162,6 +2246,15 @@
      "releaseDate": null,
      "url": "https://www.skycinemaskw.com/movie-information/hadoota-(egyptian)-arabic/9999001551",
      "status": "now_showing"
+    },
+    {
+     "slug": "grin/9999001568",
+     "title": "GRIN",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/grin/9999001568",
+     "status": "coming_soon"
     },
     {
      "slug": "avengers-doomsday/9999001436",
