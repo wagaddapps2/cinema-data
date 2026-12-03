@@ -1,10 +1,28 @@
 {
- "updatedAt": "2026-12-02T01:16:51.868Z",
+ "updatedAt": "2026-12-03T06:18:37.453Z",
  "territory": "MA",
  "cinemas": {
   "elcinema-ma": {
    "name": "Cinemas in Morocco",
    "films": [
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-02",
+     "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103852",
+     "title": "Cagoule",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-23",
+     "url": "https://elcinema.com/en/work/2103852/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103226",
      "title": "Bent Lefchouch",
@@ -13,24 +31,6 @@
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2103226/",
      "status": "now_showing"
-    },
-    {
-     "slug": "2103624",
-     "title": "Aya and Hady",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-10-28",
-     "url": "https://elcinema.com/en/work/2103624/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095523",
-     "title": "Maserati: The Brothers",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2095523/",
-     "status": "coming_soon"
     },
     {
      "slug": "2096022",
@@ -96,15 +96,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2099776",
-     "title": "Violent Night 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2099776/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2101516",
      "title": "The Further Mis-Adventures of Cliff Booth",
      "rating": "",
@@ -120,6 +111,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2102273/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2103794",
+     "title": "Your Friend Is a Good One 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-06",
+     "url": "https://elcinema.com/en/work/2103794/",
      "status": "coming_soon"
     }
    ]

@@ -1,10 +1,28 @@
 {
- "updatedAt": "2026-12-02T01:16:47.196Z",
+ "updatedAt": "2026-12-03T06:18:33.197Z",
  "territory": "LB",
  "cinemas": {
   "elcinema-lb": {
    "name": "Cinemas in Lebanon",
    "films": [
+    {
+     "slug": "2099776",
+     "title": "Violent Night 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2099776/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095523",
+     "title": "Maserati: The Brothers",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2095523/",
+     "status": "now_showing"
+    },
     {
      "slug": "2097394",
      "title": "Focker In-Law",
@@ -12,33 +30,6 @@
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101718",
-     "title": "You Can See Everything",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103227",
-     "title": "Scorpion",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103227/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096575",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2096575/",
      "status": "now_showing"
     },
     {
@@ -96,24 +87,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099108/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097360",
-     "title": "The Mongoose",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2097360/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2098161",
      "title": "Les Miserables",
      "rating": "",
@@ -150,12 +123,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095519",
-     "title": "Other Mommy",
+     "slug": "2095765",
+     "title": "Spider-Man: Brand New Day - Extended Footage",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-10-08",
-     "url": "https://elcinema.com/en/work/2095519/",
+     "releaseDate": "2026-07-30",
+     "url": "https://elcinema.com/en/work/2095765/",
      "status": "now_showing"
     },
     {
@@ -231,6 +204,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2097666",
+     "title": "The Beekeeper 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-15",
+     "url": "https://elcinema.com/en/work/2097666/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2098162",
      "title": "Jumanji: Open World",
      "rating": "",
@@ -285,12 +267,39 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2102215",
+     "title": "The Exorcist: Martyrs",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-03-11",
+     "url": "https://elcinema.com/en/work/2102215/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2102880",
      "title": "Sohor Ghali",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2102880/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2103829",
+     "title": "Double Oh 7",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103829/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2103848",
+     "title": "Six to Six",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103848/",
      "status": "coming_soon"
     }
    ]

@@ -1,10 +1,55 @@
 {
- "updatedAt": "2026-12-02T01:16:35.784Z",
+ "updatedAt": "2026-12-03T06:18:15.742Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
+    {
+     "slug": "2099776",
+     "title": "Violent Night 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2099776/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102888",
+     "title": "Man of Marble",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2102888/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095523",
+     "title": "Maserati: The Brothers",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2095523/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102828",
+     "title": "Goodbye Cruel World",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2102828/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102647",
+     "title": "Everytime",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2102647/",
+     "status": "now_showing"
+    },
     {
      "slug": "2102830",
      "title": "What Belongs to Others",
@@ -15,66 +60,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101361",
-     "title": "Gentle Monster",
+     "slug": "2099841",
+     "title": "The Beloved",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-02",
-     "url": "https://elcinema.com/en/work/2101361/",
+     "releaseDate": "2026-11-30",
+     "url": "https://elcinema.com/en/work/2099841/",
      "status": "now_showing"
     },
     {
-     "slug": "2102879",
-     "title": "Small Talk",
+     "slug": "2102836",
+     "title": "Black Money for White Nights",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-28",
-     "url": "https://elcinema.com/en/work/2102879/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102844",
-     "title": "Zejtune",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-28",
-     "url": "https://elcinema.com/en/work/2102844/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102841",
-     "title": "A Day in the Life of Jo: Chapter Phaedra",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-28",
-     "url": "https://elcinema.com/en/work/2102841/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100951",
-     "title": "Minotaur",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-27",
-     "url": "https://elcinema.com/en/work/2100951/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096575",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2096575/",
+     "releaseDate": "2026-11-29",
+     "url": "https://elcinema.com/en/work/2102836/",
      "status": "now_showing"
     },
     {
@@ -84,6 +84,15 @@
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2097394/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -97,38 +106,11 @@
     },
     {
      "slug": "2100835",
-     "title": "Laylat Bazet Khalis",
+     "title": "Lela Bazit Khalis",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-25",
      "url": "https://elcinema.com/en/work/2100835/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097637",
-     "title": "Sophia",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097637/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102527",
-     "title": "Belkis",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2102527/",
      "status": "now_showing"
     },
     {
@@ -138,6 +120,15 @@
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2101989/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -159,12 +150,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099777",
-     "title": "How to Rob a Bank",
+     "slug": "2102527",
+     "title": "Belkis",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099777/",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2102527/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102161",
+     "title": "Jahim Al-Abirin",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-13",
+     "url": "https://elcinema.com/en/work/2102161/",
      "status": "now_showing"
     },
     {
@@ -177,21 +177,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099777",
+     "title": "How to Rob a Bank",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2099777/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-11",
      "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102069",
-     "title": "Üç Harfliler: Mühür",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2102069/",
      "status": "now_showing"
     },
     {
@@ -204,12 +204,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098323",
-     "title": "Godzilla Minus Zero",
+     "slug": "2102069",
+     "title": "Üç Harfliler: Mühür",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2098323/",
+     "url": "https://elcinema.com/en/work/2102069/",
      "status": "now_showing"
     },
     {
@@ -267,15 +267,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098173",
-     "title": "Resident Evil",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-09-17",
-     "url": "https://elcinema.com/en/work/2098173/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2098547",
      "title": "Mahmoud El Tany",
      "rating": "",
@@ -286,7 +277,7 @@
     },
     {
      "slug": "2095765",
-     "title": "Spider-Man: Brand New Day",
+     "title": "Spider-Man: Brand New Day - Extended Footage",
      "rating": "",
      "language": "",
      "releaseDate": "2026-07-30",
@@ -300,15 +291,6 @@
      "language": "",
      "releaseDate": "2026-07-22",
      "url": "https://elcinema.com/en/work/2098609/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095329",
-     "title": "The Odyssey",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-07-16",
-     "url": "https://elcinema.com/en/work/2095329/",
      "status": "now_showing"
     },
     {
@@ -330,21 +312,30 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2079268",
+     "title": "Lords of War",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-22",
+     "url": "https://elcinema.com/en/work/2079268/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2095119",
+     "title": "Day Drinker",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-03-25",
+     "url": "https://elcinema.com/en/work/2095119/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2095520",
      "title": "Remain",
      "rating": "",
      "language": "",
      "releaseDate": "2027-02-04",
      "url": "https://elcinema.com/en/work/2095520/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2095523",
-     "title": "Maserati: The Brothers",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2095523/",
      "status": "coming_soon"
     },
     {
@@ -366,6 +357,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2096705",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096705/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2096915",
      "title": "Chickenhare and the Secret of the Groundhog",
      "rating": "",
@@ -381,6 +381,24 @@
      "language": "",
      "releaseDate": "2026-12-17",
      "url": "https://elcinema.com/en/work/2097036/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2097507",
+     "title": "Artificial",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097507/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2097666",
+     "title": "The Beekeeper 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-15",
+     "url": "https://elcinema.com/en/work/2097666/",
      "status": "coming_soon"
     },
     {
@@ -438,12 +456,30 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2099951",
+     "title": "Pendulum",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-01",
+     "url": "https://elcinema.com/en/work/2099951/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2099962",
      "title": "Above the Below",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-03",
+     "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099962/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2100060",
+     "title": "Bunker",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100060/",
      "status": "coming_soon"
     },
     {
@@ -483,21 +519,30 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2101650",
-     "title": "Monster Mia",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101650/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2102003",
      "title": "A Mouse Hunt for Christmas",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2102003/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2102020",
+     "title": "The Rescue",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-29",
+     "url": "https://elcinema.com/en/work/2102020/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2102318",
+     "title": "River",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102318/",
      "status": "coming_soon"
     },
     {
