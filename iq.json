@@ -1,28 +1,10 @@
 {
- "updatedAt": "2026-12-03T06:18:36.956Z",
+ "updatedAt": "2026-12-04T07:33:35.586Z",
  "territory": "IQ",
  "cinemas": {
   "elcinema-iq": {
    "name": "Cinemas in Iraq",
    "films": [
-    {
-     "slug": "2103026",
-     "title": "Blocked",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103026/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101650",
-     "title": "Monster Mia",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2101650/",
-     "status": "now_showing"
-    },
     {
      "slug": "2099776",
      "title": "Violent Night 2",
@@ -30,6 +12,15 @@
      "language": "",
      "releaseDate": "2026-12-03",
      "url": "https://elcinema.com/en/work/2099776/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103026",
+     "title": "Blocked",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103026/",
      "status": "now_showing"
     },
     {
@@ -42,6 +33,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2101650",
+     "title": "Monster Mia",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2101650/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097637",
      "title": "Sophia",
      "rating": "",
@@ -51,12 +51,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103227",
-     "title": "Scorpion",
+     "slug": "2100835",
+     "title": "Lela Bazit Khalis",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103227/",
+     "url": "https://elcinema.com/en/work/2100835/",
      "status": "now_showing"
     },
     {
@@ -69,12 +69,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100835",
-     "title": "Lela Bazit Khalis",
+     "slug": "2103227",
+     "title": "Scorpion",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2100835/",
+     "url": "https://elcinema.com/en/work/2103227/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102161",
+     "title": "Jahim Al-Abirin",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2102161/",
      "status": "now_showing"
     },
     {
@@ -111,6 +120,15 @@
      "language": "",
      "releaseDate": "2026-11-18",
      "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099109",
+     "title": "I Play Rocky",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2099109/",
      "status": "now_showing"
     },
     {
@@ -168,6 +186,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2101544",
+     "title": "Grandma's House",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-08-27",
+     "url": "https://elcinema.com/en/work/2101544/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2095765",
      "title": "Spider-Man: Brand New Day - Extended Footage",
      "rating": "",
@@ -201,15 +228,6 @@
      "language": "",
      "releaseDate": "2027-02-12",
      "url": "https://elcinema.com/en/work/2096022/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-18",
-     "url": "https://elcinema.com/en/work/2096404/",
      "status": "coming_soon"
     },
     {

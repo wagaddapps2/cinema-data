@@ -1,10 +1,55 @@
 {
- "updatedAt": "2026-12-03T06:18:30.504Z",
+ "updatedAt": "2026-12-04T07:33:32.948Z",
  "territory": "OM",
  "cinemas": {
   "elcinema-om": {
    "name": "Cinemas in Oman",
    "films": [
+    {
+     "slug": "2103105",
+     "title": "Many Many Happy Returns",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-04",
+     "url": "https://elcinema.com/en/work/2103105/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103104",
+     "title": "Train",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-04",
+     "url": "https://elcinema.com/en/work/2103104/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103107",
+     "title": "Hello Kadhal",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-04",
+     "url": "https://elcinema.com/en/work/2103107/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103106",
+     "title": "Eetha",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-04",
+     "url": "https://elcinema.com/en/work/2103106/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103836",
+     "title": "Vrushakarma",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-04",
+     "url": "https://elcinema.com/en/work/2103836/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103103",
      "title": "Mayan - Chapter 1",
@@ -69,12 +114,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2096575",
-     "title": "Paper Tiger",
+     "slug": "2103599",
+     "title": "Grin",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2096575/",
+     "url": "https://elcinema.com/en/work/2103599/",
      "status": "now_showing"
     },
     {
@@ -96,12 +141,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099110",
-     "title": "Hexed",
+     "slug": "2096575",
+     "title": "Paper Tiger",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2099110/",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2096575/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102161",
+     "title": "Jahim Al-Abirin",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2102161/",
      "status": "now_showing"
     },
     {
@@ -114,21 +168,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103092",
      "title": "O.M: Operation Mole",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2103092/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -141,12 +195,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100998",
-     "title": "Hadoota",
+     "slug": "2099122",
+     "title": "Forgotten Island",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-11",
-     "url": "https://elcinema.com/en/work/2100998/",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2099122/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -156,6 +219,15 @@
      "language": "",
      "releaseDate": "2026-11-11",
      "url": "https://elcinema.com/en/work/2099108/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-11",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -255,15 +327,6 @@
      "language": "",
      "releaseDate": "2027-02-12",
      "url": "https://elcinema.com/en/work/2096022/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-18",
-     "url": "https://elcinema.com/en/work/2096404/",
      "status": "coming_soon"
     },
     {
@@ -510,33 +573,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2103105",
-     "title": "Many Many Happy Returns",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103105/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103106",
-     "title": "Eetha",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2103106/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103107",
-     "title": "Hello Kadhal",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2103107/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2103108",
      "title": "Mr Bhaarath",
      "rating": "",
@@ -597,24 +633,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103637/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103836",
-     "title": "Vrushakarma",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2103836/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103839",
-     "title": "Alias Rukmini",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103839/",
      "status": "coming_soon"
     },
     {
