@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-04T20:21:24.432Z",
+ "updatedAt": "2026-12-05T06:05:57.069Z",
  "territory": "TN",
  "cinemas": {
   "elcinema-tn": {
    "name": "Cinemas in Tunisia",
    "films": [
+    {
+     "slug": "2103794",
+     "title": "Your Friend Is a Good One 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-06",
+     "url": "https://elcinema.com/en/work/2103794/",
+     "status": "now_showing"
+    },
     {
      "slug": "2100998",
      "title": "Hadoota",
@@ -13,105 +22,6 @@
      "releaseDate": "2026-11-25",
      "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
-    },
-    {
-     "slug": "2102269",
-     "title": "Fana Mahat Bash Tethat",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-10-14",
-     "url": "https://elcinema.com/en/work/2102269/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101794",
-     "title": "Dar El Eers",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-09-23",
-     "url": "https://elcinema.com/en/work/2101794/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096022",
-     "title": "Narnia: The Magician's Nephew",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-02-12",
-     "url": "https://elcinema.com/en/work/2096022/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-17",
-     "url": "https://elcinema.com/en/work/2097036/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-11",
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2098169",
-     "title": "Children of Blood and Bone",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-01-15",
-     "url": "https://elcinema.com/en/work/2098169/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098170/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099107",
-     "title": "Werwulf",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-25",
-     "url": "https://elcinema.com/en/work/2099107/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2101516",
-     "title": "The Further Mis-Adventures of Cliff Booth",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101516/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2102273",
-     "title": "Yugly",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102273/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103794",
-     "title": "Your Friend Is a Good One 3",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-06",
-     "url": "https://elcinema.com/en/work/2103794/",
-     "status": "coming_soon"
     }
    ]
   }
