@@ -1,46 +1,10 @@
 {
- "updatedAt": "2026-12-06T15:17:27.258Z",
+ "updatedAt": "2026-12-06T23:57:26.665Z",
  "territory": "SA",
  "cinemas": {
   "elcinema-sa": {
    "name": "Cinemas in Saudi Arabia",
    "films": [
-    {
-     "slug": "2099761",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2099761/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103107",
-     "title": "Hello Kadhal",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103107/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101650",
-     "title": "Monster Mia",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2101650/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103103",
-     "title": "Mayan - Chapter 1",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103103/",
-     "status": "now_showing"
-    },
     {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
@@ -48,15 +12,6 @@
      "language": "",
      "releaseDate": "2026-12-03",
      "url": "https://elcinema.com/en/work/2103288/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103104",
-     "title": "Train",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103104/",
      "status": "now_showing"
     },
     {
@@ -69,12 +24,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2046784",
-     "title": "The Killing of a Sacred Deer",
+     "slug": "2099761",
+     "title": "Maatrubhumi",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2046784/",
+     "url": "https://elcinema.com/en/work/2099761/",
      "status": "now_showing"
     },
     {
@@ -84,6 +39,51 @@
      "language": "",
      "releaseDate": "2026-12-03",
      "url": "https://elcinema.com/en/work/2103106/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103104",
+     "title": "Train",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103104/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103103",
+     "title": "Mayan - Chapter 1",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103103/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101650",
+     "title": "Monster Mia",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2101650/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2046784",
+     "title": "The Killing of a Sacred Deer",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2046784/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103107",
+     "title": "Hello Kadhal",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103107/",
      "status": "now_showing"
     },
     {
@@ -105,15 +105,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103227",
-     "title": "Scorpion",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103227/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103232",
      "title": "Hail Mary",
      "rating": "",
@@ -123,12 +114,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103227",
+     "title": "Scorpion",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2103227/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2100658",
      "title": "Fjord",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2100658/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103599",
+     "title": "Grin",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2103599/",
      "status": "now_showing"
     },
     {
@@ -150,30 +159,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100835",
-     "title": "Lela Bazit Khalis",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2100835/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103599",
-     "title": "Grin",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2103599/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-25",
      "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100835",
+     "title": "Lela Bazit Khalis",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2100835/",
      "status": "now_showing"
     },
     {
@@ -186,21 +186,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103092",
-     "title": "O.M: Operation Mole",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2103092/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2054821",
      "title": "At Eternity's Gate",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2054821/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103092",
+     "title": "O.M: Operation Mole",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2103092/",
      "status": "now_showing"
     },
     {
@@ -213,30 +213,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2101989",
      "title": "Crypto",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-18",
      "url": "https://elcinema.com/en/work/2101989/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098160",
-     "title": "Ghost Soldier",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2098160/",
      "status": "now_showing"
     },
     {
@@ -249,12 +240,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101718",
-     "title": "You Can See Everything",
+     "slug": "2098160",
+     "title": "Ghost Soldier",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2101718/",
+     "url": "https://elcinema.com/en/work/2098160/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -273,15 +273,6 @@
      "language": "",
      "releaseDate": "2026-11-10",
      "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102708",
-     "title": "Supremes",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2102708/",
      "status": "now_showing"
     },
     {
@@ -327,6 +318,15 @@
      "language": "",
      "releaseDate": "2026-10-21",
      "url": "https://elcinema.com/en/work/2098155/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2093501",
+     "title": "Klara and the Sun",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-10-21",
+     "url": "https://elcinema.com/en/work/2093501/",
      "status": "now_showing"
     },
     {

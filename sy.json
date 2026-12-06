@@ -1,19 +1,10 @@
 {
- "updatedAt": "2026-12-06T15:17:34.165Z",
+ "updatedAt": "2026-12-06T23:57:31.324Z",
  "territory": "SY",
  "cinemas": {
   "elcinema-sy": {
    "name": "Cinemas in Syria",
    "films": [
-    {
-     "slug": "2103862",
-     "title": "Center Stage for Murder",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103862/",
-     "status": "now_showing"
-    },
     {
      "slug": "2098155",
      "title": "Clayface",
@@ -21,6 +12,15 @@
      "language": "",
      "releaseDate": "2026-12-03",
      "url": "https://elcinema.com/en/work/2098155/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103862",
+     "title": "Center Stage for Murder",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103862/",
      "status": "now_showing"
     },
     {
@@ -60,24 +60,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2041334",
-     "title": "Mortadelo and Filemon: Mission Implausible",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-02",
-     "url": "https://elcinema.com/en/work/2041334/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102683",
-     "title": "Marco",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-02",
-     "url": "https://elcinema.com/en/work/2102683/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2095765",
      "title": "Spider-Man: Brand New Day - Extended Footage",
      "rating": "",
@@ -93,15 +75,6 @@
      "language": "",
      "releaseDate": "2026-06-25",
      "url": "https://elcinema.com/en/work/2084940/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2075155",
-     "title": "Luck",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2024-08-04",
-     "url": "https://elcinema.com/en/work/2075155/",
      "status": "now_showing"
     },
     {
