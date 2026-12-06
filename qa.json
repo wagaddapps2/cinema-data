@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-06T05:54:03.178Z",
+ "updatedAt": "2026-12-06T15:17:29.150Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
    "name": "Cinemas in Qatar",
    "films": [
+    {
+     "slug": "2103105",
+     "title": "Many Many Happy Returns",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-04",
+     "url": "https://elcinema.com/en/work/2103105/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103839",
      "title": "Alias Rukmini",
@@ -12,24 +21,6 @@
      "language": "",
      "releaseDate": "2026-12-04",
      "url": "https://elcinema.com/en/work/2103839/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103107",
-     "title": "Hello Kadhal",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2103107/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099761",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2099761/",
      "status": "now_showing"
     },
     {
@@ -42,6 +33,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103107",
+     "title": "Hello Kadhal",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-04",
+     "url": "https://elcinema.com/en/work/2103107/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103104",
      "title": "Train",
      "rating": "",
@@ -51,12 +51,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103105",
-     "title": "Many Many Happy Returns",
+     "slug": "2099761",
+     "title": "Maatrubhumi",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2103105/",
+     "url": "https://elcinema.com/en/work/2099761/",
      "status": "now_showing"
     },
     {
@@ -105,15 +105,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103232",
-     "title": "Hail Mary",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103232/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2100835",
      "title": "Lela Bazit Khalis",
      "rating": "",
@@ -132,12 +123,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103099",
-     "title": "Cosmic Samson",
+     "slug": "2103232",
+     "title": "Hail Mary",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103099/",
+     "url": "https://elcinema.com/en/work/2103232/",
      "status": "now_showing"
     },
     {
@@ -159,12 +150,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103111",
-     "title": "A Star in the Sky",
+     "slug": "2103090",
+     "title": "Three Wishes for Cinderella",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2103111/",
+     "url": "https://elcinema.com/en/work/2103090/",
      "status": "now_showing"
     },
     {
@@ -177,21 +168,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103090",
-     "title": "Three Wishes for Cinderella",
+     "slug": "2101989",
+     "title": "Crypto",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2103090/",
+     "url": "https://elcinema.com/en/work/2101989/",
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
+     "slug": "2103092",
+     "title": "O.M: Operation Mole",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2095116/",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2103092/",
      "status": "now_showing"
     },
     {
@@ -204,12 +195,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099122",
-     "title": "Forgotten Island",
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099122/",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -222,12 +213,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100998",
-     "title": "Hadoota",
+     "slug": "2099122",
+     "title": "Forgotten Island",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-11",
-     "url": "https://elcinema.com/en/work/2100998/",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2099122/",
      "status": "now_showing"
     },
     {
@@ -237,6 +228,15 @@
      "language": "",
      "releaseDate": "2026-11-11",
      "url": "https://elcinema.com/en/work/2099108/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-11",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -282,15 +282,6 @@
      "language": "",
      "releaseDate": "2026-10-22",
      "url": "https://elcinema.com/en/work/2101940/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101651",
-     "title": "The Dino Family",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-10-22",
-     "url": "https://elcinema.com/en/work/2101651/",
      "status": "now_showing"
     },
     {
