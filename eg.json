@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-05T19:54:43.627Z",
+ "updatedAt": "2026-12-06T05:53:55.600Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
     {
-     "slug": "2102885",
-     "title": "Cochena",
+     "slug": "2102882",
+     "title": "Pirosmani",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-05",
-     "url": "https://elcinema.com/en/work/2102885/",
+     "releaseDate": "2026-12-06",
+     "url": "https://elcinema.com/en/work/2102882/",
      "status": "now_showing"
     },
     {
-     "slug": "2102930",
-     "title": "The Delinquents",
+     "slug": "2102884",
+     "title": "Guria",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-05",
-     "url": "https://elcinema.com/en/work/2102930/",
+     "releaseDate": "2026-12-06",
+     "url": "https://elcinema.com/en/work/2102884/",
      "status": "now_showing"
     },
     {
@@ -42,48 +42,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102828",
-     "title": "Goodbye Cruel World",
+     "slug": "2102647",
+     "title": "Everytime",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2102828/",
+     "url": "https://elcinema.com/en/work/2102647/",
      "status": "now_showing"
     },
     {
-     "slug": "2102835",
-     "title": "Like a Fortress",
+     "slug": "2102837",
+     "title": "The Guest",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-01",
-     "url": "https://elcinema.com/en/work/2102835/",
+     "releaseDate": "2026-11-29",
+     "url": "https://elcinema.com/en/work/2102837/",
      "status": "now_showing"
     },
     {
-     "slug": "2102926",
-     "title": "Amazomania",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-28",
-     "url": "https://elcinema.com/en/work/2102926/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101551",
-     "title": "Queen at Sea",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-28",
-     "url": "https://elcinema.com/en/work/2101551/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100658",
-     "title": "Fjord",
+     "slug": "2102843",
+     "title": "The Blood Countess",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-27",
-     "url": "https://elcinema.com/en/work/2100658/",
+     "url": "https://elcinema.com/en/work/2102843/",
      "status": "now_showing"
     },
     {
@@ -93,15 +75,6 @@
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102878",
-     "title": "Supporting Role",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2102878/",
      "status": "now_showing"
     },
     {
@@ -141,6 +114,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099122",
+     "title": "Forgotten Island",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2099122/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2102527",
      "title": "Belkis",
      "rating": "",
@@ -159,12 +141,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099122",
-     "title": "Forgotten Island",
+     "slug": "2101989",
+     "title": "Crypto",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2099122/",
+     "url": "https://elcinema.com/en/work/2101989/",
      "status": "now_showing"
     },
     {
@@ -174,15 +156,6 @@
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101989",
-     "title": "Crypto",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2101989/",
      "status": "now_showing"
     },
     {
@@ -222,21 +195,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2095318/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2102069",
      "title": "Üç Harfliler: Mühür",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-05",
      "url": "https://elcinema.com/en/work/2102069/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-05",
+     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
