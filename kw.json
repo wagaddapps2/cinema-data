@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T23:55:55.133Z",
+ "updatedAt": "2026-12-07T06:34:32.845Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -166,12 +166,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "pinocchio-and-the-water-of-life",
-     "title": "Pinocchio and the Water of Life",
+     "slug": "as-good-as-dead-2",
+     "title": "As Good As Dead 2",
      "rating": "18TC",
      "language": "English",
      "releaseDate": "2026-12-10",
-     "url": "https://kwt.voxcinemas.com/movies/pinocchio-and-the-water-of-life",
+     "url": "https://kwt.voxcinemas.com/movies/as-good-as-dead-2",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "bury-the-devil",
+     "title": "Bury The Devil",
+     "rating": "18TC",
+     "language": "English",
+     "releaseDate": "2026-12-10",
+     "url": "https://kwt.voxcinemas.com/movies/bury-the-devil",
      "status": "coming_soon"
     },
     {
@@ -1397,12 +1406,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
+     "slug": "2099108",
+     "title": "Ebenezer",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095116/",
+     "url": "https://elcinema.com/en/work/2099108/",
      "status": "now_showing"
     },
     {
@@ -1430,6 +1439,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099761/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -1505,30 +1523,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2078310",
-     "title": "Dune: Part Two",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2078310/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099108/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2102161",
      "title": "Jahim Al-Abirin",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2102161/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2078310",
+     "title": "Dune: Part Two",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2078310/",
      "status": "now_showing"
     },
     {
@@ -1822,15 +1831,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099761",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099761/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2095116",
      "title": "The Hunger Games: Sunrise on the Reaping",
      "rating": "",
@@ -1840,12 +1840,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2056979",
-     "title": "Dune",
+     "slug": "2099761",
+     "title": "Maatrubhumi",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2056979/",
+     "url": "https://elcinema.com/en/work/2099761/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2078310",
+     "title": "Dune: Part Two",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2078310/",
      "status": "now_showing"
     },
     {
@@ -1858,12 +1867,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2078310",
-     "title": "Dune: Part Two",
+     "slug": "2056979",
+     "title": "Dune",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2078310/",
+     "url": "https://elcinema.com/en/work/2056979/",
      "status": "now_showing"
     },
     {
@@ -1881,6 +1890,15 @@
    "name": "Cinescape 1954 Film House",
    "films": [
     {
+     "slug": "2095523",
+     "title": "Maserati: The Brothers",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095523/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099776",
      "title": "Violent Night 2",
      "rating": "",
@@ -1896,15 +1914,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095523",
-     "title": "Maserati: The Brothers",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095523/",
      "status": "now_showing"
     },
     {
