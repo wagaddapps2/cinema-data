@@ -1,26 +1,35 @@
 {
- "updatedAt": "2026-12-07T06:36:04.732Z",
+ "updatedAt": "2026-12-08T02:00:01.577Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
     {
-     "slug": "2102928",
-     "title": "Born in the Jungle",
+     "slug": "2102887",
+     "title": "The Promised Land",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2102928/",
+     "releaseDate": "2026-12-08",
+     "url": "https://elcinema.com/en/work/2102887/",
      "status": "now_showing"
     },
     {
-     "slug": "2095523",
-     "title": "Maserati: The Brothers",
+     "slug": "2102884",
+     "title": "Guria",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2095523/",
+     "releaseDate": "2026-12-06",
+     "url": "https://elcinema.com/en/work/2102884/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102885",
+     "title": "Cochena",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-05",
+     "url": "https://elcinema.com/en/work/2102885/",
      "status": "now_showing"
     },
     {
@@ -33,30 +42,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099841",
-     "title": "The Beloved",
+     "slug": "2095523",
+     "title": "Maserati: The Brothers",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-30",
-     "url": "https://elcinema.com/en/work/2099841/",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2095523/",
      "status": "now_showing"
     },
     {
-     "slug": "2102872",
-     "title": "In Cod We Trust",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-29",
-     "url": "https://elcinema.com/en/work/2102872/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102875",
-     "title": "To Hold a Mountain",
+     "slug": "2099473",
+     "title": "All of a Sudden",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-28",
-     "url": "https://elcinema.com/en/work/2102875/",
+     "url": "https://elcinema.com/en/work/2099473/",
      "status": "now_showing"
     },
     {
@@ -69,6 +69,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
@@ -78,12 +87,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101718",
-     "title": "You Can See Everything",
+     "slug": "2097637",
+     "title": "Sophia",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2101718/",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2097637/",
      "status": "now_showing"
     },
     {
@@ -96,12 +105,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097637",
-     "title": "Sophia",
+     "slug": "2099122",
+     "title": "Forgotten Island",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097637/",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2099122/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102527",
+     "title": "Belkis",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2102527/",
      "status": "now_showing"
     },
     {
@@ -123,30 +141,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102527",
-     "title": "Belkis",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2102527/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099109",
      "title": "I Play Rocky",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2099109/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099122",
-     "title": "Forgotten Island",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2099122/",
      "status": "now_showing"
     },
     {
@@ -159,21 +159,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099108/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099777",
      "title": "How to Rob a Bank",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-12",
      "url": "https://elcinema.com/en/work/2099777/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099108",
+     "title": "Ebenezer",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2099108/",
      "status": "now_showing"
     },
     {
@@ -186,15 +186,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102069",
-     "title": "Üç Harfliler: Mühür",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2102069/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2095318",
      "title": "The Cat in the Hat",
      "rating": "",
@@ -204,21 +195,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2102069",
+     "title": "Üç Harfliler: Mühür",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-05",
+     "url": "https://elcinema.com/en/work/2102069/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2096928",
      "title": "Naseeb",
      "rating": "",
      "language": "",
      "releaseDate": "2026-10-28",
      "url": "https://elcinema.com/en/work/2096928/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102123",
-     "title": "Rose",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-10-23",
-     "url": "https://elcinema.com/en/work/2102123/",
      "status": "now_showing"
     },
     {
@@ -237,6 +228,15 @@
      "language": "",
      "releaseDate": "2026-10-21",
      "url": "https://elcinema.com/en/work/2099773/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100295",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-10-18",
+     "url": "https://elcinema.com/en/work/2100295/",
      "status": "now_showing"
     },
     {
