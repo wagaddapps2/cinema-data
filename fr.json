@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T01:59:16.378Z",
+ "updatedAt": "2026-12-08T17:42:19.210Z",
  "territory": "FR",
  "cinemas": {
   "linternaute-90": {
@@ -31,7 +31,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -330,7 +330,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -521,7 +521,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -570,7 +570,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -683,316 +683,6 @@
     }
    ]
   },
-  "linternaute-89": {
-   "name": "Pathé Parnasse",
-   "city": "Paris",
-   "brand": "Pathé",
-   "address": "3 rue d'Odessa, 75014 Paris",
-   "lat": 48.8424,
-   "lng": 2.3245,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11309169",
-     "title": "Il faut brûler Maman",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310315",
-     "title": "Moulin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11309177",
-     "title": "Scrooge",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309177-scrooge-6-ans-apres-la-violente-bataille-judiciaire-johnny-depp-est-de-retour-au-cinema/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "5433313",
-     "title": "Hunger Games 6",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312983",
-     "title": "Astérix-Le Royaume de Nubie",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11305437",
-     "title": "Karma",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11305437-karma-faut-il-voir-le-thriller-de-guillaume-canet-avec-marion-cotillard-notre-critique/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314215",
-     "title": "Changer l'eau des fleurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11304007",
-     "title": "Les Misérables",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304007-les-miserables-faut-il-voir-la-nouvelle-adaptation-du-roman-de-victor-hugo-ce-qu-en-disent-les-critiques/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311783",
-     "title": "Mon beau-père, ma belle-fille et moi",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10079407",
-     "title": "Spider-Man Brand New Day",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10079407-spider-man-brand-new-day-le-film-avec-tom-holland-est-deja-l-un-des-films-les-plus-vus-de-tous-les-temps/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11316767",
-     "title": "Violent Night 2",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316767-violent-night-2/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312975",
-     "title": "Behemoth !",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311779",
-     "title": "Forty Love",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311779-forty-love/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11305435",
-     "title": "Clayface",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11305435-clayface-le-film-sur-le-mechant-de-batman-contient-des-scenes-tres-derangeantes-on-n-a-pas-pu-tout-regarder/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10637222",
-     "title": "La Bataille de Gaulle : J'écris ton nom",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10637222-la-bataille-de-gaulle-j-ecris-ton-nom-pourquoi-le-film-sort-il-un-vendredi/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-84": {
-   "name": "UGC Gobelins",
-   "city": "Paris",
-   "brand": "UGC",
-   "address": "66 avenue des Gobelins, 75013 Paris",
-   "lat": 48.833,
-   "lng": 2.3542,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11309169",
-     "title": "Il faut brûler Maman",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "5433313",
-     "title": "Hunger Games 6",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310305",
-     "title": "Camembert",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312983",
-     "title": "Astérix-Le Royaume de Nubie",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299497",
-     "title": "La Gradiva",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312981",
-     "title": "Fatherland",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11304827",
-     "title": "Un peu avant minuit",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304827-un-peu-avant-minuit/",
-     "status": "now_showing"
-    }
-   ]
-  },
   "linternaute-2783": {
    "name": "UGC Ciné Cité Paris 19",
    "city": "Paris",
@@ -1022,7 +712,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -1157,6 +847,188 @@
     }
    ]
   },
+  "linternaute-89": {
+   "name": "Pathé Parnasse",
+   "city": "Paris",
+   "brand": "Pathé",
+   "address": "3 rue d'Odessa, 75014 Paris",
+   "lat": 48.8424,
+   "lng": 2.3245,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11309169",
+     "title": "Il faut brûler Maman",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310315",
+     "title": "Moulin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11309177",
+     "title": "Scrooge",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309177-scrooge-6-ans-apres-la-violente-bataille-judiciaire-johnny-depp-est-de-retour-au-cinema/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "5433313",
+     "title": "Hunger Games : lever de soleil sur la moisson",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311787",
+     "title": "Billie à la croisée des mondes",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312983",
+     "title": "Astérix-Le Royaume de Nubie",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11305437",
+     "title": "Karma",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11305437-karma-faut-il-voir-le-thriller-de-guillaume-canet-avec-marion-cotillard-notre-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11313559",
+     "title": "Jupiter",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11314215",
+     "title": "Changer l'eau des fleurs",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11304007",
+     "title": "Les Misérables",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11304007-les-miserables-faut-il-voir-la-nouvelle-adaptation-du-roman-de-victor-hugo-ce-qu-en-disent-les-critiques/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311783",
+     "title": "Mon beau-père, ma belle-fille et moi",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10079407",
+     "title": "Spider-Man Brand New Day",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10079407-spider-man-brand-new-day-le-film-avec-tom-holland-est-deja-l-un-des-films-les-plus-vus-de-tous-les-temps/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11316767",
+     "title": "Violent Night 2",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316767-violent-night-2/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312975",
+     "title": "Behemoth !",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311779",
+     "title": "Forty Love",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311779-forty-love/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11305435",
+     "title": "Clayface",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11305435-clayface-le-film-sur-le-mechant-de-batman-contient-des-scenes-tres-derangeantes-on-n-a-pas-pu-tout-regarder/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10637222",
+     "title": "La Bataille de Gaulle : J'écris ton nom",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10637222-la-bataille-de-gaulle-j-ecris-ton-nom-pourquoi-le-film-sort-il-un-vendredi/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-95": {
    "name": "UGC Ciné Cité Maillot",
    "city": "Paris",
@@ -1186,7 +1058,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -1294,13 +1166,13 @@
     }
    ]
   },
-  "linternaute-96": {
-   "name": "Pathé Wepler",
+  "linternaute-84": {
+   "name": "UGC Gobelins",
    "city": "Paris",
-   "brand": "Pathé",
-   "address": "140 boulevard de Clichy et 8, avenue de Clichy, 75018 Paris",
-   "lat": 48.8926,
-   "lng": 2.3482,
+   "brand": "UGC",
+   "address": "66 avenue des Gobelins, 75013 Paris",
+   "lat": 48.833,
+   "lng": 2.3542,
    "fetchedAt": "2026-12-08",
    "films": [
     {
@@ -1323,7 +1195,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -1367,30 +1239,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "11314215",
-     "title": "Changer l'eau des fleurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311783",
-     "title": "Mon beau-père, ma belle-fille et moi",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11299497",
      "title": "La Gradiva",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311083",
+     "title": "Un bon petit soldat",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
      "status": "now_showing"
     },
     {
@@ -1421,12 +1284,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11312975",
-     "title": "Behemoth !",
+     "slug": "11304827",
+     "title": "Un peu avant minuit",
      "rating": "",
-     "language": "VO",
+     "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11304827-un-peu-avant-minuit/",
      "status": "now_showing"
     }
    ]
@@ -1460,7 +1323,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -1678,7 +1541,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -1727,7 +1590,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -1768,6 +1631,143 @@
     }
    ]
   },
+  "linternaute-96": {
+   "name": "Pathé Wepler",
+   "city": "Paris",
+   "brand": "Pathé",
+   "address": "140 boulevard de Clichy et 8, avenue de Clichy, 75018 Paris",
+   "lat": 48.8926,
+   "lng": 2.3482,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11309169",
+     "title": "Il faut brûler Maman",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "5433313",
+     "title": "Hunger Games : lever de soleil sur la moisson",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311787",
+     "title": "Billie à la croisée des mondes",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310305",
+     "title": "Camembert",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312983",
+     "title": "Astérix-Le Royaume de Nubie",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11313559",
+     "title": "Jupiter",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11314215",
+     "title": "Changer l'eau des fleurs",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311783",
+     "title": "Mon beau-père, ma belle-fille et moi",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299497",
+     "title": "La Gradiva",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312981",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312975",
+     "title": "Behemoth !",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-70": {
    "name": "Pathé Aquaboulevard",
    "city": "Paris",
@@ -1788,7 +1788,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -1837,7 +1837,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -1952,7 +1952,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -1983,7 +1983,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -2080,7 +2080,7 @@
    "films": [
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -2120,7 +2120,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -2295,7 +2295,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -2323,80 +2323,6 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-99": {
-   "name": "mk2 Gambetta",
-   "city": "Paris",
-   "brand": "MK2",
-   "address": "6 rue Belgrand, 75020 Paris",
-   "lat": 48.8646,
-   "lng": 2.4064,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310321",
-     "title": "Les braves (Coward)",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11280738",
-     "title": "Congo Boy",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916651",
-     "title": "Du fioul dans les artères",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
      "status": "now_showing"
     }
    ]
@@ -2484,33 +2410,15 @@
     }
    ]
   },
-  "linternaute-61": {
-   "name": "UGC Montparnasse",
+  "linternaute-99": {
+   "name": "mk2 Gambetta",
    "city": "Paris",
-   "brand": "UGC",
-   "address": "83 boulevard du Montparnasse, 75006 Paris",
-   "lat": 48.8435,
-   "lng": 2.3257,
+   "brand": "MK2",
+   "address": "6 rue Belgrand, 75020 Paris",
+   "lat": 48.8646,
+   "lng": 2.4064,
    "fetchedAt": "2026-12-08",
    "films": [
-    {
-     "slug": "11309169",
-     "title": "Il faut brûler Maman",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11309177",
-     "title": "Scrooge",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309177-scrooge-6-ans-apres-la-violente-bataille-judiciaire-johnny-depp-est-de-retour-au-cinema/",
-     "status": "now_showing"
-    },
     {
      "slug": "11310323",
      "title": "Wild Horse Nine",
@@ -2518,15 +2426,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "5433313",
-     "title": "Hunger Games 6",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
      "status": "now_showing"
     },
     {
@@ -2539,12 +2438,86 @@
      "status": "now_showing"
     },
     {
-     "slug": "11310305",
-     "title": "Camembert",
+     "slug": "11310321",
+     "title": "Les braves (Coward)",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11280738",
+     "title": "Congo Boy",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916651",
+     "title": "Du fioul dans les artères",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-2450": {
+   "name": "CGR Paris Lilas",
+   "city": "Paris",
+   "brand": "CGR",
+   "address": "place du Maquis du Vercors, 75020 Paris",
+   "lat": 48.8777,
+   "lng": 2.409,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11309177",
+     "title": "Scrooge",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309177-scrooge-6-ans-apres-la-violente-bataille-judiciaire-johnny-depp-est-de-retour-au-cinema/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "5433313",
+     "title": "Hunger Games : lever de soleil sur la moisson",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311787",
+     "title": "Billie à la croisée des mondes",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
      "status": "now_showing"
     },
     {
@@ -2557,21 +2530,57 @@
      "status": "now_showing"
     },
     {
-     "slug": "11313559",
-     "title": "Jupiter",
+     "slug": "11305437",
+     "title": "Karma",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11305437-karma-faut-il-voir-le-thriller-de-guillaume-canet-avec-marion-cotillard-notre-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11314215",
+     "title": "Changer l'eau des fleurs",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11304007",
+     "title": "Les Misérables",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11304007-les-miserables-faut-il-voir-la-nouvelle-adaptation-du-roman-de-victor-hugo-ce-qu-en-disent-les-critiques/",
      "status": "now_showing"
     },
     {
      "slug": "11311783",
      "title": "Mon beau-père, ma belle-fille et moi",
      "rating": "",
-     "language": "VO",
+     "language": "VF/VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11198192",
+     "title": "Resident Evil",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11198192-resident-evil/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11285032",
+     "title": "Kraken",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11285032-kraken/",
      "status": "now_showing"
     }
    ]
@@ -2587,7 +2596,7 @@
    "films": [
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
@@ -2650,107 +2659,6 @@
     }
    ]
   },
-  "linternaute-2450": {
-   "name": "CGR Paris Lilas",
-   "city": "Paris",
-   "brand": "CGR",
-   "address": "place du Maquis du Vercors, 75020 Paris",
-   "lat": 48.8777,
-   "lng": 2.409,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11309177",
-     "title": "Scrooge",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309177-scrooge-6-ans-apres-la-violente-bataille-judiciaire-johnny-depp-est-de-retour-au-cinema/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "5433313",
-     "title": "Hunger Games 6",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312983",
-     "title": "Astérix-Le Royaume de Nubie",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11305437",
-     "title": "Karma",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11305437-karma-faut-il-voir-le-thriller-de-guillaume-canet-avec-marion-cotillard-notre-critique/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314215",
-     "title": "Changer l'eau des fleurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11304007",
-     "title": "Les Misérables",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304007-les-miserables-faut-il-voir-la-nouvelle-adaptation-du-roman-de-victor-hugo-ce-qu-en-disent-les-critiques/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311783",
-     "title": "Mon beau-père, ma belle-fille et moi",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11198192",
-     "title": "Resident Evil",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11198192-resident-evil/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11285032",
-     "title": "Kraken",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11285032-kraken/",
-     "status": "now_showing"
-    }
-   ]
-  },
   "linternaute-4386": {
    "name": "Cinéma 7 Batignolles",
    "city": "Paris",
@@ -2771,7 +2679,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -2811,7 +2719,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -2870,6 +2778,98 @@
     }
    ]
   },
+  "linternaute-61": {
+   "name": "UGC Montparnasse",
+   "city": "Paris",
+   "brand": "UGC",
+   "address": "83 boulevard du Montparnasse, 75006 Paris",
+   "lat": 48.8435,
+   "lng": 2.3257,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11309169",
+     "title": "Il faut brûler Maman",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11309177",
+     "title": "Scrooge",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309177-scrooge-6-ans-apres-la-violente-bataille-judiciaire-johnny-depp-est-de-retour-au-cinema/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "5433313",
+     "title": "Hunger Games : lever de soleil sur la moisson",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311787",
+     "title": "Billie à la croisée des mondes",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310305",
+     "title": "Camembert",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312983",
+     "title": "Astérix-Le Royaume de Nubie",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11313559",
+     "title": "Jupiter",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311783",
+     "title": "Mon beau-père, ma belle-fille et moi",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-2": {
    "name": "mk2 Quai-de-Seine",
    "city": "Paris",
@@ -2903,7 +2903,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -2958,6 +2958,201 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311779-forty-love/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-62": {
+   "name": "UGC Odéon",
+   "city": "Paris",
+   "brand": "UGC",
+   "address": "124 boulevard Saint-Germain, 75006 Paris",
+   "lat": 48.8523,
+   "lng": 2.3398,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "5433313",
+     "title": "Hunger Games : lever de soleil sur la moisson",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312983",
+     "title": "Astérix-Le Royaume de Nubie",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299497",
+     "title": "La Gradiva",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10637222",
+     "title": "La Bataille de Gaulle : J'écris ton nom",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10637222-la-bataille-de-gaulle-j-ecris-ton-nom-pourquoi-le-film-sort-il-un-vendredi/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10435888",
+     "title": "La Bataille De Gaulle : L'âge de fer",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10435888-la-bataille-de-gaulle-l-age-de-fer-faut-il-voir-le-blockbuster-historique-a-la-francaise-notre-avis-tranche/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-1475": {
+   "name": "mk2 Quai-de-Loire",
+   "city": "Paris",
+   "brand": "MK2",
+   "address": "7 quai de la Loire, 75019 Paris",
+   "lat": 48.8841,
+   "lng": 2.372,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "5433313",
+     "title": "Hunger Games : lever de soleil sur la moisson",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312983",
+     "title": "Astérix-Le Royaume de Nubie",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11313559",
+     "title": "Jupiter",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310321",
+     "title": "Les braves (Coward)",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312975",
+     "title": "Behemoth !",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-56": {
+   "name": "mk2 Odéon - (côté St Germain)",
+   "city": "Paris",
+   "brand": "MK2",
+   "address": "113 boulevard Saint-Germain, 75006 Paris",
+   "lat": 48.8524,
+   "lng": 2.3383,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11313559",
+     "title": "Jupiter",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312981",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11304827",
+     "title": "Un peu avant minuit",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11304827-un-peu-avant-minuit/",
      "status": "now_showing"
     }
    ]
@@ -3036,31 +3231,40 @@
     }
    ]
   },
-  "linternaute-56": {
-   "name": "mk2 Odéon - (côté St Germain)",
+  "linternaute-80": {
+   "name": "mk2 Bastille - côté Beaumarchais",
    "city": "Paris",
    "brand": "MK2",
-   "address": "113 boulevard Saint-Germain, 75006 Paris",
-   "lat": 48.8524,
-   "lng": 2.3383,
+   "address": "4 boulevard Beaumarchais, 75011 Paris",
+   "lat": 48.8546,
+   "lng": 2.3691,
    "fetchedAt": "2026-12-08",
    "films": [
     {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310321",
+     "title": "Les braves (Coward)",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311083",
+     "title": "Un bon petit soldat",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
      "status": "now_showing"
     },
     {
@@ -3070,15 +3274,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312981",
-     "title": "Fatherland",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
      "status": "now_showing"
     },
     {
@@ -3092,18 +3287,36 @@
     }
    ]
   },
-  "linternaute-1475": {
-   "name": "mk2 Quai-de-Loire",
+  "linternaute-19": {
+   "name": "Pathé Les Fauvettes",
    "city": "Paris",
-   "brand": "MK2",
-   "address": "7 quai de la Loire, 75019 Paris",
-   "lat": 48.8841,
-   "lng": 2.372,
+   "brand": "Pathé",
+   "address": "58 avenue des Gobelins, 75013 Paris",
+   "lat": 48.8336,
+   "lng": 2.3538,
    "fetchedAt": "2026-12-08",
    "films": [
     {
+     "slug": "11309169",
+     "title": "Il faut brûler Maman",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310315",
+     "title": "Moulin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
+     "status": "now_showing"
+    },
+    {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -3129,46 +3342,55 @@
      "status": "now_showing"
     },
     {
-     "slug": "11310321",
-     "title": "Les braves (Coward)",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
+     "slug": "11311781",
+     "title": "Paper Tiger",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
      "status": "now_showing"
     },
     {
-     "slug": "11312975",
-     "title": "Behemoth !",
+     "slug": "10079407",
+     "title": "Spider-Man Brand New Day",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10079407-spider-man-brand-new-day-le-film-avec-tom-holland-est-deja-l-un-des-films-les-plus-vus-de-tous-les-temps/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11316759",
+     "title": "Puella Magi Madoka Magica Le Film-La Nuit de Walpurgis : Ressuscitée",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316759-puella-magi-madoka-magica-le-film-la-nuit-de-walpurgis-ressuscitee/",
      "status": "now_showing"
     }
    ]
   },
-  "linternaute-36": {
-   "name": "Pathé BNP Paribas",
+  "linternaute-38": {
+   "name": "Le Grand Rex",
    "city": "Paris",
-   "brand": "Pathé",
-   "address": "32 rue Louis-le-Grand, 75002 Paris",
+   "brand": "",
+   "address": "1 boulevard Poissonnière, 75002 Paris",
    "lat": 48.8706,
-   "lng": 2.3343,
+   "lng": 2.3477,
    "fetchedAt": "2026-12-08",
    "films": [
     {
+     "slug": "11309177",
+     "title": "Scrooge",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309177-scrooge-6-ans-apres-la-violente-bataille-judiciaire-johnny-depp-est-de-retour-au-cinema/",
+     "status": "now_showing"
+    },
+    {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
@@ -3203,21 +3425,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
+     "slug": "10079407",
+     "title": "Spider-Man Brand New Day",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10079407-spider-man-brand-new-day-le-film-avec-tom-holland-est-deja-l-un-des-films-les-plus-vus-de-tous-les-temps/",
      "status": "now_showing"
     }
    ]
@@ -3269,31 +3482,40 @@
     }
    ]
   },
-  "linternaute-62": {
-   "name": "UGC Odéon",
+  "linternaute-36": {
+   "name": "Pathé BNP Paribas",
    "city": "Paris",
-   "brand": "UGC",
-   "address": "124 boulevard Saint-Germain, 75006 Paris",
-   "lat": 48.8523,
-   "lng": 2.3398,
+   "brand": "Pathé",
+   "address": "32 rue Louis-le-Grand, 75002 Paris",
+   "lat": 48.8706,
+   "lng": 2.3343,
    "fetchedAt": "2026-12-08",
    "films": [
     {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311787",
+     "title": "Billie à la croisée des mondes",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310305",
+     "title": "Camembert",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
      "status": "now_showing"
     },
     {
@@ -3306,12 +3528,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11299497",
-     "title": "La Gradiva",
+     "slug": "11313559",
+     "title": "Jupiter",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
      "status": "now_showing"
     },
     {
@@ -3321,24 +3543,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10637222",
-     "title": "La Bataille de Gaulle : J'écris ton nom",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10637222-la-bataille-de-gaulle-j-ecris-ton-nom-pourquoi-le-film-sort-il-un-vendredi/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10435888",
-     "title": "La Bataille De Gaulle : L'âge de fer",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10435888-la-bataille-de-gaulle-l-age-de-fer-faut-il-voir-le-blockbuster-historique-a-la-francaise-notre-avis-tranche/",
      "status": "now_showing"
     }
    ]
@@ -3404,6 +3608,71 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11248128-primetime/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-52": {
+   "name": "mk2 Odéon - (côté St-Michel)",
+   "city": "Paris",
+   "brand": "MK2",
+   "address": "7 rue Hautefeuille, 75006 Paris",
+   "lat": 48.8522,
+   "lng": 2.3429,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11314215",
+     "title": "Changer l'eau des fleurs",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11280742",
+     "title": "Demain je tombe amoureux",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299497",
+     "title": "La Gradiva",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311083",
+     "title": "Un bon petit soldat",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311779",
+     "title": "Forty Love",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311779-forty-love/",
      "status": "now_showing"
     }
    ]
@@ -3559,275 +3828,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/2146990-beignets-de-tomates-vertes/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-19": {
-   "name": "Pathé Les Fauvettes",
-   "city": "Paris",
-   "brand": "Pathé",
-   "address": "58 avenue des Gobelins, 75013 Paris",
-   "lat": 48.8336,
-   "lng": 2.3538,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11309169",
-     "title": "Il faut brûler Maman",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310315",
-     "title": "Moulin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "5433313",
-     "title": "Hunger Games 6",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312983",
-     "title": "Astérix-Le Royaume de Nubie",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10079407",
-     "title": "Spider-Man Brand New Day",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10079407-spider-man-brand-new-day-le-film-avec-tom-holland-est-deja-l-un-des-films-les-plus-vus-de-tous-les-temps/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11316759",
-     "title": "Puella Magi Madoka Magica Le Film-La Nuit de Walpurgis : Ressuscitée",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316759-puella-magi-madoka-magica-le-film-la-nuit-de-walpurgis-ressuscitee/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-80": {
-   "name": "mk2 Bastille - côté Beaumarchais",
-   "city": "Paris",
-   "brand": "MK2",
-   "address": "4 boulevard Beaumarchais, 75011 Paris",
-   "lat": 48.8546,
-   "lng": 2.3691,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310321",
-     "title": "Les braves (Coward)",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11304827",
-     "title": "Un peu avant minuit",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304827-un-peu-avant-minuit/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-38": {
-   "name": "Le Grand Rex",
-   "city": "Paris",
-   "brand": "",
-   "address": "1 boulevard Poissonnière, 75002 Paris",
-   "lat": 48.8706,
-   "lng": 2.3477,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11309177",
-     "title": "Scrooge",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309177-scrooge-6-ans-apres-la-violente-bataille-judiciaire-johnny-depp-est-de-retour-au-cinema/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "5433313",
-     "title": "Hunger Games 6",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310305",
-     "title": "Camembert",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312983",
-     "title": "Astérix-Le Royaume de Nubie",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10079407",
-     "title": "Spider-Man Brand New Day",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10079407-spider-man-brand-new-day-le-film-avec-tom-holland-est-deja-l-un-des-films-les-plus-vus-de-tous-les-temps/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-52": {
-   "name": "mk2 Odéon - (côté St-Michel)",
-   "city": "Paris",
-   "brand": "MK2",
-   "address": "7 rue Hautefeuille, 75006 Paris",
-   "lat": 48.8522,
-   "lng": 2.3429,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314215",
-     "title": "Changer l'eau des fleurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11280742",
-     "title": "Demain je tombe amoureux",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299497",
-     "title": "La Gradiva",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311779",
-     "title": "Forty Love",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311779-forty-love/",
      "status": "now_showing"
     }
    ]
@@ -3998,6 +3998,91 @@
     }
    ]
   },
+  "linternaute-4020": {
+   "name": "mk2 Bastille - côté Faubourg St Antoine",
+   "city": "Paris",
+   "brand": "MK2",
+   "address": "5 rue du faubourg St Antoine, 75011 Paris",
+   "lat": 48.8531,
+   "lng": 2.3708,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11309169",
+     "title": "Il faut brûler Maman",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299497",
+     "title": "La Gradiva",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916629",
+     "title": "Gabin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312981",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-46": {
+   "name": "Reflet Médicis",
+   "city": "Paris",
+   "brand": "",
+   "address": "3/7, rue Champollion, 75005 Paris",
+   "lat": 48.8495,
+   "lng": 2.3427,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11299505",
+     "title": "Merci d'être venu",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299505-merci-d-etre-venu/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2165864",
+     "title": "Les Amants du Pont-Neuf",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2165864-les-amants-du-pont-neuf/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10239332",
+     "title": "Sauvons les meubles",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10239332-sauvons-les-meubles/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-73": {
    "name": "Majestic Passy",
    "city": "Paris",
@@ -4031,7 +4116,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -4106,6 +4191,156 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11303111-ben-imana/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-3": {
+   "name": "Le Cinéma des cinéastes",
+   "city": "Paris",
+   "brand": "",
+   "address": "7 avenue de Clichy, 75017 Paris",
+   "lat": 48.8843,
+   "lng": 2.3269,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11311083",
+     "title": "Un bon petit soldat",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312985",
+     "title": "Mon fils président",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312985-mon-fils-president/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916651",
+     "title": "Du fioul dans les artères",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-7": {
+   "name": "Le Balzac",
+   "city": "Paris",
+   "brand": "",
+   "address": "1 rue Balzac, 75008 Paris",
+   "lat": 48.8729,
+   "lng": 2.2997,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299497",
+     "title": "La Gradiva",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916629",
+     "title": "Gabin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312981",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-2560": {
+   "name": "Le Louxor",
+   "city": "Paris",
+   "brand": "",
+   "address": "170 boulevard de Magenta, 75010 Paris",
+   "lat": 48.8835,
+   "lng": 2.3498,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "10916629",
+     "title": "Gabin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312981",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11280738",
+     "title": "Congo Boy",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
      "status": "now_showing"
     }
    ]
@@ -4207,221 +4442,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11248128-primetime/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-4020": {
-   "name": "mk2 Bastille - côté Faubourg St Antoine",
-   "city": "Paris",
-   "brand": "MK2",
-   "address": "5 rue du faubourg St Antoine, 75011 Paris",
-   "lat": 48.8531,
-   "lng": 2.3708,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11309169",
-     "title": "Il faut brûler Maman",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299497",
-     "title": "La Gradiva",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916629",
-     "title": "Gabin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312981",
-     "title": "Fatherland",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-3": {
-   "name": "Le Cinéma des cinéastes",
-   "city": "Paris",
-   "brand": "",
-   "address": "7 avenue de Clichy, 75017 Paris",
-   "lat": 48.8843,
-   "lng": 2.3269,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312985",
-     "title": "Mon fils président",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312985-mon-fils-president/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916651",
-     "title": "Du fioul dans les artères",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-7": {
-   "name": "Le Balzac",
-   "city": "Paris",
-   "brand": "",
-   "address": "1 rue Balzac, 75008 Paris",
-   "lat": 48.8729,
-   "lng": 2.2997,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299497",
-     "title": "La Gradiva",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916629",
-     "title": "Gabin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312981",
-     "title": "Fatherland",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-41": {
-   "name": "Grand Action",
-   "city": "Paris",
-   "brand": "",
-   "address": "5 rue des Ecoles, 75005 Paris",
-   "lat": 48.8475,
-   "lng": 2.3521,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11309179",
-     "title": "L'âge d'or",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309179-l-age-d-or/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312977",
-     "title": "Les Horizons disparus",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312977-les-horizons-disparus/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2190916",
-     "title": "Les Diables",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2190916-les-diables/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2668500",
-     "title": "Armageddon Time",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2668500-armageddon-time/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2117353",
-     "title": "Two Lovers",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2117353-two-lovers/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1799337",
-     "title": "Jessica Forever",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1799337-jessica-forever/",
      "status": "now_showing"
     }
    ]
@@ -4536,31 +4556,22 @@
     }
    ]
   },
-  "linternaute-2560": {
-   "name": "Le Louxor",
+  "linternaute-41": {
+   "name": "Grand Action",
    "city": "Paris",
    "brand": "",
-   "address": "170 boulevard de Magenta, 75010 Paris",
-   "lat": 48.8835,
-   "lng": 2.3498,
+   "address": "5 rue des Ecoles, 75005 Paris",
+   "lat": 48.8475,
+   "lng": 2.3521,
    "fetchedAt": "2026-12-08",
    "films": [
     {
-     "slug": "10916629",
-     "title": "Gabin",
+     "slug": "11309179",
+     "title": "L'âge d'or",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309179-l-age-d-or/",
      "status": "now_showing"
     },
     {
@@ -4573,21 +4584,48 @@
      "status": "now_showing"
     },
     {
-     "slug": "11312981",
-     "title": "Fatherland",
+     "slug": "11312977",
+     "title": "Les Horizons disparus",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312977-les-horizons-disparus/",
      "status": "now_showing"
     },
     {
-     "slug": "11280738",
-     "title": "Congo Boy",
+     "slug": "2190916",
+     "title": "Les Diables",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2190916-les-diables/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2668500",
+     "title": "Armageddon Time",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2668500-armageddon-time/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2117353",
+     "title": "Two Lovers",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2117353-two-lovers/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1799337",
+     "title": "Jessica Forever",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/1799337-jessica-forever/",
      "status": "now_showing"
     }
    ]
@@ -4671,246 +4709,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11310325-l-arabe/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-54": {
-   "name": "Les Trois Luxembourg",
-   "city": "Paris",
-   "brand": "",
-   "address": "67 rue Monsieur-le-Prince, 75006 Paris",
-   "lat": 48.8484,
-   "lng": 2.3408,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11310315",
-     "title": "Moulin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310321",
-     "title": "Les braves (Coward)",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916627",
-     "title": "Le Corset",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916627-le-corset/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11308401",
-     "title": "Ce qui nous mène à toi",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11308401-ce-qui-nous-mene-a-toi-un-film-bouleversant-sur-le-parcours-de-la-pma-notre-critique/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299491",
-     "title": "Everytime",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299491-everytime/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916651",
-     "title": "Du fioul dans les artères",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11303107",
-     "title": "Marie Madeleine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303107-marie-madeleine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "7148970",
-     "title": "Soundtrack to a Coup d'Etat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/7148970-soundtrack-to-a-coup-d-etat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10141057",
-     "title": "La poupée",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10141057-la-poupee/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-65": {
-   "name": "le Lincoln",
-   "city": "Paris",
-   "brand": "",
-   "address": "14 rue Lincoln, 75008 Paris",
-   "lat": 48.8705,
-   "lng": 2.3032,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11280742",
-     "title": "Demain je tombe amoureux",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "9745030",
-     "title": "Fais-moi un signe",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/9745030-fais-moi-un-signe/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "7335330",
-     "title": "L'Odyssée",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/7335330-l-odyssee-chef-d-oeuvre-epique-experience-brute-les-critiques-sont-unanimes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2136804",
-     "title": "1984",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2136804-1984/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-71": {
-   "name": "Espace Saint-Michel",
-   "city": "Paris",
-   "brand": "",
-   "address": "7 place Saint-Michel, 75005 Paris",
-   "lat": 48.8531,
-   "lng": 2.3442,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11280738",
-     "title": "Congo Boy",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11308403",
-     "title": "Ulya",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11308403-ulya/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312971",
-     "title": "Le Lièvre",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312971-le-lievre/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11306683",
-     "title": "Ardèche",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11306683-ardeche/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11306137",
-     "title": "Viendra la révolution",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11306137-viendra-la-revolution/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2175542",
-     "title": "Assurance sur la mort",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2175542-assurance-sur-la-mort/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10473240",
-     "title": "Queer me",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10473240-queer-me/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2621531",
-     "title": "Psychose",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2621531-psychose/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2181708",
-     "title": "Le Septième Sceau",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2181708-le-septieme-sceau/",
      "status": "now_showing"
     }
    ]
@@ -5025,87 +4823,186 @@
     }
    ]
   },
-  "linternaute-42": {
-   "name": "Le Champo - Espace Jacques-Tati",
+  "linternaute-54": {
+   "name": "Les Trois Luxembourg",
    "city": "Paris",
    "brand": "",
-   "address": "51 rue des Ecoles, 75005 Paris",
-   "lat": 48.85,
-   "lng": 2.3432,
+   "address": "67 rue Monsieur-le-Prince, 75006 Paris",
+   "lat": 48.8484,
+   "lng": 2.3408,
    "fetchedAt": "2026-12-08",
    "films": [
     {
-     "slug": "2138692",
-     "title": "Le Labyrinthe de Pan",
+     "slug": "11310315",
+     "title": "Moulin",
      "rating": "",
-     "language": "VO",
+     "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2138692-le-labyrinthe-de-pan/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
      "status": "now_showing"
     },
     {
-     "slug": "2167354",
-     "title": "L'Espoir",
+     "slug": "11310321",
+     "title": "Les braves (Coward)",
      "rating": "",
-     "language": "VO",
+     "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2167354-l-espoir/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
      "status": "now_showing"
     },
     {
-     "slug": "2136804",
-     "title": "1984",
+     "slug": "10916627",
+     "title": "Le Corset",
      "rating": "",
-     "language": "VO",
+     "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2136804-1984/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916627-le-corset/",
      "status": "now_showing"
     },
     {
-     "slug": "2008185",
-     "title": "Raccrochez, c'est une erreur",
+     "slug": "11308401",
+     "title": "Ce qui nous mène à toi",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11308401-ce-qui-nous-mene-a-toi-un-film-bouleversant-sur-le-parcours-de-la-pma-notre-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299491",
+     "title": "Everytime",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2008185-raccrochez-c-est-une-erreur/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299491-everytime/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916651",
+     "title": "Du fioul dans les artères",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11303107",
+     "title": "Marie Madeleine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303107-marie-madeleine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "7148970",
+     "title": "Soundtrack to a Coup d'Etat",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/7148970-soundtrack-to-a-coup-d-etat/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10141057",
+     "title": "La poupée",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10141057-la-poupee/",
      "status": "now_showing"
     }
    ]
   },
-  "linternaute-46": {
-   "name": "Reflet Médicis",
+  "linternaute-71": {
+   "name": "Espace Saint-Michel",
    "city": "Paris",
    "brand": "",
-   "address": "3/7, rue Champollion, 75005 Paris",
-   "lat": 48.8495,
-   "lng": 2.3427,
+   "address": "7 place Saint-Michel, 75005 Paris",
+   "lat": 48.8531,
+   "lng": 2.3442,
    "fetchedAt": "2026-12-08",
    "films": [
     {
-     "slug": "11299505",
-     "title": "Merci d'être venu",
+     "slug": "11280738",
+     "title": "Congo Boy",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299505-merci-d-etre-venu/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
      "status": "now_showing"
     },
     {
-     "slug": "2165864",
-     "title": "Les Amants du Pont-Neuf",
+     "slug": "11308403",
+     "title": "Ulya",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2165864-les-amants-du-pont-neuf/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11308403-ulya/",
      "status": "now_showing"
     },
     {
-     "slug": "10239332",
-     "title": "Sauvons les meubles",
+     "slug": "11312971",
+     "title": "Le Lièvre",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10239332-sauvons-les-meubles/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312971-le-lievre/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11306683",
+     "title": "Ardèche",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11306683-ardeche/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11306137",
+     "title": "Viendra la révolution",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11306137-viendra-la-revolution/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2175542",
+     "title": "Assurance sur la mort",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2175542-assurance-sur-la-mort/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10473240",
+     "title": "Queer me",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10473240-queer-me/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2621531",
+     "title": "Psychose",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2621531-psychose/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2181708",
+     "title": "Le Septième Sceau",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2181708-le-septieme-sceau/",
      "status": "now_showing"
     }
    ]
@@ -5157,6 +5054,53 @@
     }
    ]
   },
+  "linternaute-42": {
+   "name": "Le Champo - Espace Jacques-Tati",
+   "city": "Paris",
+   "brand": "",
+   "address": "51 rue des Ecoles, 75005 Paris",
+   "lat": 48.85,
+   "lng": 2.3432,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "2138692",
+     "title": "Le Labyrinthe de Pan",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2138692-le-labyrinthe-de-pan/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2167354",
+     "title": "L'Espoir",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2167354-l-espoir/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2136804",
+     "title": "1984",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2136804-1984/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2008185",
+     "title": "Raccrochez, c'est une erreur",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2008185-raccrochez-c-est-une-erreur/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-83": {
    "name": "Escurial",
    "city": "Paris",
@@ -5200,6 +5144,295 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/8481789-escape-from-the-21st-century/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-79": {
+   "name": "Majestic Bastille",
+   "city": "Paris",
+   "brand": "",
+   "address": "4 boulevard Richard-Lenoir, 75011 Paris",
+   "lat": 48.854,
+   "lng": 2.37,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11280742",
+     "title": "Demain je tombe amoureux",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312975",
+     "title": "Behemoth !",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-17": {
+   "name": "La Filmothèque du quartier latin",
+   "city": "Paris",
+   "brand": "",
+   "address": "9 rue Champollion, 75005 Paris",
+   "lat": 48.8496,
+   "lng": 2.3428,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "2205524",
+     "title": "Taxi Driver",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2205524-taxi-driver/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2166406",
+     "title": "Shanghai Express",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2166406-shanghai-express/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2142856",
+     "title": "Punishment Park",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2142856-punishment-park/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1802305",
+     "title": "House",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/1802305-house/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2141090",
+     "title": "Suspiria",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2141090-suspiria/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2115325",
+     "title": "Bunny Lake a disparu",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2115325-bunny-lake-a-disparu/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2160958",
+     "title": "V pour Vendetta",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2160958-v-pour-vendetta/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-10": {
+   "name": "Luminor Hôtel de Ville",
+   "city": "Paris",
+   "brand": "",
+   "address": "20 rue du Temple, 75004 Paris",
+   "lat": 48.8587,
+   "lng": 2.3536,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11308401",
+     "title": "Ce qui nous mène à toi",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11308401-ce-qui-nous-mene-a-toi-un-film-bouleversant-sur-le-parcours-de-la-pma-notre-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11304825",
+     "title": "Irish Travellers",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11304825-irish-travellers/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11308403",
+     "title": "Ulya",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11308403-ulya/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11314219",
+     "title": "Trop chaud ! Le combat des Aînées pour le climat",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314219-trop-chaud-le-combat-des-ainees-pour-le-climat/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312977",
+     "title": "Les Horizons disparus",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312977-les-horizons-disparus/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2025861",
+     "title": "Octobre à Paris",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2025861-octobre-a-paris/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312963",
+     "title": "Opération Tramway",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312963-operation-tramway/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-40": {
+   "name": "Écoles Cinéma Club",
+   "city": "Paris",
+   "brand": "",
+   "address": "23 rue des Ecoles, 75005 Paris",
+   "lat": 48.8484,
+   "lng": 2.349,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "2169322",
+     "title": "2001, l'odyssée de l'espace",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2169322-2001-l-odyssee-de-l-espace/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312961",
+     "title": "Qui sera tué demain ? (version restaurée)",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312961-qui-sera-tue-demain-version-restauree/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2127370",
+     "title": "Un après-midi de chien",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2127370-un-apres-midi-de-chien/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2014599",
+     "title": "J'ai rencontré le diable",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2014599-j-ai-rencontre-le-diable/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-65": {
+   "name": "le Lincoln",
+   "city": "Paris",
+   "brand": "",
+   "address": "14 rue Lincoln, 75008 Paris",
+   "lat": 48.8705,
+   "lng": 2.3032,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11280742",
+     "title": "Demain je tombe amoureux",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "9745030",
+     "title": "Fais-moi un signe",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/9745030-fais-moi-un-signe/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "7335330",
+     "title": "L'Odyssée",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/7335330-l-odyssee-chef-d-oeuvre-epique-experience-brute-les-critiques-sont-unanimes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2136804",
+     "title": "1984",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2136804-1984/",
      "status": "now_showing"
     }
    ]
@@ -5287,322 +5520,6 @@
     }
    ]
   },
-  "linternaute-10": {
-   "name": "Luminor Hôtel de Ville",
-   "city": "Paris",
-   "brand": "",
-   "address": "20 rue du Temple, 75004 Paris",
-   "lat": 48.8587,
-   "lng": 2.3536,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11308401",
-     "title": "Ce qui nous mène à toi",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11308401-ce-qui-nous-mene-a-toi-un-film-bouleversant-sur-le-parcours-de-la-pma-notre-critique/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11304825",
-     "title": "Irish Travellers",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304825-irish-travellers/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11308403",
-     "title": "Ulya",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11308403-ulya/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314219",
-     "title": "Trop chaud ! Le combat des Aînées pour le climat",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314219-trop-chaud-le-combat-des-ainees-pour-le-climat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312977",
-     "title": "Les Horizons disparus",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312977-les-horizons-disparus/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2025861",
-     "title": "Octobre à Paris",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2025861-octobre-a-paris/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312963",
-     "title": "Opération Tramway",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312963-operation-tramway/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-17": {
-   "name": "La Filmothèque du quartier latin",
-   "city": "Paris",
-   "brand": "",
-   "address": "9 rue Champollion, 75005 Paris",
-   "lat": 48.8496,
-   "lng": 2.3428,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "2205524",
-     "title": "Taxi Driver",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2205524-taxi-driver/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2166406",
-     "title": "Shanghai Express",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2166406-shanghai-express/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2142856",
-     "title": "Punishment Park",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2142856-punishment-park/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1802305",
-     "title": "House",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1802305-house/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2141090",
-     "title": "Suspiria",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2141090-suspiria/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2115325",
-     "title": "Bunny Lake a disparu",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2115325-bunny-lake-a-disparu/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2160958",
-     "title": "V pour Vendetta",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2160958-v-pour-vendetta/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-40": {
-   "name": "Écoles Cinéma Club",
-   "city": "Paris",
-   "brand": "",
-   "address": "23 rue des Ecoles, 75005 Paris",
-   "lat": 48.8484,
-   "lng": 2.349,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "2169322",
-     "title": "2001, l'odyssée de l'espace",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2169322-2001-l-odyssee-de-l-espace/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312961",
-     "title": "Qui sera tué demain ? (version restaurée)",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312961-qui-sera-tue-demain-version-restauree/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2127370",
-     "title": "Un après-midi de chien",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2127370-un-apres-midi-de-chien/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2014599",
-     "title": "J'ai rencontré le diable",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2014599-j-ai-rencontre-le-diable/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-78": {
-   "name": "Archipel",
-   "city": "Paris",
-   "brand": "",
-   "address": "17 boulevard de Strasbourg, 75010 Paris",
-   "lat": 48.8705,
-   "lng": 2.3547,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "10916649",
-     "title": "Notre salut",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299505",
-     "title": "Merci d'être venu",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299505-merci-d-etre-venu/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11303107",
-     "title": "Marie Madeleine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303107-marie-madeleine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2166596",
-     "title": "Maison de poupée",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2166596-maison-de-poupee/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097117",
-     "title": "L'Impératrice rouge",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2097117-l-imperatrice-rouge/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11304011",
-     "title": "Le Jour de son retour",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304011-le-jour-de-son-retour/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "3239899",
-     "title": "Persepolis (version restaurée)",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/3239899-persepolis-version-restauree/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11248118",
-     "title": "Les Roches Rouges",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11248118-les-roches-rouges/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-79": {
-   "name": "Majestic Bastille",
-   "city": "Paris",
-   "brand": "",
-   "address": "4 boulevard Richard-Lenoir, 75011 Paris",
-   "lat": 48.854,
-   "lng": 2.37,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11280742",
-     "title": "Demain je tombe amoureux",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312975",
-     "title": "Behemoth !",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
-     "status": "now_showing"
-    }
-   ]
-  },
   "linternaute-1166": {
    "name": "Publicis Cinémas",
    "city": "Paris",
@@ -5627,7 +5544,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -5724,6 +5641,89 @@
     }
    ]
   },
+  "linternaute-78": {
+   "name": "Archipel",
+   "city": "Paris",
+   "brand": "",
+   "address": "17 boulevard de Strasbourg, 75010 Paris",
+   "lat": 48.8705,
+   "lng": 2.3547,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "10916649",
+     "title": "Notre salut",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299505",
+     "title": "Merci d'être venu",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299505-merci-d-etre-venu/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11303107",
+     "title": "Marie Madeleine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303107-marie-madeleine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097117",
+     "title": "L'Impératrice rouge",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2097117-l-imperatrice-rouge/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2166596",
+     "title": "Maison de poupée",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2166596-maison-de-poupee/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11304011",
+     "title": "Le Jour de son retour",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11304011-le-jour-de-son-retour/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "3239899",
+     "title": "Persepolis (version restaurée)",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/3239899-persepolis-version-restauree/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11248118",
+     "title": "Les Roches Rouges",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11248118-les-roches-rouges/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-98": {
    "name": "Pathé La Géode",
    "city": "Paris",
@@ -5780,6 +5780,73 @@
     }
    ]
   },
+  "linternaute-86": {
+   "name": "Chaplin Denfert",
+   "city": "Paris",
+   "brand": "",
+   "address": "24 place Denfert-Rochereau, 75014 Paris",
+   "lat": 48.8338,
+   "lng": 2.3309,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "10916649",
+     "title": "Notre salut",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916645",
+     "title": "Minotaure",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916645-minotaure/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "8180003",
+     "title": "Your Monster",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/8180003-your-monster/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-45": {
+   "name": "Le Cinéma du Panthéon",
+   "city": "Paris",
+   "brand": "",
+   "address": "13 rue Victor-Cousin, 75005 Paris",
+   "lat": 48.8475,
+   "lng": 2.3425,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "8919485",
+     "title": "Ari",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/8919485-ari/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2165864",
+     "title": "Les Amants du Pont-Neuf",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2165864-les-amants-du-pont-neuf/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-26": {
    "name": "Nouvel Odéon",
    "city": "Paris",
@@ -5827,31 +5894,89 @@
     }
    ]
   },
-  "linternaute-45": {
-   "name": "Le Cinéma du Panthéon",
+  "linternaute-37": {
+   "name": "Studio 28",
    "city": "Paris",
    "brand": "",
-   "address": "13 rue Victor-Cousin, 75005 Paris",
-   "lat": 48.8475,
-   "lng": 2.3425,
+   "address": "10 rue Tholozé, 75018 Paris",
+   "lat": 48.8861,
+   "lng": 2.3354,
    "fetchedAt": "2026-12-08",
    "films": [
     {
-     "slug": "8919485",
-     "title": "Ari",
+     "slug": "11303119",
+     "title": "L'Affaire Marie-Claire",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/8919485-ari/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303119-l-affaire-marie-claire-ce-qu-on-a-pense-du-film-sur-gisele-halimi-avec-charlotte-gainsbourg/",
      "status": "now_showing"
     },
     {
-     "slug": "2165864",
-     "title": "Les Amants du Pont-Neuf",
+     "slug": "11314215",
+     "title": "Changer l'eau des fleurs",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2165864-les-amants-du-pont-neuf/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-13": {
+   "name": "Studio Galande Beruchet",
+   "city": "Paris",
+   "brand": "",
+   "address": "42 rue Galande, 75005 Paris",
+   "lat": 48.8516,
+   "lng": 2.3471,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "2204758",
+     "title": "Mulholland Drive",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2204758-mulholland-drive-vous-n-avez-rien-compris-on-essaie-de-vous-expliquer-le-film-culte-de-david-lynch/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2203824",
+     "title": "Lost in translation",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2203824-lost-in-translation-que-dit-bob-a-charlotte-a-la-fin-du-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2169556",
+     "title": "Virgin Suicides",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2169556-virgin-suicides/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-49": {
+   "name": "Le Studio des Ursulines",
+   "city": "Paris",
+   "brand": "",
+   "address": "10 rue des Ursulines, 75005 Paris",
+   "lat": 48.8427,
+   "lng": 2.342,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "1829289",
+     "title": "Mamma Mia: Here We Go Again!",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/1829289-mamma-mia-2-pourquoi-meryl-streep-n-est-presque-pas-dans-le-film/",
      "status": "now_showing"
     }
    ]
@@ -5903,44 +6028,6 @@
     }
    ]
   },
-  "linternaute-13": {
-   "name": "Studio Galande Beruchet",
-   "city": "Paris",
-   "brand": "",
-   "address": "42 rue Galande, 75005 Paris",
-   "lat": 48.8516,
-   "lng": 2.3471,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "2204758",
-     "title": "Mulholland Drive",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2204758-mulholland-drive-vous-n-avez-rien-compris-on-essaie-de-vous-expliquer-le-film-culte-de-david-lynch/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2203824",
-     "title": "Lost in translation",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2203824-lost-in-translation-que-dit-bob-a-charlotte-a-la-fin-du-film/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2169556",
-     "title": "Virgin Suicides",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2169556-virgin-suicides/",
-     "status": "now_showing"
-    }
-   ]
-  },
   "linternaute-55": {
    "name": "Le Saint Germain des Près",
    "city": "Paris",
@@ -5979,73 +6066,6 @@
     }
    ]
   },
-  "linternaute-86": {
-   "name": "Chaplin Denfert",
-   "city": "Paris",
-   "brand": "",
-   "address": "24 place Denfert-Rochereau, 75014 Paris",
-   "lat": 48.8338,
-   "lng": 2.3309,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "10916649",
-     "title": "Notre salut",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916645",
-     "title": "Minotaure",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916645-minotaure/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "8180003",
-     "title": "Your Monster",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/8180003-your-monster/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-37": {
-   "name": "Studio 28",
-   "city": "Paris",
-   "brand": "",
-   "address": "10 rue Tholozé, 75018 Paris",
-   "lat": 48.8861,
-   "lng": 2.3354,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11303119",
-     "title": "L'Affaire Marie-Claire",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303119-l-affaire-marie-claire-ce-qu-on-a-pense-du-film-sur-gisele-halimi-avec-charlotte-gainsbourg/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314215",
-     "title": "Changer l'eau des fleurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
-     "status": "now_showing"
-    }
-   ]
-  },
   "linternaute-3108": {
    "name": "Fondation Jérôme Seydoux - Pathé",
    "city": "Paris",
@@ -6071,26 +6091,6 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/1859643-le-fils-du-sheik/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-49": {
-   "name": "Le Studio des Ursulines",
-   "city": "Paris",
-   "brand": "",
-   "address": "10 rue des Ursulines, 75005 Paris",
-   "lat": 48.8427,
-   "lng": 2.342,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "1829289",
-     "title": "Mamma Mia: Here We Go Again!",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1829289-mamma-mia-2-pourquoi-meryl-streep-n-est-presque-pas-dans-le-film/",
      "status": "now_showing"
     }
    ]
@@ -6124,7 +6124,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -6164,7 +6164,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -6250,13 +6250,13 @@
     }
    ]
   },
-  "linternaute-133": {
-   "name": "Cinéma le Prado",
+  "linternaute-468": {
+   "name": "Les 3 Palmes",
    "city": "Marseille",
    "brand": "",
-   "address": "36 avenue du Prado, 13006 Marseille",
-   "lat": 43.2839,
-   "lng": 5.3845,
+   "address": "2 boulevard Léon-Bancal, 13011 Marseille",
+   "lat": 43.2937,
+   "lng": 5.4821,
    "fetchedAt": "2026-12-08",
    "films": [
     {
@@ -6269,12 +6269,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11303119",
-     "title": "L'Affaire Marie-Claire",
+     "slug": "11310315",
+     "title": "Moulin",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303119-l-affaire-marie-claire-ce-qu-on-a-pense-du-film-sur-gisele-halimi-avec-charlotte-gainsbourg/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
      "status": "now_showing"
     },
     {
@@ -6288,7 +6288,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
@@ -6346,7 +6346,144 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311783",
+     "title": "Mon beau-père, ma belle-fille et moi",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312969",
+     "title": "Claude",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312969-claude/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299497",
+     "title": "La Gradiva",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10079407",
+     "title": "Spider-Man Brand New Day",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10079407-spider-man-brand-new-day-le-film-avec-tom-holland-est-deja-l-un-des-films-les-plus-vus-de-tous-les-temps/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-133": {
+   "name": "Cinéma le Prado",
+   "city": "Marseille",
+   "brand": "",
+   "address": "36 avenue du Prado, 13006 Marseille",
+   "lat": 43.2839,
+   "lng": 5.3845,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11309169",
+     "title": "Il faut brûler Maman",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11303119",
+     "title": "L'Affaire Marie-Claire",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303119-l-affaire-marie-claire-ce-qu-on-a-pense-du-film-sur-gisele-halimi-avec-charlotte-gainsbourg/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11309177",
+     "title": "Scrooge",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309177-scrooge-6-ans-apres-la-violente-bataille-judiciaire-johnny-depp-est-de-retour-au-cinema/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "5433313",
+     "title": "Hunger Games : lever de soleil sur la moisson",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311787",
+     "title": "Billie à la croisée des mondes",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310305",
+     "title": "Camembert",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312983",
+     "title": "Astérix-Le Royaume de Nubie",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11305437",
+     "title": "Karma",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11305437-karma-faut-il-voir-le-thriller-de-guillaume-canet-avec-marion-cotillard-notre-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11313559",
+     "title": "Jupiter",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11314215",
+     "title": "Changer l'eau des fleurs",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -6405,13 +6542,13 @@
     }
    ]
   },
-  "linternaute-468": {
-   "name": "Les 3 Palmes",
+  "linternaute-4890": {
+   "name": "Artplexe Canebière",
    "city": "Marseille",
    "brand": "",
-   "address": "2 boulevard Léon-Bancal, 13011 Marseille",
-   "lat": 43.2937,
-   "lng": 5.4821,
+   "address": "125 La Canebière, 13001 Marseille",
+   "lat": 43.2988,
+   "lng": 5.3832,
    "fetchedAt": "2026-12-08",
    "films": [
     {
@@ -6424,28 +6561,10 @@
      "status": "now_showing"
     },
     {
-     "slug": "11310315",
-     "title": "Moulin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11309177",
-     "title": "Scrooge",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309177-scrooge-6-ans-apres-la-violente-bataille-judiciaire-johnny-depp-est-de-retour-au-cinema/",
-     "status": "now_showing"
-    },
-    {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
      "status": "now_showing"
@@ -6478,15 +6597,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "11305437",
-     "title": "Karma",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11305437-karma-faut-il-voir-le-thriller-de-guillaume-canet-avec-marion-cotillard-notre-critique/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11313559",
      "title": "Jupiter",
      "rating": "",
@@ -6501,43 +6611,43 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
      "slug": "11311783",
      "title": "Mon beau-père, ma belle-fille et moi",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
      "status": "now_showing"
     },
     {
-     "slug": "11312969",
-     "title": "Claude",
+     "slug": "11311781",
+     "title": "Paper Tiger",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312969-claude/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
      "status": "now_showing"
     },
     {
-     "slug": "11299497",
-     "title": "La Gradiva",
+     "slug": "11312975",
+     "title": "Behemoth !",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
      "status": "now_showing"
     },
     {
-     "slug": "10079407",
-     "title": "Spider-Man Brand New Day",
+     "slug": "2520249",
+     "title": "La Soif du mal (Preview Version : 1976)",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10079407-spider-man-brand-new-day-le-film-avec-tom-holland-est-deja-l-un-des-films-les-plus-vus-de-tous-les-temps/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2520249-la-soif-du-mal-preview-version-1976/",
      "status": "now_showing"
     }
    ]
@@ -6593,7 +6703,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -6666,116 +6776,6 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11304827-un-peu-avant-minuit/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-4890": {
-   "name": "Artplexe Canebière",
-   "city": "Marseille",
-   "brand": "",
-   "address": "125 La Canebière, 13001 Marseille",
-   "lat": 43.2988,
-   "lng": 5.3832,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11309169",
-     "title": "Il faut brûler Maman",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "5433313",
-     "title": "Hunger Games 6",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310305",
-     "title": "Camembert",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312983",
-     "title": "Astérix-Le Royaume de Nubie",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314215",
-     "title": "Changer l'eau des fleurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311783",
-     "title": "Mon beau-père, ma belle-fille et moi",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312975",
-     "title": "Behemoth !",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2520249",
-     "title": "La Soif du mal (Preview Version : 1976)",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2520249-la-soif-du-mal-preview-version-1976/",
      "status": "now_showing"
     }
    ]
@@ -6955,7 +6955,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -7157,35 +7157,6 @@
     }
    ]
   },
-  "linternaute-2605": {
-   "name": "Château de la Buzine",
-   "city": "Marseille",
-   "brand": "",
-   "address": "56 Traverse de la Buzine, 13011 Marseille",
-   "lat": 43.2957,
-   "lng": 5.5028,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11310315",
-     "title": "Moulin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11304007",
-     "title": "Les Misérables",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304007-les-miserables-faut-il-voir-la-nouvelle-adaptation-du-roman-de-victor-hugo-ce-qu-en-disent-les-critiques/",
-     "status": "now_showing"
-    }
-   ]
-  },
   "linternaute-4341": {
    "name": "La Baleine",
    "city": "Marseille",
@@ -7211,6 +7182,35 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311777-la-libertad-doble/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-2605": {
+   "name": "Château de la Buzine",
+   "city": "Marseille",
+   "brand": "",
+   "address": "56 Traverse de la Buzine, 13011 Marseille",
+   "lat": 43.2957,
+   "lng": 5.5028,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11310315",
+     "title": "Moulin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11304007",
+     "title": "Les Misérables",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11304007-les-miserables-faut-il-voir-la-nouvelle-adaptation-du-roman-de-victor-hugo-ce-qu-en-disent-les-critiques/",
      "status": "now_showing"
     }
    ]
@@ -7271,7 +7271,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -7489,7 +7489,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -7653,7 +7653,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
@@ -7711,7 +7711,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -7824,134 +7824,6 @@
     }
    ]
   },
-  "linternaute-108": {
-   "name": "Pathé Bellecour",
-   "city": "Lyon",
-   "brand": "Pathé",
-   "address": "79 Rue de la République, 69002 Lyon",
-   "lat": 45.7587,
-   "lng": 4.8349,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11309169",
-     "title": "Il faut brûler Maman",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310315",
-     "title": "Moulin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "5433313",
-     "title": "Hunger Games 6",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310305",
-     "title": "Camembert",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312983",
-     "title": "Astérix-Le Royaume de Nubie",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11305437",
-     "title": "Karma",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11305437-karma-faut-il-voir-le-thriller-de-guillaume-canet-avec-marion-cotillard-notre-critique/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314215",
-     "title": "Changer l'eau des fleurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10079407",
-     "title": "Spider-Man Brand New Day",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10079407-spider-man-brand-new-day-le-film-avec-tom-holland-est-deja-l-un-des-films-les-plus-vus-de-tous-les-temps/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312975",
-     "title": "Behemoth !",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
-     "status": "now_showing"
-    }
-   ]
-  },
   "linternaute-464": {
    "name": "UGC Ciné Cité Internationale",
    "city": "Lyon",
@@ -7972,7 +7844,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -8094,6 +7966,134 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10435888-la-bataille-de-gaulle-l-age-de-fer-faut-il-voir-le-blockbuster-historique-a-la-francaise-notre-avis-tranche/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-108": {
+   "name": "Pathé Bellecour",
+   "city": "Lyon",
+   "brand": "Pathé",
+   "address": "79 Rue de la République, 69002 Lyon",
+   "lat": 45.7587,
+   "lng": 4.8349,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11309169",
+     "title": "Il faut brûler Maman",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310315",
+     "title": "Moulin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "5433313",
+     "title": "Hunger Games : lever de soleil sur la moisson",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311787",
+     "title": "Billie à la croisée des mondes",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310305",
+     "title": "Camembert",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312983",
+     "title": "Astérix-Le Royaume de Nubie",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11305437",
+     "title": "Karma",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11305437-karma-faut-il-voir-le-thriller-de-guillaume-canet-avec-marion-cotillard-notre-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11313559",
+     "title": "Jupiter",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11314215",
+     "title": "Changer l'eau des fleurs",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10079407",
+     "title": "Spider-Man Brand New Day",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10079407-spider-man-brand-new-day-le-film-avec-tom-holland-est-deja-l-un-des-films-les-plus-vus-de-tous-les-temps/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312975",
+     "title": "Behemoth !",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
      "status": "now_showing"
     }
    ]
@@ -8690,7 +8690,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
@@ -8748,7 +8748,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -8908,7 +8908,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -9296,7 +9296,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
@@ -9354,7 +9354,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -9442,7 +9442,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
@@ -9491,7 +9491,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -9561,7 +9561,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -9610,7 +9610,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -10003,7 +10003,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
@@ -10052,7 +10052,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -10441,7 +10441,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -10499,7 +10499,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -10617,6 +10617,125 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11285032-kraken/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-156": {
+   "name": "Pathé Comédie",
+   "city": "Montpellier",
+   "brand": "Pathé",
+   "address": "10 Place de la Comédie, 34000 Montpellier",
+   "lat": 43.6091,
+   "lng": 3.8801,
+   "fetchedAt": "2026-12-08",
+   "films": [
+    {
+     "slug": "11309169",
+     "title": "Il faut brûler Maman",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "5433313",
+     "title": "Hunger Games : lever de soleil sur la moisson",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311787",
+     "title": "Billie à la croisée des mondes",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310305",
+     "title": "Camembert",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312983",
+     "title": "Astérix-Le Royaume de Nubie",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11313559",
+     "title": "Jupiter",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11314215",
+     "title": "Changer l'eau des fleurs",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311783",
+     "title": "Mon beau-père, ma belle-fille et moi",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11306679",
+     "title": "Hope",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11306679-hope/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312985",
+     "title": "Mon fils président",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312985-mon-fils-president/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311779",
+     "title": "Forty Love",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311779-forty-love/",
      "status": "now_showing"
     }
    ]
@@ -10781,125 +10900,6 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/8919485-ari/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-156": {
-   "name": "Pathé Comédie",
-   "city": "Montpellier",
-   "brand": "Pathé",
-   "address": "10 Place de la Comédie, 34000 Montpellier",
-   "lat": 43.6091,
-   "lng": 3.8801,
-   "fetchedAt": "2026-12-08",
-   "films": [
-    {
-     "slug": "11309169",
-     "title": "Il faut brûler Maman",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "5433313",
-     "title": "Hunger Games 6",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310305",
-     "title": "Camembert",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312983",
-     "title": "Astérix-Le Royaume de Nubie",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314215",
-     "title": "Changer l'eau des fleurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311783",
-     "title": "Mon beau-père, ma belle-fille et moi",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11306679",
-     "title": "Hope",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11306679-hope/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312985",
-     "title": "Mon fils président",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312985-mon-fils-president/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311779",
-     "title": "Forty Love",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311779-forty-love/",
      "status": "now_showing"
     }
    ]
@@ -11126,7 +11126,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -11425,7 +11425,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -11474,7 +11474,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -11782,7 +11782,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -12009,7 +12009,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -12067,7 +12067,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -12245,7 +12245,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
@@ -12303,7 +12303,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
@@ -12546,7 +12546,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF/VO",
      "releaseDate": null,
@@ -12894,7 +12894,7 @@
     },
     {
      "slug": "5433313",
-     "title": "Hunger Games 6",
+     "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
@@ -12952,7 +12952,7 @@
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-le-film-avec-leila-bekhti-peut-il-faire-concurrence-avec-avengers-et-dune-3/",
      "status": "now_showing"
     },
     {
