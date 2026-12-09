@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T03:16:21.940Z",
+ "updatedAt": "2026-12-09T20:00:44.965Z",
  "territory": "LB",
  "cinemas": {
   "elcinema-lb": {
@@ -24,15 +24,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103638",
-     "title": "Carlo Acutis – The Millennial Saint",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103638/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097394",
      "title": "Focker In-Law",
      "rating": "",
@@ -48,6 +39,15 @@
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103638",
+     "title": "Carlo Acutis – The Millennial Saint",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2103638/",
      "status": "now_showing"
     },
     {
@@ -69,21 +69,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103400",
      "title": "De Gaulle: Resistance",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2103400/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -96,12 +96,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100998",
-     "title": "Hadoota",
+     "slug": "2099108",
+     "title": "Ebenezer",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2100998/",
+     "url": "https://elcinema.com/en/work/2099108/",
      "status": "now_showing"
     },
     {
@@ -114,21 +114,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103006",
      "title": "Chopin, Chopin!",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-12",
      "url": "https://elcinema.com/en/work/2103006/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099108/",
      "status": "now_showing"
     },
     {
@@ -186,15 +186,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1992699",
-     "title": "Al Fajr",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2000-11-22",
-     "url": "https://elcinema.com/en/work/1992699/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2100677",
      "title": "Mamsos",
      "rating": "",
@@ -210,6 +201,24 @@
      "language": "",
      "releaseDate": "2027-02-12",
      "url": "https://elcinema.com/en/work/2096022/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-18",
+     "url": "https://elcinema.com/en/work/2096404/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2096705",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2096705/",
      "status": "coming_soon"
     },
     {
@@ -258,6 +267,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2098614",
+     "title": "Marsupilami",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098614/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2099107",
      "title": "Werwulf",
      "rating": "",
@@ -273,6 +291,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099255/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2099962",
+     "title": "Above the Below",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2099962/",
      "status": "coming_soon"
     },
     {
@@ -312,12 +339,30 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2103307",
+     "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103307/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2103829",
      "title": "Double Oh 7",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2103829/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2103835",
+     "title": "Liste De Mariage 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2103835/",
      "status": "coming_soon"
     },
     {
