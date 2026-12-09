@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T17:43:07.411Z",
+ "updatedAt": "2026-12-09T03:16:14.760Z",
  "territory": "AE",
  "cinemas": {
   "elcinema-ae": {
@@ -12,6 +12,15 @@
      "language": "",
      "releaseDate": "2026-12-08",
      "url": "https://elcinema.com/en/work/2003850/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103902",
+     "title": "Puratawn",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-06",
+     "url": "https://elcinema.com/en/work/2103902/",
      "status": "now_showing"
     },
     {
@@ -42,6 +51,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103836",
+     "title": "Vrushakarma",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103836/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103105",
      "title": "Many Many Happy Returns",
      "rating": "",
@@ -51,21 +69,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103104",
-     "title": "Train",
+     "slug": "2103106",
+     "title": "Eetha",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103104/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103103",
-     "title": "Mayan - Chapter 1",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103103/",
+     "url": "https://elcinema.com/en/work/2103106/",
      "status": "now_showing"
     },
     {
@@ -96,30 +105,57 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103836",
-     "title": "Vrushakarma",
+     "slug": "2103103",
+     "title": "Mayan - Chapter 1",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103836/",
+     "url": "https://elcinema.com/en/work/2103103/",
      "status": "now_showing"
     },
     {
-     "slug": "2103106",
-     "title": "Eetha",
+     "slug": "2103104",
+     "title": "Train",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103106/",
+     "url": "https://elcinema.com/en/work/2103104/",
      "status": "now_showing"
     },
     {
-     "slug": "2098722",
-     "title": "Charbel",
+     "slug": "2103098",
+     "title": "Gunmaaster G9",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2098722/",
+     "url": "https://elcinema.com/en/work/2103098/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103621",
+     "title": "Call",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2103621/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103599",
+     "title": "Grin",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2103599/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103232",
+     "title": "Hail Mary",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2103232/",
      "status": "now_showing"
     },
     {
@@ -129,6 +165,15 @@
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2096575/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098722",
+     "title": "Charbel",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2098722/",
      "status": "now_showing"
     },
     {
@@ -150,21 +195,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103102",
+     "title": "Yeh Prem Mol Liya",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2103102/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2102161",
      "title": "Jahim Al-Abirin",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2102161/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103098",
-     "title": "Gunmaaster G9",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103098/",
      "status": "now_showing"
     },
     {
@@ -177,84 +222,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103102",
-     "title": "Yeh Prem Mol Liya",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103102/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103232",
-     "title": "Hail Mary",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103232/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103599",
-     "title": "Grin",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103599/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097394",
      "title": "Focker In-Law",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-25",
      "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100658",
-     "title": "Fjord",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-24",
-     "url": "https://elcinema.com/en/work/2100658/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098160",
-     "title": "Ghost Soldier",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2098160/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101718",
-     "title": "You Can See Everything",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103111",
-     "title": "A Star in the Sky",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2103111/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103092",
-     "title": "O.M: Operation Mole",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2103092/",
      "status": "now_showing"
     },
     {
@@ -276,6 +249,42 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103111",
+     "title": "A Star in the Sky",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2103111/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103092",
+     "title": "O.M: Operation Mole",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2103092/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098160",
+     "title": "Ghost Soldier",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2098160/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099109",
      "title": "I Play Rocky",
      "rating": "",
@@ -294,21 +303,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099108/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099777",
      "title": "How to Rob a Bank",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-12",
      "url": "https://elcinema.com/en/work/2099777/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099108",
+     "title": "Ebenezer",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2099108/",
      "status": "now_showing"
     },
     {
@@ -411,12 +420,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "2078316",
+     "title": "Wonka",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2023-12-14",
+     "url": "https://elcinema.com/en/work/2078316/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2000012",
      "title": "A Christmas Carol",
      "rating": "",
      "language": "",
      "releaseDate": "2023-12-14",
      "url": "https://elcinema.com/en/work/2000012/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2019356",
+     "title": "Elf",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2023-12-05",
+     "url": "https://elcinema.com/en/work/2019356/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2057282",
+     "title": "The Muppet Christmas Carol",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2022-12-05",
+     "url": "https://elcinema.com/en/work/2057282/",
      "status": "now_showing"
     },
     {
@@ -613,7 +649,7 @@
      "title": "Above the Below",
      "rating": "",
      "language": "",
-     "releaseDate": null,
+     "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2099962/",
      "status": "coming_soon"
     },
@@ -631,7 +667,7 @@
      "title": "Bury the Devil",
      "rating": "",
      "language": "",
-     "releaseDate": null,
+     "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2101205/",
      "status": "coming_soon"
     },

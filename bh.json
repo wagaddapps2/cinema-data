@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-08T17:43:13.788Z",
+ "updatedAt": "2026-12-09T03:16:20.448Z",
  "territory": "BH",
  "cinemas": {
   "elcinema-bh": {
    "name": "Cinemas in Bahrain",
    "films": [
     {
-     "slug": "2103836",
-     "title": "Vrushakarma",
+     "slug": "2099097",
+     "title": "Silent Friend",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2103836/",
+     "releaseDate": "2026-12-09",
+     "url": "https://elcinema.com/en/work/2099097/",
      "status": "now_showing"
     },
     {
@@ -42,12 +42,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103103",
-     "title": "Mayan - Chapter 1",
+     "slug": "2103836",
+     "title": "Vrushakarma",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103103/",
+     "releaseDate": "2026-12-04",
+     "url": "https://elcinema.com/en/work/2103836/",
      "status": "now_showing"
     },
     {
@@ -66,6 +66,15 @@
      "language": "",
      "releaseDate": "2026-12-03",
      "url": "https://elcinema.com/en/work/2103104/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103103",
+     "title": "Mayan - Chapter 1",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103103/",
      "status": "now_showing"
     },
     {
@@ -105,15 +114,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102161",
-     "title": "Jahim Al-Abirin",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2102161/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103232",
      "title": "Hail Mary",
      "rating": "",
@@ -123,12 +123,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099110",
-     "title": "Hexed",
+     "slug": "2102161",
+     "title": "Jahim Al-Abirin",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2099110/",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2102161/",
      "status": "now_showing"
     },
     {
@@ -141,12 +141,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103111",
-     "title": "A Star in the Sky",
+     "slug": "2099110",
+     "title": "Hexed",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2103111/",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -156,6 +156,15 @@
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103111",
+     "title": "A Star in the Sky",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2103111/",
      "status": "now_showing"
     },
     {
@@ -177,15 +186,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099777",
-     "title": "How to Rob a Bank",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-11",
-     "url": "https://elcinema.com/en/work/2099777/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099108",
      "title": "Ebenezer",
      "rating": "",
@@ -195,21 +195,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
+     "slug": "2099777",
+     "title": "How to Rob a Bank",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-04",
-     "url": "https://elcinema.com/en/work/2095318/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098323",
-     "title": "Godzilla Minus Zero",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-04",
-     "url": "https://elcinema.com/en/work/2098323/",
+     "releaseDate": "2026-11-11",
+     "url": "https://elcinema.com/en/work/2099777/",
      "status": "now_showing"
     },
     {
@@ -222,12 +213,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097360",
-     "title": "The Mongoose",
+     "slug": "2098323",
+     "title": "Godzilla Minus Zero",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-10-28",
-     "url": "https://elcinema.com/en/work/2097360/",
+     "releaseDate": "2026-11-04",
+     "url": "https://elcinema.com/en/work/2098323/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-04",
+     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
@@ -451,7 +451,7 @@
      "title": "Above the Below",
      "rating": "",
      "language": "",
-     "releaseDate": null,
+     "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2099962/",
      "status": "coming_soon"
     },
@@ -469,7 +469,7 @@
      "title": "Bury the Devil",
      "rating": "",
      "language": "",
-     "releaseDate": null,
+     "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2101205/",
      "status": "coming_soon"
     },

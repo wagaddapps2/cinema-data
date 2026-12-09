@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-08T17:43:08.986Z",
+ "updatedAt": "2026-12-09T03:16:16.241Z",
  "territory": "SA",
  "cinemas": {
   "elcinema-sa": {
    "name": "Cinemas in Saudi Arabia",
    "films": [
+    {
+     "slug": "2046784",
+     "title": "The Killing of a Sacred Deer",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2046784/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
@@ -12,6 +21,24 @@
      "language": "",
      "releaseDate": "2026-12-03",
      "url": "https://elcinema.com/en/work/2103288/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097637",
+     "title": "Sophia",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2097637/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103106",
+     "title": "Eetha",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103106/",
      "status": "now_showing"
     },
     {
@@ -42,24 +69,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2046784",
-     "title": "The Killing of a Sacred Deer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2046784/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097637",
-     "title": "Sophia",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2097637/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099761",
      "title": "Maatrubhumi",
      "rating": "",
@@ -78,24 +87,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103106",
-     "title": "Eetha",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103106/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099776",
-     "title": "Violent Night 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-02",
-     "url": "https://elcinema.com/en/work/2099776/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2095523",
      "title": "Maserati: The Brothers",
      "rating": "",
@@ -105,12 +96,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100658",
-     "title": "Fjord",
+     "slug": "2099776",
+     "title": "Violent Night 2",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2100658/",
+     "releaseDate": "2026-12-02",
+     "url": "https://elcinema.com/en/work/2099776/",
      "status": "now_showing"
     },
     {
@@ -129,6 +120,15 @@
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2103227/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100658",
+     "title": "Fjord",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2100658/",
      "status": "now_showing"
     },
     {
@@ -186,15 +186,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102161",
-     "title": "Jahim Al-Abirin",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2102161/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103092",
      "title": "O.M: Operation Mole",
      "rating": "",
@@ -204,12 +195,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099109",
-     "title": "I Play Rocky",
+     "slug": "2102161",
+     "title": "Jahim Al-Abirin",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2099109/",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2102161/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2054821",
+     "title": "At Eternity's Gate",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2054821/",
      "status": "now_showing"
     },
     {
@@ -222,12 +222,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101989",
-     "title": "Crypto",
+     "slug": "2099109",
+     "title": "I Play Rocky",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2101989/",
+     "url": "https://elcinema.com/en/work/2099109/",
      "status": "now_showing"
     },
     {
@@ -237,6 +237,24 @@
      "language": "",
      "releaseDate": "2026-11-18",
      "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101989",
+     "title": "Crypto",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2101989/",
      "status": "now_showing"
     },
     {
@@ -276,21 +294,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2088495",
-     "title": "Wildwood",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-10-28",
-     "url": "https://elcinema.com/en/work/2088495/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099119",
      "title": "Sense and Sensibility",
      "rating": "",
      "language": "",
      "releaseDate": "2026-10-28",
      "url": "https://elcinema.com/en/work/2099119/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2088495",
+     "title": "Wildwood",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-10-28",
+     "url": "https://elcinema.com/en/work/2088495/",
      "status": "now_showing"
     },
     {
@@ -327,6 +345,15 @@
      "language": "",
      "releaseDate": "2026-08-27",
      "url": "https://elcinema.com/en/work/2042469/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2093913",
+     "title": "Sentimental Value",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-08-06",
+     "url": "https://elcinema.com/en/work/2093913/",
      "status": "now_showing"
     },
     {
@@ -550,7 +577,7 @@
      "title": "Above the Below",
      "rating": "",
      "language": "",
-     "releaseDate": null,
+     "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2099962/",
      "status": "coming_soon"
     },
@@ -568,7 +595,7 @@
      "title": "Bury the Devil",
      "rating": "",
      "language": "",
-     "releaseDate": null,
+     "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2101205/",
      "status": "coming_soon"
     },

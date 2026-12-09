@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T17:43:11.123Z",
+ "updatedAt": "2026-12-09T03:16:18.609Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
@@ -150,12 +150,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103090",
-     "title": "Three Wishes for Cinderella",
+     "slug": "2103092",
+     "title": "O.M: Operation Mole",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2103090/",
+     "url": "https://elcinema.com/en/work/2103092/",
      "status": "now_showing"
     },
     {
@@ -177,12 +177,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103092",
-     "title": "O.M: Operation Mole",
+     "slug": "2103090",
+     "title": "Three Wishes for Cinderella",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2103092/",
+     "url": "https://elcinema.com/en/work/2103090/",
      "status": "now_showing"
     },
     {
@@ -222,21 +222,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-11",
-     "url": "https://elcinema.com/en/work/2099108/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-11",
      "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099108",
+     "title": "Ebenezer",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-11",
+     "url": "https://elcinema.com/en/work/2099108/",
      "status": "now_showing"
     },
     {
@@ -264,15 +264,6 @@
      "language": "",
      "releaseDate": "2026-10-29",
      "url": "https://elcinema.com/en/work/2099119/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101651",
-     "title": "The Dino Family",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-10-22",
-     "url": "https://elcinema.com/en/work/2101651/",
      "status": "now_showing"
     },
     {
@@ -532,7 +523,7 @@
      "title": "Above the Below",
      "rating": "",
      "language": "",
-     "releaseDate": null,
+     "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2099962/",
      "status": "coming_soon"
     },
@@ -550,7 +541,7 @@
      "title": "Bury the Devil",
      "rating": "",
      "language": "",
-     "releaseDate": null,
+     "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2101205/",
      "status": "coming_soon"
     },
