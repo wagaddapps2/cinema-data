@@ -1,17 +1,53 @@
 {
- "updatedAt": "2026-12-09T20:00:45.921Z",
+ "updatedAt": "2026-12-10T13:04:50.653Z",
  "territory": "JO",
  "cinemas": {
   "elcinema-jo": {
    "name": "Cinemas in Jordan",
    "films": [
     {
-     "slug": "2095523",
-     "title": "Maserati: The Brothers",
+     "slug": "2101650",
+     "title": "Monster Mia",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2095523/",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2101650/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099962",
+     "title": "Above the Below",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2099962/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096705",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2096705/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097637",
+     "title": "Sophia",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2097637/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103856",
+     "title": "The Gentleman",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103856/",
      "status": "now_showing"
     },
     {
@@ -42,21 +78,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101718",
-     "title": "You Can See Everything",
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102161",
-     "title": "Jahim Al-Abirin",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2102161/",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -69,30 +96,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-12",
      "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
@@ -105,12 +114,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095765",
-     "title": "Spider-Man: Brand New Day - Extended Footage",
+     "slug": "2095329",
+     "title": "The Odyssey",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-07-30",
-     "url": "https://elcinema.com/en/work/2095765/",
+     "releaseDate": "2026-07-16",
+     "url": "https://elcinema.com/en/work/2095329/",
      "status": "now_showing"
     },
     {
@@ -120,24 +129,6 @@
      "language": "",
      "releaseDate": "2026-06-02",
      "url": "https://elcinema.com/en/work/2100354/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2078310",
-     "title": "Dune: Part Two",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2024-02-26",
-     "url": "https://elcinema.com/en/work/2078310/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2056979",
-     "title": "Dune",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2021-09-23",
-     "url": "https://elcinema.com/en/work/2056979/",
      "status": "now_showing"
     },
     {
@@ -156,33 +147,6 @@
      "language": "",
      "releaseDate": "2027-02-12",
      "url": "https://elcinema.com/en/work/2096022/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-18",
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2096705",
-     "title": "Jumbo",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2096705/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-17",
-     "url": "https://elcinema.com/en/work/2097036/",
      "status": "coming_soon"
     },
     {
@@ -249,15 +213,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2099962",
-     "title": "Above the Below",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2099962/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2101516",
      "title": "The Further Mis-Adventures of Cliff Booth",
      "rating": "",
@@ -304,29 +259,20 @@
     },
     {
      "slug": "2103829",
-     "title": "Double Oh 7",
+     "title": "Sabaa",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-10",
+     "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103829/",
      "status": "coming_soon"
     },
     {
      "slug": "2103835",
-     "title": "Liste De Mariage 2",
+     "title": "Qaymt Al Zawag",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2103835/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103848",
-     "title": "Six to Six",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103848/",
      "status": "coming_soon"
     }
    ]

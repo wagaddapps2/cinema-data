@@ -1,10 +1,46 @@
 {
- "updatedAt": "2026-12-09T20:00:33.033Z",
+ "updatedAt": "2026-12-10T13:04:39.942Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
+    {
+     "slug": "2103599",
+     "title": "Grin",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103599/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099962",
+     "title": "Above the Below",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2099962/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096705",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2096705/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101205",
+     "title": "Bury the Devil",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2101205/",
+     "status": "now_showing"
+    },
     {
      "slug": "2095523",
      "title": "Maserati: The Brothers",
@@ -33,6 +69,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097394",
      "title": "Focker In-Law",
      "rating": "",
@@ -42,12 +87,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101718",
-     "title": "You Can See Everything",
+     "slug": "2097637",
+     "title": "Sophia",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2101718/",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2097637/",
      "status": "now_showing"
     },
     {
@@ -60,12 +105,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102527",
-     "title": "Belkis",
+     "slug": "2099109",
+     "title": "I Play Rocky",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2102527/",
+     "url": "https://elcinema.com/en/work/2099109/",
      "status": "now_showing"
     },
     {
@@ -78,21 +123,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099109",
-     "title": "I Play Rocky",
+     "slug": "2102527",
+     "title": "Belkis",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2099109/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099122",
-     "title": "Forgotten Island",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2099122/",
+     "url": "https://elcinema.com/en/work/2102527/",
      "status": "now_showing"
     },
     {
@@ -123,15 +159,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099777",
-     "title": "How to Rob a Bank",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099777/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
@@ -141,21 +168,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2095318/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2102069",
      "title": "Üç Harfliler: Mühür",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-05",
      "url": "https://elcinema.com/en/work/2102069/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-05",
+     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
@@ -231,12 +258,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "2095329",
+     "title": "The Odyssey",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-07-16",
+     "url": "https://elcinema.com/en/work/2095329/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2093181",
      "title": "Saqr w Kanarya",
      "rating": "",
      "language": "",
      "releaseDate": "2026-06-24",
      "url": "https://elcinema.com/en/work/2093181/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2078310",
+     "title": "Dune: Part Two",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2024-02-28",
+     "url": "https://elcinema.com/en/work/2078310/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2056979",
+     "title": "Dune",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2021-09-22",
+     "url": "https://elcinema.com/en/work/2056979/",
      "status": "now_showing"
     },
     {
@@ -285,39 +339,12 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-18",
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2096705",
-     "title": "Jumbo",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2096705/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2096915",
      "title": "Chickenhare and the Secret of the Groundhog",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2096915/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-17",
-     "url": "https://elcinema.com/en/work/2097036/",
      "status": "coming_soon"
     },
     {
@@ -408,15 +435,6 @@
      "language": "",
      "releaseDate": "2027-01-01",
      "url": "https://elcinema.com/en/work/2099951/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099962",
-     "title": "Above the Below",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2099962/",
      "status": "coming_soon"
     },
     {

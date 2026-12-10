@@ -1,10 +1,37 @@
 {
- "updatedAt": "2026-12-09T20:00:46.709Z",
+ "updatedAt": "2026-12-10T13:04:51.859Z",
  "territory": "SY",
  "cinemas": {
   "elcinema-sy": {
    "name": "Cinemas in Syria",
    "films": [
+    {
+     "slug": "2102126",
+     "title": "In a Holidaze",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2102126/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2076709",
+     "title": "Scrooge: A Christmas Carol",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2076709/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100835",
+     "title": "Lela Bazit Khalis",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2100835/",
+     "status": "now_showing"
+    },
     {
      "slug": "2098155",
      "title": "Clayface",
@@ -15,30 +42,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103862",
-     "title": "Center Stage for Murder",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103862/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -60,6 +69,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2102532",
+     "title": "The Rocket from Calabuch",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-10-29",
+     "url": "https://elcinema.com/en/work/2102532/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2095765",
      "title": "Spider-Man: Brand New Day - Extended Footage",
      "rating": "",
@@ -69,39 +87,39 @@
      "status": "now_showing"
     },
     {
-     "slug": "2084940",
-     "title": "Deep Water",
+     "slug": "2004287",
+     "title": "Ice Age: Continental Drift",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-06-25",
-     "url": "https://elcinema.com/en/work/2084940/",
+     "releaseDate": "2026-07-09",
+     "url": "https://elcinema.com/en/work/2004287/",
      "status": "now_showing"
     },
     {
-     "slug": "2033248",
-     "title": "Inside Out",
+     "slug": "2095531",
+     "title": "Hoppers",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-05-21",
-     "url": "https://elcinema.com/en/work/2033248/",
+     "releaseDate": "2026-03-19",
+     "url": "https://elcinema.com/en/work/2095531/",
      "status": "now_showing"
     },
     {
-     "slug": "2086212",
-     "title": "In Your Dreams",
+     "slug": "2075155",
+     "title": "Luck",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-01-01",
-     "url": "https://elcinema.com/en/work/2086212/",
+     "releaseDate": "2024-08-04",
+     "url": "https://elcinema.com/en/work/2075155/",
      "status": "now_showing"
     },
     {
-     "slug": "2048211",
-     "title": "Red Shoes and the Seven Dwarfs",
+     "slug": "2083019",
+     "title": "Inside Out 2",
      "rating": "",
      "language": "",
-     "releaseDate": "2024-07-24",
-     "url": "https://elcinema.com/en/work/2048211/",
+     "releaseDate": "2024-06-16",
+     "url": "https://elcinema.com/en/work/2083019/",
      "status": "now_showing"
     },
     {
@@ -120,33 +138,6 @@
      "language": "",
      "releaseDate": "2027-02-12",
      "url": "https://elcinema.com/en/work/2096022/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-18",
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2096705",
-     "title": "Jumbo",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2096705/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-17",
-     "url": "https://elcinema.com/en/work/2097036/",
      "status": "coming_soon"
     },
     {
@@ -213,15 +204,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2099962",
-     "title": "Above the Below",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2099962/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2101516",
      "title": "The Further Mis-Adventures of Cliff Booth",
      "rating": "",
@@ -268,29 +250,20 @@
     },
     {
      "slug": "2103829",
-     "title": "Double Oh 7",
+     "title": "Sabaa",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-10",
+     "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103829/",
      "status": "coming_soon"
     },
     {
      "slug": "2103835",
-     "title": "Liste De Mariage 2",
+     "title": "Qaymt Al Zawag",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2103835/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103848",
-     "title": "Six to Six",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103848/",
      "status": "coming_soon"
     }
    ]
