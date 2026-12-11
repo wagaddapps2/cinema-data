@@ -1,10 +1,46 @@
 {
- "updatedAt": "2026-12-10T13:04:50.051Z",
+ "updatedAt": "2026-12-11T08:55:55.803Z",
  "territory": "LB",
  "cinemas": {
   "elcinema-lb": {
    "name": "Cinemas in Lebanon",
    "films": [
+    {
+     "slug": "2099962",
+     "title": "Above the Below",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2099962/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103856",
+     "title": "The Gentleman",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103856/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103848",
+     "title": "Six to Six",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103848/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096705",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2096705/",
+     "status": "now_showing"
+    },
     {
      "slug": "2097637",
      "title": "Sophia",
@@ -21,42 +57,6 @@
      "language": "",
      "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2101650/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103848",
-     "title": "Six to Six",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103848/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103856",
-     "title": "The Gentleman",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103856/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096705",
-     "title": "Jumbo",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2096705/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099962",
-     "title": "Above the Below",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2099962/",
      "status": "now_showing"
     },
     {
@@ -78,21 +78,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101718",
-     "title": "You Can See Everything",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097394",
      "title": "Focker In-Law",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2097394/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103638",
+     "title": "Carlo Acutis – The Millennial Saint",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2103638/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2101718/",
      "status": "now_showing"
     },
     {
@@ -114,6 +123,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103400",
      "title": "De Gaulle: Resistance",
      "rating": "",
@@ -123,12 +141,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
+     "slug": "2100998",
+     "title": "Hadoota",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2095116/",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -150,15 +168,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103006",
      "title": "Chopin, Chopin!",
      "rating": "",
@@ -174,6 +183,15 @@
      "language": "",
      "releaseDate": "2026-11-05",
      "url": "https://elcinema.com/en/work/2095318/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095765",
+     "title": "Spider-Man: Brand New Day - Extended Footage",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-07-30",
+     "url": "https://elcinema.com/en/work/2095765/",
      "status": "now_showing"
     },
     {
@@ -244,7 +262,7 @@
      "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-11",
+     "releaseDate": null,
      "url": "https://elcinema.com/en/work/2098162/",
      "status": "coming_soon"
     },

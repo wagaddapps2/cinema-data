@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T13:03:00.536Z",
+ "updatedAt": "2026-12-11T08:54:07.169Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -67,14 +67,6 @@
      "rating": "PG12",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/spider-man-brand-new-brand-new-day",
-     "status": "now_showing"
-    },
-    {
-     "slug": "above-the-below",
-     "title": "Above the Below",
-     "rating": "PG12",
-     "language": "English",
-     "url": "https://kwt.voxcinemas.com/movies/above-the-below",
      "status": "now_showing"
     },
     {
@@ -369,6 +361,15 @@
    "name": "Grand Hamra",
    "films": [
     {
+     "slug": "maserati-the-brothers",
+     "title": "MASERATI: THE BROTHERS",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/maserati-the-brothers/en",
+     "status": "now_showing"
+    },
+    {
      "slug": "the-odyssey-rerelease",
      "title": "THE ODYSSEY (RERELEASE)",
      "rating": "R15",
@@ -387,24 +388,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "as-good-as-dead-2",
-     "title": "AS GOOD AS DEAD 2",
-     "rating": "R15",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/as-good-as-dead-2/en",
-     "status": "now_showing"
-    },
-    {
-     "slug": "above-the-below",
-     "title": "ABOVE THE BELOW",
-     "rating": "PG12",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/above-the-below/en",
-     "status": "now_showing"
-    },
-    {
      "slug": "jumbo",
      "title": "JUMBO",
      "rating": "PG",
@@ -420,6 +403,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/a-spring-in-imroz/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "as-good-as-dead-2",
+     "title": "AS GOOD AS DEAD 2",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/as-good-as-dead-2/en",
      "status": "now_showing"
     },
     {
@@ -527,6 +519,15 @@
    "name": "Grand Al Andalus",
    "films": [
     {
+     "slug": "maserati-the-brothers",
+     "title": "MASERATI: THE BROTHERS",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/maserati-the-brothers/en",
+     "status": "now_showing"
+    },
+    {
      "slug": "the-odyssey-rerelease",
      "title": "THE ODYSSEY (RERELEASE)",
      "rating": "R15",
@@ -545,24 +546,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "as-good-as-dead-2",
-     "title": "AS GOOD AS DEAD 2",
-     "rating": "R15",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/as-good-as-dead-2/en",
-     "status": "now_showing"
-    },
-    {
-     "slug": "above-the-below",
-     "title": "ABOVE THE BELOW",
-     "rating": "PG12",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/above-the-below/en",
-     "status": "now_showing"
-    },
-    {
      "slug": "jumbo",
      "title": "JUMBO",
      "rating": "PG",
@@ -578,6 +561,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/a-spring-in-imroz/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "as-good-as-dead-2",
+     "title": "AS GOOD AS DEAD 2",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/as-good-as-dead-2/en",
      "status": "now_showing"
     },
     {
@@ -813,7 +805,7 @@
     {
      "slug": "the-angry-birds-movie-3-english",
      "title": "The Angry Birds Movie 3",
-     "rating": "",
+     "rating": "PG",
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/the-angry-birds-movie-3-english",
@@ -822,7 +814,7 @@
     {
      "slug": "the-angry-birds-movie-3-arabic",
      "title": "The Angry Birds Movie 3",
-     "rating": "",
+     "rating": "PG",
      "language": "Arabic",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/the-angry-birds-movie-3-arabic",
@@ -1124,7 +1116,7 @@
     {
      "slug": "the-angry-birds-movie-3-english",
      "title": "The Angry Birds Movie 3",
-     "rating": "",
+     "rating": "PG",
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/the-angry-birds-movie-3-english",
@@ -1133,7 +1125,7 @@
     {
      "slug": "the-angry-birds-movie-3-arabic",
      "title": "The Angry Birds Movie 3",
-     "rating": "",
+     "rating": "PG",
      "language": "Arabic",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/the-angry-birds-movie-3-arabic",
@@ -1298,15 +1290,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
@@ -1316,84 +1299,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099108/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099109",
-     "title": "I Play Rocky",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099109/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095765",
-     "title": "Spider-Man: Brand New Day - Extended Footage",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095765/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099776",
-     "title": "Violent Night 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099776/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099761",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099761/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095523",
-     "title": "Maserati: The Brothers",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095523/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101205/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103117",
-     "title": "As Good As Dead 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103117/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103859",
      "title": "lmroz'da Bahar",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103859/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -1424,12 +1344,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099109",
+     "title": "I Play Rocky",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099109/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2095318",
      "title": "The Cat in the Hat",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095318/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095765",
+     "title": "Spider-Man: Brand New Day - Extended Footage",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095765/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101205",
+     "title": "Bury the Devil",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2101205/",
      "status": "now_showing"
     },
     {
@@ -1442,12 +1389,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2056979",
-     "title": "Dune",
+     "slug": "2078310",
+     "title": "Dune: Part Two",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2056979/",
+     "url": "https://elcinema.com/en/work/2078310/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103117",
+     "title": "As Good As Dead 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103117/",
      "status": "now_showing"
     },
     {
@@ -1460,6 +1416,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099761",
+     "title": "Maatrubhumi",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099761/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2102161",
      "title": "Jahim Al-Abirin",
      "rating": "",
@@ -1469,12 +1434,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2078310",
-     "title": "Dune: Part Two",
+     "slug": "2056979",
+     "title": "Dune",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2078310/",
+     "url": "https://elcinema.com/en/work/2056979/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095523",
+     "title": "Maserati: The Brothers",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095523/",
      "status": "now_showing"
     },
     {
@@ -1493,6 +1467,24 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2101989/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099776",
+     "title": "Violent Night 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099776/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099108",
+     "title": "Ebenezer",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099108/",
      "status": "now_showing"
     }
    ]
@@ -1551,15 +1543,6 @@
    "name": "Cinescape Ajial",
    "films": [
     {
-     "slug": "2103232",
-     "title": "Hail Mary",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103232/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103103",
      "title": "Mayan - Chapter 1",
      "rating": "",
@@ -1578,6 +1561,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103232",
+     "title": "Hail Mary",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103232/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103106",
      "title": "Eetha",
      "rating": "",
@@ -1591,15 +1583,6 @@
   "cinescape-3101208": {
    "name": "Cinescape Al Kout",
    "films": [
-    {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
     {
      "slug": "2100998",
      "title": "Hadoota",
@@ -1616,51 +1599,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095765/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099761",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099761/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101205/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095329",
-     "title": "The Odyssey",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095329/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103117",
-     "title": "As Good As Dead 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103117/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099776",
-     "title": "Violent Night 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099776/",
      "status": "now_showing"
     },
     {
@@ -1682,44 +1620,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099761",
+     "title": "Maatrubhumi",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099761/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103106",
      "title": "Eetha",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103106/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102161",
-     "title": "Jahim Al-Abirin",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102161/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "cinescape-3101210": {
-   "name": "Cinescape Avenues",
-   "films": [
-    {
-     "slug": "2095329",
-     "title": "The Odyssey",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095329/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -1732,6 +1647,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2101205",
      "title": "Bury the Devil",
      "rating": "",
@@ -1741,12 +1665,53 @@
      "status": "now_showing"
     },
     {
-     "slug": "2096705",
-     "title": "Jumbo",
+     "slug": "2095329",
+     "title": "The Odyssey",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096705/",
+     "url": "https://elcinema.com/en/work/2095329/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102161",
+     "title": "Jahim Al-Abirin",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102161/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099776",
+     "title": "Violent Night 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099776/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "cinescape-3101210": {
+   "name": "Cinescape Avenues",
+   "films": [
+    {
+     "slug": "2101205",
+     "title": "Bury the Devil",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2101205/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -1786,12 +1751,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103117",
+     "title": "As Good As Dead 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103117/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2095116",
      "title": "The Hunger Games: Sunrise on the Reaping",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096705",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096705/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095329",
+     "title": "The Odyssey",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095329/",
      "status": "now_showing"
     },
     {
@@ -1827,6 +1819,33 @@
      "status": "now_showing"
     },
     {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101205",
+     "title": "Bury the Devil",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2101205/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095765",
+     "title": "Spider-Man: Brand New Day - Extended Footage",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095765/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103859",
      "title": "lmroz'da Bahar",
      "rating": "",
@@ -1834,102 +1853,12 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103859/",
      "status": "now_showing"
-    },
-    {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101205/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095765",
-     "title": "Spider-Man: Brand New Day - Extended Footage",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095765/",
-     "status": "now_showing"
     }
    ]
   },
   "cinescape-3101460": {
    "name": "Cinescape Assima",
    "films": [
-    {
-     "slug": "2095765",
-     "title": "Spider-Man: Brand New Day - Extended Footage",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095765/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099761",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099761/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103117",
-     "title": "As Good As Dead 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103117/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101205/",
-     "status": "now_showing"
-    },
     {
      "slug": "2101989",
      "title": "Crypto",
@@ -1949,12 +1878,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2095329",
      "title": "The Odyssey",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095329/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -1967,12 +1914,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "2101205",
+     "title": "Bury the Devil",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2101205/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2096705",
      "title": "Jumbo",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2096705/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097394",
+     "title": "Focker In-Law",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097394/",
      "status": "now_showing"
     },
     {
@@ -1994,21 +1968,39 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099110",
-     "title": "Hexed",
+     "slug": "2095765",
+     "title": "Spider-Man: Brand New Day - Extended Footage",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099110/",
+     "url": "https://elcinema.com/en/work/2095765/",
      "status": "now_showing"
     },
     {
-     "slug": "2056979",
-     "title": "Dune",
+     "slug": "2078310",
+     "title": "Dune: Part Two",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2056979/",
+     "url": "https://elcinema.com/en/work/2078310/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099761",
+     "title": "Maatrubhumi",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099761/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103117",
+     "title": "As Good As Dead 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103117/",
      "status": "now_showing"
     },
     {
@@ -2039,12 +2031,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2078310",
-     "title": "Dune: Part Two",
+     "slug": "2056979",
+     "title": "Dune",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2078310/",
+     "url": "https://elcinema.com/en/work/2056979/",
      "status": "now_showing"
     }
    ]
