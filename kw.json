@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T05:08:28.520Z",
+ "updatedAt": "2026-12-12T21:35:10.369Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -8,7 +8,7 @@
     {
      "slug": "dune-part-three",
      "title": "Dune: Part Three",
-     "rating": "18TC",
+     "rating": "R15",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/dune-part-three",
      "status": "now_showing"
@@ -16,7 +16,7 @@
     {
      "slug": "hadoota-arabic",
      "title": "Hadoota",
-     "rating": "18TC",
+     "rating": "PG12",
      "language": "Arabic",
      "url": "https://kwt.voxcinemas.com/movies/hadoota-arabic",
      "status": "now_showing"
@@ -24,7 +24,7 @@
     {
      "slug": "the-hunger-games-sunrise-on-the-reaping",
      "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "18TC",
+     "rating": "R15",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/the-hunger-games-sunrise-on-the-reaping",
      "status": "now_showing"
@@ -40,7 +40,7 @@
     {
      "slug": "violent-night-2",
      "title": "Violent Night 2",
-     "rating": "18TC",
+     "rating": "R18",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/violent-night-2",
      "status": "now_showing"
@@ -56,7 +56,7 @@
     {
      "slug": "hexed",
      "title": "Hexed",
-     "rating": "18TC",
+     "rating": "PG",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/hexed",
      "status": "now_showing"
@@ -80,7 +80,7 @@
     {
      "slug": "dune-part-one-re-release",
      "title": "Dune: Part One (Re-Release)",
-     "rating": "18TC",
+     "rating": "R15",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/dune-part-one-re-release",
      "status": "now_showing"
@@ -88,7 +88,7 @@
     {
      "slug": "dune-part-two-re-release",
      "title": "Dune: Part Two (Re-Release)",
-     "rating": "18TC",
+     "rating": "R15",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/dune-part-two-re-release",
      "status": "now_showing"
@@ -96,7 +96,7 @@
     {
      "slug": "focker-in-law",
      "title": "Focker In-Law",
-     "rating": "18TC",
+     "rating": "R18",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/focker-in-law",
      "status": "now_showing"
@@ -104,7 +104,7 @@
     {
      "slug": "the-cat-in-the-hat",
      "title": "The Cat In The Hat",
-     "rating": "18TC",
+     "rating": "PG",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/the-cat-in-the-hat",
      "status": "now_showing"
@@ -360,15 +360,6 @@
   "grand-1": {
    "name": "Grand Hamra",
    "films": [
-    {
-     "slug": "maserati-the-brothers",
-     "title": "MASERATI: THE BROTHERS",
-     "rating": "PG12",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/maserati-the-brothers/en",
-     "status": "now_showing"
-    },
     {
      "slug": "the-odyssey-rerelease",
      "title": "THE ODYSSEY (RERELEASE)",
@@ -839,6 +830,33 @@
      "status": "coming_soon"
     },
     {
+     "slug": "al-oyoon-al-sahera-saudi-arabic",
+     "title": "Al Oyoon Al Sahera-Saudi",
+     "rating": "",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/al-oyoon-al-sahera-saudi-arabic",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "mamsous-arabic",
+     "title": "Mamsous",
+     "rating": "",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "pendulum-english",
+     "title": "Pendulum",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/pendulum-english",
+     "status": "coming_soon"
+    },
+    {
      "slug": "the-angry-birds-movie-3-english",
      "title": "The Angry Birds Movie 3",
      "rating": "PG",
@@ -908,6 +926,15 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/werwulf-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "visitation-english",
+     "title": "Visitation",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/visitation-english",
      "status": "coming_soon"
     },
     {
@@ -1150,6 +1177,33 @@
      "status": "coming_soon"
     },
     {
+     "slug": "al-oyoon-al-sahera-saudi-arabic",
+     "title": "Al Oyoon Al Sahera-Saudi",
+     "rating": "",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/al-oyoon-al-sahera-saudi-arabic",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "mamsous-arabic",
+     "title": "Mamsous",
+     "rating": "",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "pendulum-english",
+     "title": "Pendulum",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/pendulum-english",
+     "status": "coming_soon"
+    },
+    {
      "slug": "the-angry-birds-movie-3-english",
      "title": "The Angry Birds Movie 3",
      "rating": "PG",
@@ -1219,6 +1273,15 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/werwulf-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "visitation-english",
+     "title": "Visitation",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/visitation-english",
      "status": "coming_soon"
     },
     {
@@ -2168,6 +2231,33 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001437",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "a-mouse-hunt-for-christmas/9999001578",
+     "title": "A MOUSE HUNT FOR CHRISTMAS",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/a-mouse-hunt-for-christmas/9999001578",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "dune-part-three/9999001579",
+     "title": "DUNE: PART THREE",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001579",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "avengers-doomsday/9999001580",
+     "title": "AVENGERS: DOOMSDAY",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/avengers-doomsday/9999001580",
      "status": "coming_soon"
     },
     {
