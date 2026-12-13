@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-12T21:36:43.656Z",
+ "updatedAt": "2026-12-13T11:46:09.528Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
     {
-     "slug": "2103599",
-     "title": "Grin",
+     "slug": "2103303",
+     "title": "SWAN LAKE OPERA",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103599/",
+     "releaseDate": "2026-12-13",
+     "url": "https://elcinema.com/en/work/2103303/",
      "status": "now_showing"
     },
     {
@@ -30,6 +30,15 @@
      "language": "",
      "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2096705/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103599",
+     "title": "Grin",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103599/",
      "status": "now_showing"
     },
     {
@@ -60,6 +69,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2097394",
+     "title": "Focker In-Law",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2097394/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
@@ -87,15 +105,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2100835",
      "title": "Lela Bazit Khalis",
      "rating": "",
@@ -105,21 +114,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099109",
      "title": "I Play Rocky",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2099109/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {

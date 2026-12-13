@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T21:35:10.369Z",
+ "updatedAt": "2026-12-13T11:44:42.116Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -160,7 +160,23 @@
     {
      "slug": "avengers-doomsday",
      "title": "Avengers: Doomsday",
-     "rating": "18TC",
+     "rating": "PG12",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/avengers-doomsday",
+     "status": "now_showing"
+    },
+    {
+     "slug": "avengers-doomsday-infinity-vision",
+     "title": "Avengers: Doomsday (Infinity Vision)",
+     "rating": "PG12",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
+     "status": "now_showing"
+    },
+    {
+     "slug": "avengers-doomsday",
+     "title": "Avengers: Doomsday",
+     "rating": "PG12",
      "language": "English",
      "releaseDate": "2026-12-16",
      "url": "https://kwt.voxcinemas.com/movies/avengers-doomsday",
@@ -169,7 +185,7 @@
     {
      "slug": "avengers-doomsday-infinity-vision",
      "title": "Avengers: Doomsday (Infinity Vision)",
-     "rating": "18TC",
+     "rating": "PG12",
      "language": "English",
      "releaseDate": "2026-12-16",
      "url": "https://kwt.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
@@ -361,6 +377,15 @@
    "name": "Grand Hamra",
    "films": [
     {
+     "slug": "maserati-the-brothers",
+     "title": "MASERATI: THE BROTHERS",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/maserati-the-brothers/en",
+     "status": "now_showing"
+    },
+    {
      "slug": "the-odyssey-rerelease",
      "title": "THE ODYSSEY (RERELEASE)",
      "rating": "R15",
@@ -403,6 +428,24 @@
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/as-good-as-dead-2/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "avengers-doomsday",
+     "title": "AVENGERS DOOMSDAY",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "avengers-doomsday-infinity-vision",
+     "title": "AVENGERS DOOMSDAY (INFINITY VISION)",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday-infinity-vision/en",
      "status": "now_showing"
     },
     {
@@ -475,15 +518,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/the-beekeeper-2/en",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "avengers-doomsday",
-     "title": "AVENGERS DOOMSDAY",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday/en",
      "status": "coming_soon"
     },
     {
@@ -579,6 +613,24 @@
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/as-good-as-dead-2/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "avengers-doomsday",
+     "title": "AVENGERS DOOMSDAY",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "avengers-doomsday-infinity-vision",
+     "title": "AVENGERS DOOMSDAY (INFINITY VISION)",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday-infinity-vision/en",
      "status": "now_showing"
     },
     {
@@ -681,15 +733,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "avengers-doomsday",
-     "title": "AVENGERS DOOMSDAY",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday/en",
-     "status": "coming_soon"
-    },
-    {
      "slug": "november-1963",
      "title": "&#xA0;NOVEMBER 1963",
      "rating": "",
@@ -785,15 +828,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "avengers-doomsday-english",
-     "title": "Avengers: Doomsday",
-     "rating": "PG12",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/avengers-doomsday-english",
-     "status": "coming_soon"
-    },
-    {
      "slug": "a-mouse-hunt-for-christmas-english",
      "title": "A Mouse Hunt for Christmas",
      "rating": "PG",
@@ -805,7 +839,7 @@
     {
      "slug": "makkal-kaavalan-tamil",
      "title": "Makkal Kaavalan",
-     "rating": "",
+     "rating": "R15",
      "language": "Tamil",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/makkal-kaavalan-tamil",
@@ -899,6 +933,15 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/jumanji-open-world-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "fatima-indonesian",
+     "title": "Fatima",
+     "rating": "",
+     "language": "Indonesian",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/fatima-indonesian",
      "status": "coming_soon"
     },
     {
@@ -1033,6 +1076,15 @@
    "name": "Ozone Cinemas Jahra",
    "films": [
     {
+     "slug": "avengers-doomsday-english",
+     "title": "Avengers: Doomsday",
+     "rating": "PG12",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/avengers-doomsday-english",
+     "status": "now_showing"
+    },
+    {
      "slug": "dune-part-three-english",
      "title": "Dune: Part Three",
      "rating": "R15",
@@ -1132,15 +1184,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "avengers-doomsday-english",
-     "title": "Avengers: Doomsday",
-     "rating": "PG12",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/avengers-doomsday-english",
-     "status": "coming_soon"
-    },
-    {
      "slug": "a-mouse-hunt-for-christmas-english",
      "title": "A Mouse Hunt for Christmas",
      "rating": "PG",
@@ -1152,7 +1195,7 @@
     {
      "slug": "makkal-kaavalan-tamil",
      "title": "Makkal Kaavalan",
-     "rating": "",
+     "rating": "R15",
      "language": "Tamil",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/makkal-kaavalan-tamil",
@@ -1246,6 +1289,15 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/jumanji-open-world-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "fatima-indonesian",
+     "title": "Fatima",
+     "rating": "",
+     "language": "Indonesian",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/fatima-indonesian",
      "status": "coming_soon"
     },
     {
@@ -1398,6 +1450,24 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099109",
+     "title": "I Play Rocky",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099109/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099108",
      "title": "Ebenezer",
      "rating": "",
@@ -1461,30 +1531,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099109",
-     "title": "I Play Rocky",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099109/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103859",
      "title": "lmroz'da Bahar",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103859/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -1533,12 +1585,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2056979",
-     "title": "Dune",
+     "slug": "2101989",
+     "title": "Crypto",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2056979/",
+     "url": "https://elcinema.com/en/work/2101989/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2078310",
+     "title": "Dune: Part Two",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2078310/",
      "status": "now_showing"
     },
     {
@@ -1560,12 +1621,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2078310",
-     "title": "Dune: Part Two",
+     "slug": "2056979",
+     "title": "Dune",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2078310/",
+     "url": "https://elcinema.com/en/work/2056979/",
      "status": "now_showing"
     },
     {
@@ -1575,15 +1636,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095329/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101989",
-     "title": "Crypto",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101989/",
      "status": "now_showing"
     }
    ]
@@ -1886,6 +1938,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2102161",
+     "title": "Jahim Al-Abirin",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102161/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097394",
      "title": "Focker In-Law",
      "rating": "",
@@ -1918,6 +1979,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103859",
+     "title": "lmroz'da Bahar",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103859/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
@@ -1942,15 +2012,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095765/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103859",
-     "title": "lmroz'da Bahar",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103859/",
      "status": "now_showing"
     }
    ]
@@ -2013,15 +2074,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101205/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2101989",
      "title": "Crypto",
      "rating": "",
@@ -2055,6 +2107,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095523/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101205",
+     "title": "Bury the Devil",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2101205/",
      "status": "now_showing"
     },
     {
@@ -2094,12 +2155,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2056979",
-     "title": "Dune",
+     "slug": "2078310",
+     "title": "Dune: Part Two",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2056979/",
+     "url": "https://elcinema.com/en/work/2078310/",
      "status": "now_showing"
     },
     {
@@ -2128,15 +2189,6 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2100835/",
      "status": "now_showing"
-    },
-    {
-     "slug": "2078310",
-     "title": "Dune: Part Two",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2078310/",
-     "status": "now_showing"
     }
    ]
   },
@@ -2144,12 +2196,21 @@
    "name": "SKY Cinemas Salmiya",
    "films": [
     {
-     "slug": "above-the-below/9999001577",
-     "title": "ABOVE THE BELOW",
+     "slug": "avengers-doomsday/9999001580",
+     "title": "AVENGERS: DOOMSDAY",
      "rating": "",
      "language": "English",
      "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/above-the-below/9999001577",
+     "url": "https://www.skycinemaskw.com/movie-information/avengers-doomsday/9999001580",
+     "status": "now_showing"
+    },
+    {
+     "slug": "dune-part-three/9999001579",
+     "title": "DUNE: PART THREE",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001579",
      "status": "now_showing"
     },
     {
@@ -2240,24 +2301,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.skycinemaskw.com/movie-information/a-mouse-hunt-for-christmas/9999001578",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "dune-part-three/9999001579",
-     "title": "DUNE: PART THREE",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001579",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "avengers-doomsday/9999001580",
-     "title": "AVENGERS: DOOMSDAY",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/avengers-doomsday/9999001580",
      "status": "coming_soon"
     },
     {
