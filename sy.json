@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-13T11:46:46.276Z",
+ "updatedAt": "2026-12-14T03:19:01.262Z",
  "territory": "SY",
  "cinemas": {
   "elcinema-sy": {
    "name": "Cinemas in Syria",
    "films": [
+    {
+     "slug": "2076709",
+     "title": "Scrooge: A Christmas Carol",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2076709/",
+     "status": "now_showing"
+    },
     {
      "slug": "2100835",
      "title": "Lela Bazit Khalis",
@@ -21,15 +30,6 @@
      "language": "",
      "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2102126/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2076709",
-     "title": "Scrooge: A Christmas Carol",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2076709/",
      "status": "now_showing"
     },
     {
@@ -75,33 +75,6 @@
      "language": "",
      "releaseDate": "2026-07-30",
      "url": "https://elcinema.com/en/work/2095765/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2085638",
-     "title": "Mufasa: The Lion King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2024-11-14",
-     "url": "https://elcinema.com/en/work/2085638/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2064940",
-     "title": "Over the Moon",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2024-08-22",
-     "url": "https://elcinema.com/en/work/2064940/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2002168",
-     "title": "Kung Fu Panda",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2024-08-05",
-     "url": "https://elcinema.com/en/work/2002168/",
      "status": "now_showing"
     },
     {

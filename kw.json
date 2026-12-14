@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T11:44:42.116Z",
+ "updatedAt": "2026-12-14T03:17:15.099Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -376,15 +376,6 @@
   "grand-1": {
    "name": "Grand Hamra",
    "films": [
-    {
-     "slug": "maserati-the-brothers",
-     "title": "MASERATI: THE BROTHERS",
-     "rating": "PG12",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/maserati-the-brothers/en",
-     "status": "now_showing"
-    },
     {
      "slug": "the-odyssey-rerelease",
      "title": "THE ODYSSEY (RERELEASE)",
@@ -828,15 +819,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "a-mouse-hunt-for-christmas-english",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "PG",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/a-mouse-hunt-for-christmas-english",
-     "status": "coming_soon"
-    },
-    {
      "slug": "makkal-kaavalan-tamil",
      "title": "Makkal Kaavalan",
      "rating": "R15",
@@ -909,6 +891,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "relentless-english",
+     "title": "Relentless",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/relentless-english",
+     "status": "coming_soon"
+    },
+    {
      "slug": "athimanoharam-malayalam",
      "title": "Athimanoharam",
      "rating": "",
@@ -929,7 +920,7 @@
     {
      "slug": "jumanji-open-world-english",
      "title": "Jumanji: Open World",
-     "rating": "",
+     "rating": "PG12",
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/jumanji-open-world-english",
@@ -951,6 +942,15 @@
      "language": "Telugu",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/dada-telugu",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "voice-message-english",
+     "title": "Voice Message",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/voice-message-english",
      "status": "coming_soon"
     },
     {
@@ -1094,6 +1094,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "hadoota-arabic",
+     "title": "Hadoota",
+     "rating": "PG12",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/hadoota-arabic",
+     "status": "now_showing"
+    },
+    {
      "slug": "bury-the-devil-english",
      "title": "Bury the Devil",
      "rating": "R15",
@@ -1103,21 +1112,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "a-mouse-hunt-for-christmas-english",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "PG",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/a-mouse-hunt-for-christmas-english",
+     "status": "now_showing"
+    },
+    {
      "slug": "jumbo-english",
      "title": "Jumbo",
      "rating": "PG",
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/jumbo-english",
-     "status": "now_showing"
-    },
-    {
-     "slug": "hadoota-arabic",
-     "title": "Hadoota",
-     "rating": "PG12",
-     "language": "Arabic",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/hadoota-arabic",
      "status": "now_showing"
     },
     {
@@ -1182,15 +1191,6 @@
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/grin-english",
      "status": "now_showing"
-    },
-    {
-     "slug": "a-mouse-hunt-for-christmas-english",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "PG",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/a-mouse-hunt-for-christmas-english",
-     "status": "coming_soon"
     },
     {
      "slug": "makkal-kaavalan-tamil",
@@ -1265,6 +1265,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "relentless-english",
+     "title": "Relentless",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/relentless-english",
+     "status": "coming_soon"
+    },
+    {
      "slug": "athimanoharam-malayalam",
      "title": "Athimanoharam",
      "rating": "",
@@ -1285,7 +1294,7 @@
     {
      "slug": "jumanji-open-world-english",
      "title": "Jumanji: Open World",
-     "rating": "",
+     "rating": "PG12",
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/jumanji-open-world-english",
@@ -1307,6 +1316,15 @@
      "language": "Telugu",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/dada-telugu",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "voice-message-english",
+     "title": "Voice Message",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/voice-message-english",
      "status": "coming_soon"
     },
     {
@@ -1694,15 +1712,6 @@
    "name": "Cinescape Ajial",
    "films": [
     {
-     "slug": "2103232",
-     "title": "Hail Mary",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103232/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103103",
      "title": "Mayan - Chapter 1",
      "rating": "",
@@ -1712,21 +1721,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099761",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099761/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103106",
      "title": "Eetha",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103106/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103232",
+     "title": "Hail Mary",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103232/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099761",
+     "title": "Maatrubhumi",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099761/",
      "status": "now_showing"
     }
    ]
@@ -2074,6 +2092,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2101205",
+     "title": "Bury the Devil",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2101205/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2101989",
      "title": "Crypto",
      "rating": "",
@@ -2107,15 +2134,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095523/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101205/",
      "status": "now_showing"
     },
     {
@@ -2155,12 +2173,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2078310",
-     "title": "Dune: Part Two",
+     "slug": "2056979",
+     "title": "Dune",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2078310/",
+     "url": "https://elcinema.com/en/work/2056979/",
      "status": "now_showing"
     },
     {
@@ -2188,6 +2206,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2100835/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2078310",
+     "title": "Dune: Part Two",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2078310/",
      "status": "now_showing"
     }
    ]
