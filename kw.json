@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T03:17:15.099Z",
+ "updatedAt": "2026-12-15T00:35:04.094Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -174,13 +174,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "avengers-doomsday",
-     "title": "Avengers: Doomsday",
-     "rating": "PG12",
+     "slug": "a-mouse-hunt-for-christmas",
+     "title": "A Mouse Hunt For Christmas",
+     "rating": "PG",
      "language": "English",
-     "releaseDate": "2026-12-16",
-     "url": "https://kwt.voxcinemas.com/movies/avengers-doomsday",
-     "status": "coming_soon"
+     "url": "https://kwt.voxcinemas.com/movies/a-mouse-hunt-for-christmas",
+     "status": "now_showing"
     },
     {
      "slug": "avengers-doomsday-infinity-vision",
@@ -198,6 +197,15 @@
      "language": "English",
      "releaseDate": "2026-12-17",
      "url": "https://kwt.voxcinemas.com/movies/dune-part-three",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "a-mouse-hunt-for-christmas",
+     "title": "A Mouse Hunt For Christmas",
+     "rating": "PG",
+     "language": "English",
+     "releaseDate": "2026-12-17",
+     "url": "https://kwt.voxcinemas.com/movies/a-mouse-hunt-for-christmas",
      "status": "coming_soon"
     },
     {
@@ -377,6 +385,15 @@
    "name": "Grand Hamra",
    "films": [
     {
+     "slug": "maserati-the-brothers",
+     "title": "MASERATI: THE BROTHERS",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/maserati-the-brothers/en",
+     "status": "now_showing"
+    },
+    {
      "slug": "the-odyssey-rerelease",
      "title": "THE ODYSSEY (RERELEASE)",
      "rating": "R15",
@@ -422,21 +439,39 @@
      "status": "now_showing"
     },
     {
-     "slug": "avengers-doomsday",
-     "title": "AVENGERS DOOMSDAY",
-     "rating": "PG12",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday/en",
-     "status": "now_showing"
-    },
-    {
      "slug": "avengers-doomsday-infinity-vision",
      "title": "AVENGERS DOOMSDAY (INFINITY VISION)",
      "rating": "PG12",
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday-infinity-vision/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "a-mouse-hunt-for-christmas",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "PG",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/a-mouse-hunt-for-christmas/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "dune-part-three",
+     "title": "DUNE: PART THREE",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/dune-part-three/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "avengers-doomsday",
+     "title": "AVENGERS DOOMSDAY",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday/en",
      "status": "now_showing"
     },
     {
@@ -464,15 +499,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/shaun-the-sheep-the-beast-of-mossy-bottom/en",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "dune-part-three",
-     "title": "DUNE: PART THREE",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/dune-part-three/en",
      "status": "coming_soon"
     },
     {
@@ -527,15 +553,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/the-gentleman/en",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "a-mouse-hunt-for-christmas",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/a-mouse-hunt-for-christmas/en",
      "status": "coming_soon"
     },
     {
@@ -607,21 +624,39 @@
      "status": "now_showing"
     },
     {
-     "slug": "avengers-doomsday",
-     "title": "AVENGERS DOOMSDAY",
-     "rating": "PG12",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday/en",
-     "status": "now_showing"
-    },
-    {
      "slug": "avengers-doomsday-infinity-vision",
      "title": "AVENGERS DOOMSDAY (INFINITY VISION)",
      "rating": "PG12",
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday-infinity-vision/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "a-mouse-hunt-for-christmas",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "PG",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/a-mouse-hunt-for-christmas/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "dune-part-three",
+     "title": "DUNE: PART THREE",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/dune-part-three/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "avengers-doomsday",
+     "title": "AVENGERS DOOMSDAY",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday/en",
      "status": "now_showing"
     },
     {
@@ -679,15 +714,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "dune-part-three",
-     "title": "DUNE: PART THREE",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/dune-part-three/en",
-     "status": "coming_soon"
-    },
-    {
      "slug": "jumanji-open-world",
      "title": "Jumanji: Open World",
      "rating": "",
@@ -742,15 +768,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "a-mouse-hunt-for-christmas",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/a-mouse-hunt-for-christmas/en",
-     "status": "coming_soon"
-    },
-    {
      "slug": "chickenhare-and-the-secret-of-the-groundhog",
      "title": "Chickenhare and the Secret of the Groundhog",
      "rating": "",
@@ -764,6 +781,15 @@
   "ozone-0000000274": {
    "name": "Ozone Cinemas Khaitan",
    "films": [
+    {
+     "slug": "makkal-kaavalan-tamil",
+     "title": "Makkal Kaavalan",
+     "rating": "R15",
+     "language": "Tamil",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/makkal-kaavalan-tamil",
+     "status": "now_showing"
+    },
     {
      "slug": "mayan-chapter-1-malayalam",
      "title": "Mayan - Chapter 1",
@@ -819,57 +845,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "makkal-kaavalan-tamil",
-     "title": "Makkal Kaavalan",
-     "rating": "R15",
-     "language": "Tamil",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/makkal-kaavalan-tamil",
-     "status": "coming_soon"
-    },
-    {
      "slug": "love-bite-tamil",
      "title": "Love Bite",
-     "rating": "",
+     "rating": "R15",
      "language": "Tamil",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/love-bite-tamil",
      "status": "coming_soon"
     },
     {
-     "slug": "padayaatra-malayalam",
-     "title": "Padayaatra",
-     "rating": "",
-     "language": "Malayalam",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/padayaatra-malayalam",
-     "status": "coming_soon"
-    },
-    {
      "slug": "al-oyoon-al-sahera-saudi-arabic",
      "title": "Al Oyoon Al Sahera-Saudi",
-     "rating": "",
+     "rating": "R15",
      "language": "Arabic",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/al-oyoon-al-sahera-saudi-arabic",
      "status": "coming_soon"
     },
     {
-     "slug": "mamsous-arabic",
-     "title": "Mamsous",
-     "rating": "",
-     "language": "Arabic",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "pendulum-english",
-     "title": "Pendulum",
-     "rating": "",
+     "slug": "jumanji-open-world-english",
+     "title": "Jumanji: Open World",
+     "rating": "PG12",
      "language": "English",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/pendulum-english",
+     "url": "https://www.ozonecinema.com/movies/jumanji-open-world-english",
      "status": "coming_soon"
     },
     {
@@ -891,12 +890,12 @@
      "status": "coming_soon"
     },
     {
-     "slug": "relentless-english",
-     "title": "Relentless",
-     "rating": "",
-     "language": "English",
+     "slug": "king-hindi",
+     "title": "King",
+     "rating": "R15",
+     "language": "Hindi",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/relentless-english",
+     "url": "https://www.ozonecinema.com/movies/king-hindi",
      "status": "coming_soon"
     },
     {
@@ -909,21 +908,48 @@
      "status": "coming_soon"
     },
     {
-     "slug": "king-hindi",
-     "title": "King",
-     "rating": "R15",
-     "language": "Hindi",
+     "slug": "dada-telugu",
+     "title": "Dada",
+     "rating": "",
+     "language": "Telugu",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/king-hindi",
+     "url": "https://www.ozonecinema.com/movies/dada-telugu",
      "status": "coming_soon"
     },
     {
-     "slug": "jumanji-open-world-english",
-     "title": "Jumanji: Open World",
-     "rating": "PG12",
+     "slug": "mamsous-arabic",
+     "title": "Mamsous",
+     "rating": "",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "pendulum-english",
+     "title": "Pendulum",
+     "rating": "",
      "language": "English",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/jumanji-open-world-english",
+     "url": "https://www.ozonecinema.com/movies/pendulum-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "chickenhare-andthesecret-ofthe-groundhog-english",
+     "title": "Chickenhare andtheSecret ofthe Groundhog",
+     "rating": "PG",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/chickenhare-andthesecret-ofthe-groundhog-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "asareeri-tamil",
+     "title": "Asareeri",
+     "rating": "",
+     "language": "Tamil",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/asareeri-tamil",
      "status": "coming_soon"
     },
     {
@@ -936,12 +962,30 @@
      "status": "coming_soon"
     },
     {
-     "slug": "dada-telugu",
-     "title": "Dada",
+     "slug": "frostbite-english",
+     "title": "Frostbite",
      "rating": "",
-     "language": "Telugu",
+     "language": "English",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/dada-telugu",
+     "url": "https://www.ozonecinema.com/movies/frostbite-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "padayaatra-malayalam",
+     "title": "Padayaatra",
+     "rating": "",
+     "language": "Malayalam",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/padayaatra-malayalam",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "relentless-english",
+     "title": "Relentless",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/relentless-english",
      "status": "coming_soon"
     },
     {
@@ -951,15 +995,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/voice-message-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "frostbite-english",
-     "title": "Frostbite",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/frostbite-english",
      "status": "coming_soon"
     },
     {
@@ -1075,6 +1110,15 @@
   "ozone-0000000386": {
    "name": "Ozone Cinemas Jahra",
    "films": [
+    {
+     "slug": "above-the-below-english",
+     "title": "Above the Below",
+     "rating": "PG12",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/above-the-below-english",
+     "status": "now_showing"
+    },
     {
      "slug": "avengers-doomsday-english",
      "title": "Avengers: Doomsday",
@@ -1193,57 +1237,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "makkal-kaavalan-tamil",
-     "title": "Makkal Kaavalan",
-     "rating": "R15",
-     "language": "Tamil",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/makkal-kaavalan-tamil",
-     "status": "coming_soon"
-    },
-    {
      "slug": "love-bite-tamil",
      "title": "Love Bite",
-     "rating": "",
+     "rating": "R15",
      "language": "Tamil",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/love-bite-tamil",
      "status": "coming_soon"
     },
     {
-     "slug": "padayaatra-malayalam",
-     "title": "Padayaatra",
-     "rating": "",
-     "language": "Malayalam",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/padayaatra-malayalam",
-     "status": "coming_soon"
-    },
-    {
      "slug": "al-oyoon-al-sahera-saudi-arabic",
      "title": "Al Oyoon Al Sahera-Saudi",
-     "rating": "",
+     "rating": "R15",
      "language": "Arabic",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/al-oyoon-al-sahera-saudi-arabic",
      "status": "coming_soon"
     },
     {
-     "slug": "mamsous-arabic",
-     "title": "Mamsous",
-     "rating": "",
-     "language": "Arabic",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "pendulum-english",
-     "title": "Pendulum",
-     "rating": "",
+     "slug": "jumanji-open-world-english",
+     "title": "Jumanji: Open World",
+     "rating": "PG12",
      "language": "English",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/pendulum-english",
+     "url": "https://www.ozonecinema.com/movies/jumanji-open-world-english",
      "status": "coming_soon"
     },
     {
@@ -1265,12 +1282,12 @@
      "status": "coming_soon"
     },
     {
-     "slug": "relentless-english",
-     "title": "Relentless",
-     "rating": "",
-     "language": "English",
+     "slug": "king-hindi",
+     "title": "King",
+     "rating": "R15",
+     "language": "Hindi",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/relentless-english",
+     "url": "https://www.ozonecinema.com/movies/king-hindi",
      "status": "coming_soon"
     },
     {
@@ -1283,21 +1300,48 @@
      "status": "coming_soon"
     },
     {
-     "slug": "king-hindi",
-     "title": "King",
-     "rating": "R15",
-     "language": "Hindi",
+     "slug": "dada-telugu",
+     "title": "Dada",
+     "rating": "",
+     "language": "Telugu",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/king-hindi",
+     "url": "https://www.ozonecinema.com/movies/dada-telugu",
      "status": "coming_soon"
     },
     {
-     "slug": "jumanji-open-world-english",
-     "title": "Jumanji: Open World",
-     "rating": "PG12",
+     "slug": "mamsous-arabic",
+     "title": "Mamsous",
+     "rating": "",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "pendulum-english",
+     "title": "Pendulum",
+     "rating": "",
      "language": "English",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/jumanji-open-world-english",
+     "url": "https://www.ozonecinema.com/movies/pendulum-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "chickenhare-andthesecret-ofthe-groundhog-english",
+     "title": "Chickenhare andtheSecret ofthe Groundhog",
+     "rating": "PG",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/chickenhare-andthesecret-ofthe-groundhog-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "asareeri-tamil",
+     "title": "Asareeri",
+     "rating": "",
+     "language": "Tamil",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/asareeri-tamil",
      "status": "coming_soon"
     },
     {
@@ -1310,12 +1354,30 @@
      "status": "coming_soon"
     },
     {
-     "slug": "dada-telugu",
-     "title": "Dada",
+     "slug": "frostbite-english",
+     "title": "Frostbite",
      "rating": "",
-     "language": "Telugu",
+     "language": "English",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/dada-telugu",
+     "url": "https://www.ozonecinema.com/movies/frostbite-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "padayaatra-malayalam",
+     "title": "Padayaatra",
+     "rating": "",
+     "language": "Malayalam",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/padayaatra-malayalam",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "relentless-english",
+     "title": "Relentless",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/relentless-english",
      "status": "coming_soon"
     },
     {
@@ -1325,15 +1387,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/voice-message-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "frostbite-english",
-     "title": "Frostbite",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/frostbite-english",
      "status": "coming_soon"
     },
     {
@@ -1468,21 +1521,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099109",
-     "title": "I Play Rocky",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099109/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099109",
+     "title": "I Play Rocky",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099109/",
      "status": "now_showing"
     },
     {
@@ -1712,24 +1765,6 @@
    "name": "Cinescape Ajial",
    "films": [
     {
-     "slug": "2103103",
-     "title": "Mayan - Chapter 1",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103103/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103106",
-     "title": "Eetha",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103106/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103232",
      "title": "Hail Mary",
      "rating": "",
@@ -1739,12 +1774,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103103",
+     "title": "Mayan - Chapter 1",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103103/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099761",
      "title": "Maatrubhumi",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099761/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103106",
+     "title": "Eetha",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103106/",
      "status": "now_showing"
     }
    ]

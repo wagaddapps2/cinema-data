@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-14T03:18:55.932Z",
+ "updatedAt": "2026-12-15T00:36:41.771Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
    "name": "Cinemas in Qatar",
    "films": [
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-15",
+     "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103859",
      "title": "lmroz'da Bahar",
@@ -33,48 +42,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103857",
-     "title": "Arivu",
+     "slug": "2044050",
+     "title": "Train to Busan",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103857/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103856",
-     "title": "The Gentleman",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103856/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101650",
-     "title": "Monster Mia",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2101650/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2101205/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103959",
-     "title": "Makkal Kaavalan",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103959/",
+     "url": "https://elcinema.com/en/work/2044050/",
      "status": "now_showing"
     },
     {
@@ -87,12 +60,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2044050",
-     "title": "Train to Busan",
+     "slug": "2099962",
+     "title": "Above the Below",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2044050/",
+     "url": "https://elcinema.com/en/work/2099962/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101205",
+     "title": "Bury the Devil",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2101205/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101650",
+     "title": "Monster Mia",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2101650/",
      "status": "now_showing"
     },
     {
@@ -105,21 +96,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103856",
+     "title": "The Gentleman",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103856/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103857",
+     "title": "Arivu",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103857/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103959",
+     "title": "Makkal Kaavalan",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103959/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103962",
      "title": "Arikomban",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2103962/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099962",
-     "title": "Above the Below",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2099962/",
      "status": "now_showing"
     },
     {
@@ -141,15 +150,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103103",
-     "title": "Mayan - Chapter 1",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103103/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103106",
      "title": "Eetha",
      "rating": "",
@@ -159,12 +159,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095523",
-     "title": "Maserati: The Brothers",
+     "slug": "2103103",
+     "title": "Mayan - Chapter 1",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-02",
-     "url": "https://elcinema.com/en/work/2095523/",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103103/",
      "status": "now_showing"
     },
     {
@@ -174,6 +174,15 @@
      "language": "",
      "releaseDate": "2026-12-02",
      "url": "https://elcinema.com/en/work/2099776/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095523",
+     "title": "Maserati: The Brothers",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-02",
+     "url": "https://elcinema.com/en/work/2095523/",
      "status": "now_showing"
     },
     {
@@ -213,15 +222,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101718",
-     "title": "You Can See Everything",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2101989",
      "title": "Crypto",
      "rating": "",
@@ -237,6 +237,15 @@
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2103090/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2101718/",
      "status": "now_showing"
     },
     {
@@ -267,21 +276,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-11",
-     "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099108",
      "title": "Ebenezer",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-11",
      "url": "https://elcinema.com/en/work/2099108/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-11",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T03:18:53.840Z",
+ "updatedAt": "2026-12-15T00:36:39.660Z",
  "territory": "SA",
  "cinemas": {
   "elcinema-sa": {
@@ -30,6 +30,15 @@
      "language": "",
      "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2018112/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2096404/",
      "status": "now_showing"
     },
     {
@@ -123,30 +132,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2046784",
-     "title": "The Killing of a Sacred Deer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2046784/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103104",
-     "title": "Train",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103104/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
      "url": "https://elcinema.com/en/work/2103288/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2046784",
+     "title": "The Killing of a Sacred Deer",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2046784/",
      "status": "now_showing"
     },
     {
@@ -159,15 +159,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103227",
-     "title": "Scorpion",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103227/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103232",
      "title": "Hail Mary",
      "rating": "",
@@ -177,12 +168,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097394",
-     "title": "Focker In-Law",
+     "slug": "2103227",
+     "title": "Scorpion",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2103227/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100835",
+     "title": "Lela Bazit Khalis",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097394/",
+     "url": "https://elcinema.com/en/work/2100835/",
      "status": "now_showing"
     },
     {
@@ -195,12 +195,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100835",
-     "title": "Lela Bazit Khalis",
+     "slug": "2097394",
+     "title": "Focker In-Law",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2100835/",
+     "url": "https://elcinema.com/en/work/2097394/",
      "status": "now_showing"
     },
     {
@@ -267,6 +267,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-15",
+     "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099108",
      "title": "Ebenezer",
      "rating": "",
@@ -309,6 +318,15 @@
      "language": "",
      "releaseDate": "2026-10-21",
      "url": "https://elcinema.com/en/work/2093501/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2042469",
+     "title": "La La Land",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-08-27",
+     "url": "https://elcinema.com/en/work/2042469/",
      "status": "now_showing"
     },
     {

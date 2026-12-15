@@ -1,10 +1,28 @@
 {
- "updatedAt": "2026-12-14T03:19:00.624Z",
+ "updatedAt": "2026-12-15T00:36:46.775Z",
  "territory": "JO",
  "cinemas": {
   "elcinema-jo": {
    "name": "Cinemas in Jordan",
    "films": [
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-15",
+     "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096705",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2096705/",
+     "status": "now_showing"
+    },
     {
      "slug": "2101650",
      "title": "Monster Mia",
@@ -24,12 +42,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2096705",
-     "title": "Jumbo",
+     "slug": "2103856",
+     "title": "The Gentleman",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2096705/",
+     "url": "https://elcinema.com/en/work/2103856/",
      "status": "now_showing"
     },
     {
@@ -42,15 +60,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103856",
-     "title": "The Gentleman",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103856/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099776",
      "title": "Violent Night 2",
      "rating": "",
@@ -60,21 +69,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097394",
+     "title": "Focker In-Law",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2097394/",
      "status": "now_showing"
     },
     {
