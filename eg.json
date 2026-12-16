@@ -1,17 +1,26 @@
 {
- "updatedAt": "2026-12-15T00:36:34.858Z",
+ "updatedAt": "2026-12-16T01:56:09.834Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
     {
-     "slug": "2103599",
-     "title": "Grin",
+     "slug": "2096404",
+     "title": "Dune: Part Three",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103599/",
+     "releaseDate": "2026-12-17",
+     "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-16",
+     "url": "https://elcinema.com/en/work/2097036/",
      "status": "now_showing"
     },
     {
@@ -24,12 +33,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2096705",
-     "title": "Jumbo",
+     "slug": "2103599",
+     "title": "Grin",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2096705/",
+     "url": "https://elcinema.com/en/work/2103599/",
      "status": "now_showing"
     },
     {
@@ -39,6 +48,15 @@
      "language": "",
      "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2101205/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096705",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2096705/",
      "status": "now_showing"
     },
     {
@@ -69,30 +87,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101718",
-     "title": "You Can See Everything",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096575",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2096575/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097394",
      "title": "Focker In-Law",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2097394/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2101718/",
      "status": "now_showing"
     },
     {
@@ -105,15 +114,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099109",
      "title": "I Play Rocky",
      "rating": "",
@@ -123,21 +123,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2101989",
      "title": "Crypto",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2101989/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102527",
-     "title": "Belkis",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2102527/",
      "status": "now_showing"
     },
     {
@@ -183,6 +183,15 @@
      "language": "",
      "releaseDate": "2026-11-05",
      "url": "https://elcinema.com/en/work/2095318/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102503",
+     "title": "Maqamāt film screenings",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-10-31",
+     "url": "https://elcinema.com/en/work/2102503/",
      "status": "now_showing"
     },
     {
@@ -312,15 +321,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2095119",
-     "title": "Day Drinker",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-03-25",
-     "url": "https://elcinema.com/en/work/2095119/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2095520",
      "title": "Remain",
      "rating": "",
@@ -330,21 +330,21 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2096022",
-     "title": "Narnia: The Magician's Nephew",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-02-12",
-     "url": "https://elcinema.com/en/work/2096022/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2096915",
      "title": "Chickenhare and the Secret of the Groundhog",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2096915/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2097128/",
      "status": "coming_soon"
     },
     {
@@ -402,30 +402,12 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2099107",
-     "title": "Werwulf",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-25",
-     "url": "https://elcinema.com/en/work/2099107/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2099407",
      "title": "Pinocchio and the Water of Life",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099407/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099818",
-     "title": "The Thomas Crown Affair",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-03-05",
-     "url": "https://elcinema.com/en/work/2099818/",
      "status": "coming_soon"
     },
     {
@@ -447,21 +429,12 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2100782",
-     "title": "Momo",
+     "slug": "2101296",
+     "title": "Cocomelon: The Movie",
      "rating": "",
      "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100782/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2101395",
-     "title": "Rolling Loud",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101395/",
+     "releaseDate": "2027-02-04",
+     "url": "https://elcinema.com/en/work/2101296/",
      "status": "coming_soon"
     },
     {
@@ -510,12 +483,57 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2103110",
-     "title": "Voice Message",
+     "slug": "2103123",
+     "title": "Guest Number 11",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2103123/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2103582",
+     "title": "The Last Dinosaur",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-04-08",
+     "url": "https://elcinema.com/en/work/2103582/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2103837",
+     "title": "Scotty",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103110/",
+     "url": "https://elcinema.com/en/work/2103837/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2103838",
+     "title": "Relentless",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103838/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2103866",
+     "title": "Visitation",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-29",
+     "url": "https://elcinema.com/en/work/2103866/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2103967",
+     "title": "Frostbite",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103967/",
      "status": "coming_soon"
     }
    ]

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T00:35:52.173Z",
+ "updatedAt": "2026-12-16T01:55:23.930Z",
  "territory": "FR",
  "cinemas": {
   "linternaute-90": {
@@ -13995,75 +13995,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10737284-kayara-princesse-inca/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-2938": {
-   "name": "Gaîté lyrique",
-   "city": "Paris",
-   "brand": "",
-   "address": "3 rue Papin, 75003 Paris",
-   "lat": 48.8667,
-   "lng": 2.3538,
-   "fetchedAt": "2026-12-12",
-   "films": [
-    {
-     "slug": "2644445",
-     "title": "Harka",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2644445-harka/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "7044104",
-     "title": "Le Mohican",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/7044104-le-mohican/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-3108": {
-   "name": "Fondation Jérôme Seydoux - Pathé",
-   "city": "Paris",
-   "brand": "",
-   "address": "73 avenue des Gobelins, 75013 Paris",
-   "lat": 48.8334,
-   "lng": 2.3545,
-   "fetchedAt": "2026-12-12",
-   "films": [
-    {
-     "slug": "2156456",
-     "title": "Les Quatre Cavaliers de l'apocalypse",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2156456-les-quatre-cavaliers-de-l-apocalypse/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-1973": {
-   "name": "Cinéma L'Univers",
-   "city": "Lille",
-   "brand": "",
-   "address": "16 rue Georges Danton, 59000 Lille",
-   "lat": 50.6237,
-   "lng": 3.0743,
-   "fetchedAt": "2026-12-12",
-   "films": [
-    {
-     "slug": "9847224",
-     "title": "Le Pont",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/9847224-le-pont/",
      "status": "now_showing"
     }
    ]
