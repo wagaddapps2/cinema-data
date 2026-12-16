@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T16:42:37.604Z",
+ "updatedAt": "2026-12-16T23:45:55.873Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -100,24 +100,6 @@
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/the-angry-birds-movie-3",
      "status": "now_showing"
-    },
-    {
-     "slug": "a-mouse-hunt-for-christmas",
-     "title": "A Mouse Hunt For Christmas",
-     "rating": "PG",
-     "language": "English",
-     "releaseDate": "2026-12-17",
-     "url": "https://kwt.voxcinemas.com/movies/a-mouse-hunt-for-christmas",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "jumanji-open-world",
-     "title": "Jumanji: Open World",
-     "rating": "PG12",
-     "language": "English",
-     "releaseDate": "2026-12-24",
-     "url": "https://kwt.voxcinemas.com/movies/jumanji-open-world",
-     "status": "coming_soon"
     },
     {
      "slug": "athimanoharam-malayalam",
@@ -323,33 +305,6 @@
    "name": "Grand Hamra",
    "films": [
     {
-     "slug": "bury-the-devil",
-     "title": "BURY THE DEVIL",
-     "rating": "R15",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/bury-the-devil/en",
-     "status": "now_showing"
-    },
-    {
-     "slug": "a-spring-in-imroz",
-     "title": "A SPRING IN IMROZ",
-     "rating": "R15",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/a-spring-in-imroz/en",
-     "status": "now_showing"
-    },
-    {
-     "slug": "as-good-as-dead-2",
-     "title": "AS GOOD AS DEAD 2",
-     "rating": "R15",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/as-good-as-dead-2/en",
-     "status": "now_showing"
-    },
-    {
      "slug": "a-mouse-hunt-for-christmas",
      "title": "A Mouse Hunt for Christmas",
      "rating": "PG",
@@ -480,24 +435,6 @@
   "grand-4": {
    "name": "Grand Al Andalus",
    "films": [
-    {
-     "slug": "maserati-the-brothers",
-     "title": "MASERATI: THE BROTHERS",
-     "rating": "PG12",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/maserati-the-brothers/en",
-     "status": "now_showing"
-    },
-    {
-     "slug": "as-good-as-dead-2",
-     "title": "AS GOOD AS DEAD 2",
-     "rating": "R15",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/as-good-as-dead-2/en",
-     "status": "now_showing"
-    },
     {
      "slug": "a-mouse-hunt-for-christmas",
      "title": "A Mouse Hunt for Christmas",
@@ -1037,15 +974,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/a-mouse-hunt-for-christmas-english",
-     "status": "now_showing"
-    },
-    {
-     "slug": "grin-english",
-     "title": "Grin",
-     "rating": "R15",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/grin-english",
      "status": "now_showing"
     },
     {
@@ -1735,87 +1663,6 @@
      "releaseDate": null,
      "url": "https://www.skycinemaskw.com/movie-information/a-mouse-hunt-for-christmas/9999001578",
      "status": "now_showing"
-    },
-    {
-     "slug": "as-good-as-dead-2/9999001576",
-     "title": "AS GOOD AS DEAD 2",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/as-good-as-dead-2/9999001576",
-     "status": "now_showing"
-    },
-    {
-     "slug": "bury-the-devil/9999001575",
-     "title": "BURY THE DEVIL",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/bury-the-devil/9999001575",
-     "status": "now_showing"
-    },
-    {
-     "slug": "jumbo/9999001574",
-     "title": "JUMBO",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/jumbo/9999001574",
-     "status": "now_showing"
-    },
-    {
-     "slug": "sophia(arabic)/9999001573",
-     "title": "SOPHIA-",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/sophia(arabic)/9999001573",
-     "status": "now_showing"
-    },
-    {
-     "slug": "a-spring-in-imroz-turkish/9999001572",
-     "title": "A SPRING IN IMROZ",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/a-spring-in-imroz-turkish/9999001572",
-     "status": "now_showing"
-    },
-    {
-     "slug": "violent-night-2/9999001571",
-     "title": "VIOLENT NIGHT 2",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/violent-night-2/9999001571",
-     "status": "now_showing"
-    },
-    {
-     "slug": "hadoota-(egyptian)-arabic/9999001551",
-     "title": "HADOOTA",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/hadoota-(egyptian)-arabic/9999001551",
-     "status": "now_showing"
-    },
-    {
-     "slug": "avengers-doomsday/9999001436",
-     "title": "AVENGERS: DOOMSDAY",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/avengers-doomsday/9999001436",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "dune-part-three/9999001437",
-     "title": "DUNE: PART THREE",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.skycinemaskw.com/movie-information/dune-part-three/9999001437",
-     "status": "coming_soon"
     },
     {
      "slug": "the-angry-birds-movie-3/9999001438",

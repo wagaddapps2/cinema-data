@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-16T16:43:33.696Z",
+ "updatedAt": "2026-12-16T23:46:52.736Z",
  "territory": "AE",
  "cinemas": {
   "elcinema-ae": {
    "name": "Cinemas in United Arab Emirates",
    "films": [
+    {
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-17",
+     "url": "https://elcinema.com/en/work/2102003/",
+     "status": "now_showing"
+    },
     {
      "slug": "2096404",
      "title": "Dune: Part Three",
@@ -21,42 +30,6 @@
      "language": "",
      "releaseDate": "2026-12-13",
      "url": "https://elcinema.com/en/work/2097036/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103962",
-     "title": "Arikomban",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-11",
-     "url": "https://elcinema.com/en/work/2103962/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103845",
-     "title": "Family Boy",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-11",
-     "url": "https://elcinema.com/en/work/2103845/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103855",
-     "title": "Ganesh Dust to Stardust",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-11",
-     "url": "https://elcinema.com/en/work/2103855/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103857",
-     "title": "Arivu",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-11",
-     "url": "https://elcinema.com/en/work/2103857/",
      "status": "now_showing"
     },
     {
@@ -78,51 +51,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097637",
-     "title": "Sophia",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2097637/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103859",
-     "title": "lmroz'da Bahar",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103859/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103959",
-     "title": "Makkal Kaavalan",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103959/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103856",
-     "title": "The Gentleman",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103856/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2101205/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103853",
      "title": "Idupu Kayitham",
      "rating": "",
@@ -141,48 +69,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103846",
-     "title": "Sankarabharanam",
+     "slug": "2103959",
+     "title": "Makkal Kaavalan",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-07",
-     "url": "https://elcinema.com/en/work/2103846/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103839",
-     "title": "Alias Rukmini",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2103839/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103836",
-     "title": "Vrushakarma",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103836/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099776",
-     "title": "Violent Night 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2099776/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099761",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2099761/",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103959/",
      "status": "now_showing"
     },
     {
@@ -195,15 +87,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103104",
-     "title": "Train",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103104/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103103",
      "title": "Mayan - Chapter 1",
      "rating": "",
@@ -213,30 +96,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103098",
-     "title": "Gunmaaster G9",
+     "slug": "2099761",
+     "title": "Maatrubhumi",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103098/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098722",
-     "title": "Charbel",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2098722/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2099110/",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2099761/",
      "status": "now_showing"
     },
     {
@@ -249,12 +114,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103102",
-     "title": "Yeh Prem Mol Liya",
+     "slug": "2099110",
+     "title": "Hexed",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103102/",
+     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -276,39 +141,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2100658",
+     "title": "Fjord",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-24",
+     "url": "https://elcinema.com/en/work/2100658/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2101718",
      "title": "You Can See Everything",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103092",
-     "title": "O.M: Operation Mole",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2103092/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099122",
-     "title": "Forgotten Island",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2099122/",
      "status": "now_showing"
     },
     {
@@ -321,21 +168,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099109",
-     "title": "I Play Rocky",
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2099109/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099108/",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -348,15 +186,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2095318/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099759",
      "title": "Ramayana",
      "rating": "",
@@ -366,30 +195,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101650",
-     "title": "Monster Mia",
+     "slug": "2002587",
+     "title": "Persepolis",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-10-31",
-     "url": "https://elcinema.com/en/work/2101650/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095765",
-     "title": "Spider-Man: Brand New Day - Extended Footage",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-07-30",
-     "url": "https://elcinema.com/en/work/2095765/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095329",
-     "title": "The Odyssey",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-07-16",
-     "url": "https://elcinema.com/en/work/2095329/",
+     "releaseDate": "2026-07-10",
+     "url": "https://elcinema.com/en/work/2002587/",
      "status": "now_showing"
     },
     {
@@ -399,15 +210,6 @@
      "language": "",
      "releaseDate": "2025-10-10",
      "url": "https://elcinema.com/en/work/2096705/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2078310",
-     "title": "Dune: Part Two",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2024-02-29",
-     "url": "https://elcinema.com/en/work/2078310/",
      "status": "now_showing"
     },
     {
@@ -426,42 +228,6 @@
      "language": "",
      "releaseDate": "2023-12-05",
      "url": "https://elcinema.com/en/work/2019356/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2057282",
-     "title": "The Muppet Christmas Carol",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2022-12-05",
-     "url": "https://elcinema.com/en/work/2057282/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2076921",
-     "title": "As Good As Dead",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2022-12-01",
-     "url": "https://elcinema.com/en/work/2076921/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2000271",
-     "title": "Home Alone 3",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2021-12-04",
-     "url": "https://elcinema.com/en/work/2000271/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2003561",
-     "title": "Home Alone 2: Lost in New York",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2021-12-03",
-     "url": "https://elcinema.com/en/work/2003561/",
      "status": "now_showing"
     },
     {
@@ -489,6 +255,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2091298/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2093514",
+     "title": "Panic Carefully",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-04-09",
+     "url": "https://elcinema.com/en/work/2093514/",
      "status": "coming_soon"
     },
     {
@@ -570,6 +345,15 @@
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2098170/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2098234",
+     "title": "Ice Age: Boiling Point",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-02-07",
+     "url": "https://elcinema.com/en/work/2098234/",
      "status": "coming_soon"
     },
     {
@@ -717,15 +501,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2102020",
      "title": "The Rescue",
      "rating": "",
@@ -870,15 +645,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2103858",
-     "title": "Love Bite",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-18",
-     "url": "https://elcinema.com/en/work/2103858/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2103866",
      "title": "Visitation",
      "rating": "",
@@ -948,6 +714,60 @@
      "language": "",
      "releaseDate": "2026-12-18",
      "url": "https://elcinema.com/en/work/2103973/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104070",
+     "title": "Winnie the Pooh: Blood and Honey - The Lost Years",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-29",
+     "url": "https://elcinema.com/en/work/2104070/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104075",
+     "title": "Fatima",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-21",
+     "url": "https://elcinema.com/en/work/2104075/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104080",
+     "title": "The Young People",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-08-20",
+     "url": "https://elcinema.com/en/work/2104080/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104092",
+     "title": "Moonwalk",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2104092/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104093",
+     "title": "2nd Miracle in Cell No. 7",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-25",
+     "url": "https://elcinema.com/en/work/2104093/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104094",
+     "title": "Asareeri",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-01",
+     "url": "https://elcinema.com/en/work/2104094/",
      "status": "coming_soon"
     }
    ]
