@@ -1,10 +1,28 @@
 {
- "updatedAt": "2026-12-16T01:56:28.870Z",
+ "updatedAt": "2026-12-16T16:43:46.900Z",
  "territory": "MA",
  "cinemas": {
   "elcinema-ma": {
    "name": "Cinemas in Morocco",
    "films": [
+    {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-16",
+     "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103900",
+     "title": "Chironomus",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-16",
+     "url": "https://elcinema.com/en/work/2103900/",
+     "status": "now_showing"
+    },
     {
      "slug": "2100998",
      "title": "Hadoota",
@@ -12,15 +30,6 @@
      "language": "",
      "releaseDate": "2026-12-02",
      "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103852",
-     "title": "Cagoule",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-23",
-     "url": "https://elcinema.com/en/work/2103852/",
      "status": "now_showing"
     },
     {

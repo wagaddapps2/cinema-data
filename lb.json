@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T01:56:25.132Z",
+ "updatedAt": "2026-12-16T16:43:43.209Z",
  "territory": "LB",
  "cinemas": {
   "elcinema-lb": {
@@ -12,6 +12,15 @@
      "language": "",
      "releaseDate": "2026-12-16",
      "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097637",
+     "title": "Sophia",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2097637/",
      "status": "now_showing"
     },
     {
@@ -33,12 +42,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103856",
-     "title": "The Gentleman",
+     "slug": "2099962",
+     "title": "Above the Below",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103856/",
+     "url": "https://elcinema.com/en/work/2099962/",
      "status": "now_showing"
     },
     {
@@ -51,21 +60,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097637",
-     "title": "Sophia",
+     "slug": "2103856",
+     "title": "The Gentleman",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2097637/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099962",
-     "title": "Above the Below",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2099962/",
+     "url": "https://elcinema.com/en/work/2103856/",
      "status": "now_showing"
     },
     {
@@ -87,30 +87,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103638",
-     "title": "Carlo Acutis – The Millennial Saint",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103638/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2101718",
      "title": "You Can See Everything",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097394",
+     "title": "Focker In-Law",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2097394/",
      "status": "now_showing"
     },
     {
@@ -150,24 +141,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099108/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098161",
-     "title": "Les Miserables",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2098161/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103006",
      "title": "Chopin, Chopin!",
      "rating": "",
@@ -183,6 +156,24 @@
      "language": "",
      "releaseDate": "2026-11-12",
      "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099108",
+     "title": "Ebenezer",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2099108/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098161",
+     "title": "Les Miserables",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2098161/",
      "status": "now_showing"
     },
     {
@@ -249,12 +240,30 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2096915",
+     "title": "Chickenhare and the Secret of the Groundhog",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096915/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2097128",
      "title": "King",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2097128/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2097507",
+     "title": "Artificial",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097507/",
      "status": "coming_soon"
     },
     {
@@ -345,6 +354,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2102880/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2103230",
+     "title": "Sonic the Hedgehog 4",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-03-11",
+     "url": "https://elcinema.com/en/work/2103230/",
      "status": "coming_soon"
     },
     {
