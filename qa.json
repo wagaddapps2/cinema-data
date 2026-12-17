@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T23:46:54.857Z",
+ "updatedAt": "2026-12-17T04:43:00.031Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
@@ -24,6 +24,42 @@
      "status": "now_showing"
     },
     {
+     "slug": "2101650",
+     "title": "Monster Mia",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2101650/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103106",
+     "title": "Eetha",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103106/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103103",
+     "title": "Mayan - Chapter 1",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103103/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2095116",
      "title": "The Hunger Games: Sunrise on the Reaping",
      "rating": "",
@@ -33,12 +69,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099122",
+     "title": "Forgotten Island",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2099122/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-11",
      "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-05",
+     "url": "https://elcinema.com/en/work/2095318/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098251",
+     "title": "Curly Burly",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-02-05",
+     "url": "https://elcinema.com/en/work/2098251/",
      "status": "now_showing"
     },
     {
@@ -570,6 +633,15 @@
      "language": "",
      "releaseDate": "2027-01-01",
      "url": "https://elcinema.com/en/work/2104094/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104095",
+     "title": "Al Kursi",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-07",
+     "url": "https://elcinema.com/en/work/2104095/",
      "status": "coming_soon"
     }
    ]
