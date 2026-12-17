@@ -1,10 +1,55 @@
 {
- "updatedAt": "2026-12-17T04:43:03.089Z",
+ "updatedAt": "2026-12-17T12:24:55.989Z",
  "territory": "SY",
  "cinemas": {
   "elcinema-sy": {
    "name": "Cinemas in Syria",
    "films": [
+    {
+     "slug": "2103599",
+     "title": "Grin",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-17",
+     "url": "https://elcinema.com/en/work/2103599/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102734",
+     "title": "Bad Day",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-17",
+     "url": "https://elcinema.com/en/work/2102734/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102118",
+     "title": "The Man with the Bag",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-17",
+     "url": "https://elcinema.com/en/work/2102118/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-17",
+     "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
     {
      "slug": "2099198",
      "title": "Swapped",
@@ -12,6 +57,15 @@
      "language": "",
      "releaseDate": "2026-08-18",
      "url": "https://elcinema.com/en/work/2099198/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2078684",
+     "title": "Migration",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-06-04",
+     "url": "https://elcinema.com/en/work/2078684/",
      "status": "now_showing"
     },
     {
@@ -30,6 +84,15 @@
      "language": "",
      "releaseDate": "2025-11-27",
      "url": "https://elcinema.com/en/work/2090850/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2068409",
+     "title": "Luca",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2025-06-09",
+     "url": "https://elcinema.com/en/work/2068409/",
      "status": "now_showing"
     },
     {
@@ -105,15 +168,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2098614",
-     "title": "Marsupilami",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098614/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2099107",
      "title": "Werwulf",
      "rating": "",
@@ -174,15 +228,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103307/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103829",
-     "title": "Sabaa",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103829/",
      "status": "coming_soon"
     },
     {
