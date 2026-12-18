@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-18T03:59:17.220Z",
+ "updatedAt": "2026-12-18T12:00:43.404Z",
  "territory": "OM",
  "cinemas": {
   "elcinema-om": {
    "name": "Cinemas in Oman",
    "films": [
+    {
+     "slug": "2103858",
+     "title": "Love Bite",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-18",
+     "url": "https://elcinema.com/en/work/2103858/",
+     "status": "now_showing"
+    },
     {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
@@ -78,21 +87,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103103",
-     "title": "Mayan - Chapter 1",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103103/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2101650",
      "title": "Monster Mia",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
      "url": "https://elcinema.com/en/work/2101650/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103103",
+     "title": "Mayan - Chapter 1",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103103/",
      "status": "now_showing"
     },
     {
@@ -613,7 +622,7 @@
      "title": "Alcohol",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-18",
+     "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103973/",
      "status": "coming_soon"
     },
