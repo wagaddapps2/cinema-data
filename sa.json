@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-18T21:37:47.177Z",
+ "updatedAt": "2026-12-19T03:55:37.803Z",
  "territory": "SA",
  "cinemas": {
   "elcinema-sa": {
    "name": "Cinemas in Saudi Arabia",
    "films": [
+    {
+     "slug": "2103957",
+     "title": "Porte Bagage",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-19",
+     "url": "https://elcinema.com/en/work/2103957/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103858",
      "title": "Love Bite",
@@ -87,12 +96,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2046784",
-     "title": "The Killing of a Sacred Deer",
+     "slug": "2103103",
+     "title": "Mayan - Chapter 1",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2046784/",
+     "url": "https://elcinema.com/en/work/2103103/",
      "status": "now_showing"
     },
     {
@@ -105,21 +114,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2046784",
+     "title": "The Killing of a Sacred Deer",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2046784/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
      "url": "https://elcinema.com/en/work/2103288/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103103",
-     "title": "Mayan - Chapter 1",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103103/",
      "status": "now_showing"
     },
     {
@@ -141,15 +150,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
@@ -159,12 +159,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2054821",
-     "title": "At Eternity's Gate",
+     "slug": "2097394",
+     "title": "Focker In-Law",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2054821/",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2097394/",
      "status": "now_showing"
     },
     {
@@ -177,21 +177,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2101718",
      "title": "You Can See Everything",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-18",
      "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -258,21 +258,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2097744",
+     "title": "A Matter of Life and Death",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2025-12-08",
+     "url": "https://elcinema.com/en/work/2097744/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097214",
      "title": "Living Large",
      "rating": "",
      "language": "",
      "releaseDate": "2025-11-08",
      "url": "https://elcinema.com/en/work/2097214/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2034499",
-     "title": "The 400 Blows",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2025-01-30",
-     "url": "https://elcinema.com/en/work/2034499/",
      "status": "now_showing"
     },
     {
@@ -687,15 +687,6 @@
      "language": "",
      "releaseDate": "2027-01-29",
      "url": "https://elcinema.com/en/work/2103866/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103957",
-     "title": "Porte Bagage",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103957/",
      "status": "coming_soon"
     },
     {

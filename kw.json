@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T21:36:47.865Z",
+ "updatedAt": "2026-12-19T03:54:47.264Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -1315,24 +1315,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103117",
-     "title": "As Good As Dead 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103117/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2096404",
      "title": "Dune: Part Three",
      "rating": "",
@@ -1342,21 +1324,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
+     "slug": "2099109",
+     "title": "I Play Rocky",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101205/",
+     "url": "https://elcinema.com/en/work/2099109/",
      "status": "now_showing"
     },
     {
@@ -1369,15 +1342,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099962",
      "title": "Above the Below",
      "rating": "",
@@ -1387,19 +1351,23 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099109",
-     "title": "I Play Rocky",
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099109/",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
-    }
-   ]
-  },
-  "cinescape-3101203": {
-   "name": "Cinescape Al-Bairaq",
-   "films": [
+    },
+    {
+     "slug": "2103117",
+     "title": "As Good As Dead 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103117/",
+     "status": "now_showing"
+    },
     {
      "slug": "2102003",
      "title": "A Mouse Hunt for Christmas",
@@ -1410,12 +1378,44 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101205",
+     "title": "Bury the Devil",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2101205/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "cinescape-3101203": {
+   "name": "Cinescape Al-Bairaq",
+   "films": [
+    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102003/",
      "status": "now_showing"
     },
     {
@@ -1465,15 +1465,6 @@
    "name": "Cinescape Al Kout",
    "films": [
     {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
@@ -1483,30 +1474,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
+     "slug": "2096404",
+     "title": "Dune: Part Three",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103117",
-     "title": "As Good As Dead 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103117/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
+     "url": "https://elcinema.com/en/work/2096404/",
      "status": "now_showing"
     },
     {
@@ -1526,19 +1499,14 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
-    }
-   ]
-  },
-  "cinescape-3101210": {
-   "name": "Cinescape Avenues",
-   "films": [
+    },
     {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097036/",
+     "url": "https://elcinema.com/en/work/2102003/",
      "status": "now_showing"
     },
     {
@@ -1558,16 +1526,12 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
-    },
-    {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "now_showing"
-    },
+    }
+   ]
+  },
+  "cinescape-3101210": {
+   "name": "Cinescape Avenues",
+   "films": [
     {
      "slug": "2096404",
      "title": "Dune: Part Three",
@@ -1575,6 +1539,24 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097036/",
      "status": "now_showing"
     },
     {
@@ -1587,6 +1569,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102003/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
@@ -1596,12 +1587,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101205",
-     "title": "Bury the Devil",
+     "slug": "2103117",
+     "title": "As Good As Dead 2",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101205/",
+     "url": "https://elcinema.com/en/work/2103117/",
      "status": "now_showing"
     }
    ]
@@ -1609,6 +1600,15 @@
   "cinescape-3101339": {
    "name": "Cinescape 1954 Film House",
    "films": [
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
     {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
@@ -1633,12 +1633,30 @@
    "name": "Cinescape Assima",
    "films": [
     {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2096404",
      "title": "Dune: Part Three",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103117",
+     "title": "As Good As Dead 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103117/",
      "status": "now_showing"
     },
     {
@@ -1651,12 +1669,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
+     "slug": "2100998",
+     "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097036/",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -1666,15 +1684,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2101205/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -1693,15 +1702,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103117",
-     "title": "As Good As Dead 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103117/",
      "status": "now_showing"
     }
    ]
