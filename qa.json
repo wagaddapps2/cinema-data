@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-20T03:44:09.035Z",
+ "updatedAt": "2026-12-20T11:40:25.597Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
    "name": "Cinemas in Qatar",
    "films": [
+    {
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-20",
+     "url": "https://elcinema.com/en/work/2102003/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103858",
      "title": "Love Bite",
@@ -12,15 +21,6 @@
      "language": "",
      "releaseDate": "2026-12-18",
      "url": "https://elcinema.com/en/work/2103858/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-15",
-     "url": "https://elcinema.com/en/work/2097036/",
      "status": "now_showing"
     },
     {
@@ -33,21 +33,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-15",
+     "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103108",
      "title": "Mr Bhaarath",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-11",
      "url": "https://elcinema.com/en/work/2103108/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103959",
-     "title": "Makkal Kaavalan",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103959/",
      "status": "now_showing"
     },
     {
@@ -60,21 +60,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "2096705",
+     "title": "Jumbo",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2096705/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103959",
+     "title": "Makkal Kaavalan",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103959/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099761",
      "title": "Maatrubhumi",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-04",
      "url": "https://elcinema.com/en/work/2099761/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103103",
-     "title": "Mayan - Chapter 1",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103103/",
      "status": "now_showing"
     },
     {
@@ -87,12 +96,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095523",
-     "title": "Maserati: The Brothers",
+     "slug": "2103103",
+     "title": "Mayan - Chapter 1",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-02",
-     "url": "https://elcinema.com/en/work/2095523/",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2103103/",
      "status": "now_showing"
     },
     {
@@ -102,6 +111,24 @@
      "language": "",
      "releaseDate": "2026-12-02",
      "url": "https://elcinema.com/en/work/2099776/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095523",
+     "title": "Maserati: The Brothers",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-02",
+     "url": "https://elcinema.com/en/work/2095523/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103232",
+     "title": "Hail Mary",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2103232/",
      "status": "now_showing"
     },
     {
@@ -159,21 +186,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-11",
-     "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099108",
      "title": "Ebenezer",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-11",
      "url": "https://elcinema.com/en/work/2099108/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-11",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -195,12 +222,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095329",
-     "title": "The Odyssey",
+     "slug": "2098251",
+     "title": "Curly Burly",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-07-16",
-     "url": "https://elcinema.com/en/work/2095329/",
+     "releaseDate": "2026-02-05",
+     "url": "https://elcinema.com/en/work/2098251/",
      "status": "now_showing"
     },
     {
