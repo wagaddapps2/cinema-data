@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T20:54:26.439Z",
+ "updatedAt": "2026-12-20T03:44:09.035Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
@@ -15,6 +15,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-15",
+     "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2096404",
      "title": "Dune: Part Three",
      "rating": "",
@@ -24,12 +33,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
+     "slug": "2103108",
+     "title": "Mr Bhaarath",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-15",
-     "url": "https://elcinema.com/en/work/2097036/",
+     "releaseDate": "2026-12-11",
+     "url": "https://elcinema.com/en/work/2103108/",
      "status": "now_showing"
     },
     {
@@ -96,15 +105,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
@@ -114,12 +114,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101989",
-     "title": "Crypto",
+     "slug": "2097394",
+     "title": "Focker In-Law",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2101989/",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2097394/",
      "status": "now_showing"
     },
     {
@@ -129,6 +129,15 @@
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101989",
+     "title": "Crypto",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2101989/",
      "status": "now_showing"
     },
     {
