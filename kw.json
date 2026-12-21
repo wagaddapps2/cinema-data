@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T04:00:08.124Z",
+ "updatedAt": "2026-12-21T14:16:09.943Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -138,12 +138,12 @@
      "status": "coming_soon"
     },
     {
-     "slug": "mamsous-arabic",
-     "title": "Mamsous",
+     "slug": "the-angry-birds-movie-3-arabic",
+     "title": "The Angry Birds Movie 3",
      "rating": "18TC",
      "language": "Arabic",
-     "releaseDate": "2026-12-31",
-     "url": "https://kwt.voxcinemas.com/movies/mamsous-arabic",
+     "releaseDate": "2026-12-24",
+     "url": "https://kwt.voxcinemas.com/movies/the-angry-birds-movie-3-arabic",
      "status": "coming_soon"
     },
     {
@@ -153,6 +153,15 @@
      "language": "English",
      "releaseDate": "2027-01-07",
      "url": "https://kwt.voxcinemas.com/movies/voice-message",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "mamsous-arabic",
+     "title": "Mamsous",
+     "rating": "18TC",
+     "language": "Arabic",
+     "releaseDate": "2027-01-07",
+     "url": "https://kwt.voxcinemas.com/movies/mamsous-arabic",
      "status": "coming_soon"
     },
     {
@@ -305,39 +314,21 @@
    "name": "Grand Hamra",
    "films": [
     {
-     "slug": "a-mouse-hunt-for-christmas",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "PG",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/a-mouse-hunt-for-christmas/en",
-     "status": "now_showing"
-    },
-    {
-     "slug": "dune-part-three",
-     "title": "DUNE: PART THREE",
-     "rating": "R15",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/dune-part-three/en",
-     "status": "now_showing"
-    },
-    {
-     "slug": "avengers-doomsday-infinity-vision",
-     "title": "AVENGERS DOOMSDAY (INFINITY VISION)",
-     "rating": "PG12",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday-infinity-vision/en",
-     "status": "now_showing"
-    },
-    {
      "slug": "avengers-doomsday",
      "title": "AVENGERS DOOMSDAY",
      "rating": "PG12",
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "focker-in-law",
+     "title": "FOCKER IN-LAW",
+     "rating": "R18",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/focker-in-law/en",
      "status": "now_showing"
     },
     {
@@ -350,12 +341,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "focker-in-law",
-     "title": "FOCKER IN-LAW",
-     "rating": "R18",
+     "slug": "a-mouse-hunt-for-christmas",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "PG",
      "language": "",
      "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/focker-in-law/en",
+     "url": "https://kw.grandcinemasme.com/movie/a-mouse-hunt-for-christmas/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "avengers-doomsday-infinity-vision",
+     "title": "AVENGERS DOOMSDAY (INFINITY VISION)",
+     "rating": "PG12",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday-infinity-vision/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "dune-part-three",
+     "title": "DUNE: PART THREE",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/dune-part-three/en",
      "status": "now_showing"
     },
     {
@@ -377,21 +386,21 @@
      "status": "coming_soon"
     },
     {
-     "slug": "the-exorcist-martyrs",
-     "title": "THE EXORCIST: MARTYRS",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/the-exorcist-martyrs/en",
-     "status": "coming_soon"
-    },
-    {
      "slug": "the-angry-birds-movie-3",
      "title": "THE ANGRY BIRDS MOVIE 3",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/the-angry-birds-movie-3/en",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "the-exorcist-martyrs",
+     "title": "THE EXORCIST: MARTYRS",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/the-exorcist-martyrs/en",
      "status": "coming_soon"
     },
     {
@@ -404,21 +413,21 @@
      "status": "coming_soon"
     },
     {
-     "slug": "november-1963",
-     "title": "&#xA0;NOVEMBER 1963",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/november-1963/en",
-     "status": "coming_soon"
-    },
-    {
      "slug": "the-gentleman",
      "title": "THE GENTLEMAN",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/the-gentleman/en",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "november-1963",
+     "title": "&#xA0;NOVEMBER 1963",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/november-1963/en",
      "status": "coming_soon"
     },
     {
@@ -436,30 +445,12 @@
    "name": "Grand Al Andalus",
    "films": [
     {
-     "slug": "a-mouse-hunt-for-christmas",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "PG",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/a-mouse-hunt-for-christmas/en",
-     "status": "now_showing"
-    },
-    {
-     "slug": "dune-part-three",
-     "title": "DUNE: PART THREE",
+     "slug": "the-hunger-games-sunrise-on-the-reaping",
+     "title": "The Hunger Games: Sunrise on the Reaping",
      "rating": "R15",
      "language": "",
      "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/dune-part-three/en",
-     "status": "now_showing"
-    },
-    {
-     "slug": "avengers-doomsday-infinity-vision",
-     "title": "AVENGERS DOOMSDAY (INFINITY VISION)",
-     "rating": "PG12",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday-infinity-vision/en",
+     "url": "https://kw.grandcinemasme.com/movie/the-hunger-games-sunrise-on-the-reaping/en",
      "status": "now_showing"
     },
     {
@@ -469,6 +460,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "focker-in-law",
+     "title": "FOCKER IN-LAW",
+     "rating": "R18",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/focker-in-law/en",
      "status": "now_showing"
     },
     {
@@ -490,21 +490,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "the-hunger-games-sunrise-on-the-reaping",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "R15",
+     "slug": "a-mouse-hunt-for-christmas",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "PG",
      "language": "",
      "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/the-hunger-games-sunrise-on-the-reaping/en",
+     "url": "https://kw.grandcinemasme.com/movie/a-mouse-hunt-for-christmas/en",
      "status": "now_showing"
     },
     {
-     "slug": "focker-in-law",
-     "title": "FOCKER IN-LAW",
-     "rating": "R18",
+     "slug": "avengers-doomsday-infinity-vision",
+     "title": "AVENGERS DOOMSDAY (INFINITY VISION)",
+     "rating": "PG12",
      "language": "",
      "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/focker-in-law/en",
+     "url": "https://kw.grandcinemasme.com/movie/avengers-doomsday-infinity-vision/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "dune-part-three",
+     "title": "DUNE: PART THREE",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/dune-part-three/en",
      "status": "now_showing"
     },
     {
@@ -526,21 +535,21 @@
      "status": "coming_soon"
     },
     {
-     "slug": "the-exorcist-martyrs",
-     "title": "THE EXORCIST: MARTYRS",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/the-exorcist-martyrs/en",
-     "status": "coming_soon"
-    },
-    {
      "slug": "the-angry-birds-movie-3",
      "title": "THE ANGRY BIRDS MOVIE 3",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/the-angry-birds-movie-3/en",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "the-exorcist-martyrs",
+     "title": "THE EXORCIST: MARTYRS",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/the-exorcist-martyrs/en",
      "status": "coming_soon"
     },
     {
@@ -553,21 +562,21 @@
      "status": "coming_soon"
     },
     {
-     "slug": "november-1963",
-     "title": "&#xA0;NOVEMBER 1963",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/november-1963/en",
-     "status": "coming_soon"
-    },
-    {
      "slug": "the-gentleman",
      "title": "THE GENTLEMAN",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/the-gentleman/en",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "november-1963",
+     "title": "&#xA0;NOVEMBER 1963",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/november-1963/en",
      "status": "coming_soon"
     },
     {
@@ -585,6 +594,15 @@
    "name": "Ozone Cinemas Khaitan",
    "films": [
     {
+     "slug": "king-hindi",
+     "title": "King",
+     "rating": "R15",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/king-hindi",
+     "status": "now_showing"
+    },
+    {
      "slug": "athimanoharam-malayalam",
      "title": "Athimanoharam",
      "rating": "R18",
@@ -594,12 +612,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "king-hindi",
-     "title": "King",
+     "slug": "dada-telugu",
+     "title": "Dada",
      "rating": "R15",
-     "language": "Hindi",
+     "language": "Telugu",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/king-hindi",
+     "url": "https://www.ozonecinema.com/movies/dada-telugu",
      "status": "now_showing"
     },
     {
@@ -657,12 +675,57 @@
      "status": "now_showing"
     },
     {
-     "slug": "dada-telugu",
-     "title": "Dada",
-     "rating": "R15",
-     "language": "Telugu",
+     "slug": "godzilla-x-kong-supernova-english",
+     "title": "Godzilla x Kong: Supernova",
+     "rating": "",
+     "language": "English",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/dada-telugu",
+     "url": "https://www.ozonecinema.com/movies/godzilla-x-kong-supernova-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "golmaal-5-hindi",
+     "title": "Golmaal 5",
+     "rating": "",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/golmaal-5-hindi",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "spider-man-beyond-the-spider-verse-english",
+     "title": "Spider-Man: Beyond the Spider-Verse",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/spider-man-beyond-the-spider-verse-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "narnia-the-magicians-nephew-english",
+     "title": "Narnia: The Magician&#x27;s Nephew",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/narnia-the-magicians-nephew-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "narnia-the-magicians-nephew-arabic",
+     "title": "Narnia: The Magician&#x27;s Nephew",
+     "rating": "",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/narnia-the-magicians-nephew-arabic",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "lords-of-war-english",
+     "title": "Lords of War",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/lords-of-war-english",
      "status": "coming_soon"
     },
     {
@@ -871,60 +934,6 @@
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/cocomelon-the-movie-english",
      "status": "coming_soon"
-    },
-    {
-     "slug": "spider-man-beyond-the-spider-verse-english",
-     "title": "Spider-Man: Beyond the Spider-Verse",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/spider-man-beyond-the-spider-verse-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "godzilla-x-kong-supernova-english",
-     "title": "Godzilla x Kong: Supernova",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/godzilla-x-kong-supernova-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "narnia-the-magicians-nephew-english",
-     "title": "Narnia: The Magician&#x27;s Nephew",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/narnia-the-magicians-nephew-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "narnia-the-magicians-nephew-arabic",
-     "title": "Narnia: The Magician&#x27;s Nephew",
-     "rating": "",
-     "language": "Arabic",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/narnia-the-magicians-nephew-arabic",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "lords-of-war-english",
-     "title": "Lords of War",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/lords-of-war-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "golmaal-5-hindi",
-     "title": "Golmaal 5",
-     "rating": "",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/golmaal-5-hindi",
-     "status": "coming_soon"
     }
    ]
   },
@@ -932,30 +941,21 @@
    "name": "Ozone Cinemas Jahra",
    "films": [
     {
-     "slug": "avengers-doomsday-english",
-     "title": "Avengers: Doomsday",
-     "rating": "PG12",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/avengers-doomsday-english",
-     "status": "now_showing"
-    },
-    {
-     "slug": "dune-part-three-english",
-     "title": "Dune: Part Three",
-     "rating": "R15",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/dune-part-three-english",
-     "status": "now_showing"
-    },
-    {
      "slug": "al-oyoon-al-sahera-saudi-arabic",
      "title": "Al Oyoon Al Sahera-Saudi",
      "rating": "R15",
      "language": "Arabic",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/al-oyoon-al-sahera-saudi-arabic",
+     "status": "now_showing"
+    },
+    {
+     "slug": "jumanji-open-world-english",
+     "title": "Jumanji: Open World",
+     "rating": "PG12",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/jumanji-open-world-english",
      "status": "now_showing"
     },
     {
@@ -968,12 +968,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "jumanji-open-world-english",
-     "title": "Jumanji: Open World",
-     "rating": "PG12",
-     "language": "English",
+     "slug": "dada-telugu",
+     "title": "Dada",
+     "rating": "R15",
+     "language": "Telugu",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/jumanji-open-world-english",
+     "url": "https://www.ozonecinema.com/movies/dada-telugu",
      "status": "now_showing"
     },
     {
@@ -992,6 +992,24 @@
      "language": "Arabic",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/the-angry-birds-movie-3-arabic",
+     "status": "now_showing"
+    },
+    {
+     "slug": "avengers-doomsday-english",
+     "title": "Avengers: Doomsday",
+     "rating": "PG12",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/avengers-doomsday-english",
+     "status": "now_showing"
+    },
+    {
+     "slug": "dune-part-three-english",
+     "title": "Dune: Part Three",
+     "rating": "R15",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/dune-part-three-english",
      "status": "now_showing"
     },
     {
@@ -1031,12 +1049,57 @@
      "status": "now_showing"
     },
     {
-     "slug": "dada-telugu",
-     "title": "Dada",
-     "rating": "R15",
-     "language": "Telugu",
+     "slug": "godzilla-x-kong-supernova-english",
+     "title": "Godzilla x Kong: Supernova",
+     "rating": "",
+     "language": "English",
      "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/dada-telugu",
+     "url": "https://www.ozonecinema.com/movies/godzilla-x-kong-supernova-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "golmaal-5-hindi",
+     "title": "Golmaal 5",
+     "rating": "",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/golmaal-5-hindi",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "spider-man-beyond-the-spider-verse-english",
+     "title": "Spider-Man: Beyond the Spider-Verse",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/spider-man-beyond-the-spider-verse-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "narnia-the-magicians-nephew-english",
+     "title": "Narnia: The Magician&#x27;s Nephew",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/narnia-the-magicians-nephew-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "narnia-the-magicians-nephew-arabic",
+     "title": "Narnia: The Magician&#x27;s Nephew",
+     "rating": "",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/narnia-the-magicians-nephew-arabic",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "lords-of-war-english",
+     "title": "Lords of War",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/lords-of-war-english",
      "status": "coming_soon"
     },
     {
@@ -1244,60 +1307,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/cocomelon-the-movie-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "spider-man-beyond-the-spider-verse-english",
-     "title": "Spider-Man: Beyond the Spider-Verse",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/spider-man-beyond-the-spider-verse-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "godzilla-x-kong-supernova-english",
-     "title": "Godzilla x Kong: Supernova",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/godzilla-x-kong-supernova-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "narnia-the-magicians-nephew-english",
-     "title": "Narnia: The Magician&#x27;s Nephew",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/narnia-the-magicians-nephew-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "narnia-the-magicians-nephew-arabic",
-     "title": "Narnia: The Magician&#x27;s Nephew",
-     "rating": "",
-     "language": "Arabic",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/narnia-the-magicians-nephew-arabic",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "lords-of-war-english",
-     "title": "Lords of War",
-     "rating": "",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/lords-of-war-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "golmaal-5-hindi",
-     "title": "Golmaal 5",
-     "rating": "",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/golmaal-5-hindi",
      "status": "coming_soon"
     }
    ]
@@ -1594,6 +1603,15 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103117/",
      "status": "now_showing"
+    },
+    {
+     "slug": "2101205",
+     "title": "Bury the Devil",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2101205/",
+     "status": "now_showing"
     }
    ]
   },
@@ -1651,15 +1669,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103117",
-     "title": "As Good As Dead 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103117/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
@@ -1703,12 +1712,57 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
+    },
+    {
+     "slug": "2103117",
+     "title": "As Good As Dead 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103117/",
+     "status": "now_showing"
     }
    ]
   },
   "sky-salmiya": {
    "name": "SKY Cinemas Salmiya",
    "films": [
+    {
+     "slug": "jumanji-open-world/9999001584",
+     "title": "JUMANJI: OPEN WORLD",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/jumanji-open-world/9999001584",
+     "status": "now_showing"
+    },
+    {
+     "slug": "the-angry-birds-movie-3/9999001583",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/the-angry-birds-movie-3/9999001583",
+     "status": "now_showing"
+    },
+    {
+     "slug": "king-hindi/9999001582",
+     "title": "KING",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/king-hindi/9999001582",
+     "status": "now_showing"
+    },
+    {
+     "slug": "the-angry-birds-movie-3-arabic/9999001581",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/the-angry-birds-movie-3-arabic/9999001581",
+     "status": "now_showing"
+    },
     {
      "slug": "avengers-doomsday/9999001580",
      "title": "AVENGERS: DOOMSDAY",
