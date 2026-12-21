@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T21:07:06.600Z",
+ "updatedAt": "2026-12-21T04:00:53.898Z",
  "territory": "BE",
  "cinemas": {
   "cinebel-693": {
@@ -9,7 +9,7 @@
    "address": "Galerie du Centre - Rue des Fripiers 15, 1000 Bruxelles",
    "lat": 50.8469,
    "lng": 4.3667,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1026681",
@@ -107,9 +107,8 @@
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/693/Aventure%20Cin%C3%A9%20Confort#movie1027643",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1027894",
@@ -153,7 +152,7 @@
    "address": "Rue du Nord, 6830 Bouillon",
    "lat": 49.7952,
    "lng": 5.0676,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -211,17 +210,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027503",
-     "title": "Dune: Troisième partie",
-     "originalTitle": "Dune: Part Three",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VF",
-     "releaseDate": "2026-12-16",
-     "url": "https://cinebel.dhnet.be/cinema/931/Bouillon%20Cin%C3%A9#movie1027503",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027839",
      "title": "I Play Rocky",
      "originalTitle": "",
@@ -242,17 +230,6 @@
      "releaseDate": "2026-12-23",
      "url": "https://cinebel.dhnet.be/cinema/931/Bouillon%20Cin%C3%A9#movie1027870",
      "status": "coming_soon"
-    },
-    {
-     "slug": "1026656",
-     "title": "Le Chat chapeauté",
-     "originalTitle": "The Cat in the Hat",
-     "year": 2026,
-     "rating": "6+",
-     "language": "VF",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/931/Bouillon%20Cin%C3%A9#movie1026656",
-     "status": "now_showing"
     },
     {
      "slug": "1027756",
@@ -296,41 +273,8 @@
    "address": "Rue Ravenstein 23, 1000 Bruxelles",
    "lat": 50.8443,
    "lng": 4.3595,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
-    {
-     "slug": "1028091",
-     "title": "Donn, le danseur du XXe siècle",
-     "originalTitle": "",
-     "year": 2025,
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://cinebel.dhnet.be/cinema/712/Bozar#movie1028091",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1028157",
-     "title": "Douglas Gordon by Douglas Gordon",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://cinebel.dhnet.be/cinema/712/Bozar#movie1028157",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1028156",
-     "title": "Euphoria",
-     "originalTitle": "",
-     "year": 2022,
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://cinebel.dhnet.be/cinema/712/Bozar#movie1028156",
-     "status": "now_showing"
-    },
     {
      "slug": "1027594",
      "title": "Le Corset",
@@ -362,7 +306,7 @@
    "address": "Rue Baron Horta 9, 1000 Bruxelles",
    "lat": 50.8442,
    "lng": 4.3602,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "313",
@@ -652,8 +596,9 @@
      "rating": "16+",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2026-12-26",
      "url": "https://cinebel.dhnet.be/cinema/706/CINEMATEK#movie1383",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "6047",
@@ -784,17 +729,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "1016365",
-     "title": "L'Equipée sauvage",
-     "originalTitle": "The Wild One",
-     "year": 1953,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://cinebel.dhnet.be/cinema/706/CINEMATEK#movie1016365",
-     "status": "now_showing"
-    },
-    {
      "slug": "14723",
      "title": "L'Etoile cachée",
      "originalTitle": "Meghe Dhaka Tara",
@@ -802,9 +736,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/706/CINEMATEK#movie14723",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "2810",
@@ -814,9 +747,8 @@
      "rating": "6+",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/706/CINEMATEK#movie2810",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1009902",
@@ -1239,9 +1171,8 @@
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/706/CINEMATEK#movie1028201",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "5087",
@@ -1263,8 +1194,9 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2026-12-28",
      "url": "https://cinebel.dhnet.be/cinema/706/CINEMATEK#movie124",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "1213",
@@ -1405,8 +1337,9 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2027-01-04",
      "url": "https://cinebel.dhnet.be/cinema/706/CINEMATEK#movie11370",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "10488",
@@ -1445,17 +1378,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "1000674",
-     "title": "Ratatouille",
-     "originalTitle": "",
-     "year": 2007,
-     "rating": "6+",
-     "language": "VF/VO",
-     "releaseDate": "2007-08-01",
-     "url": "https://cinebel.dhnet.be/cinema/706/CINEMATEK#movie1000674",
-     "status": "now_showing"
-    },
-    {
      "slug": "524",
      "title": "Répulsion",
      "originalTitle": "Repulsion",
@@ -1475,8 +1397,9 @@
      "rating": "",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2026-12-24",
      "url": "https://cinebel.dhnet.be/cinema/706/CINEMATEK#movie1028200",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "8503",
@@ -1720,7 +1643,7 @@
    "address": "Rue Gustave-Delperdange 3, 6600 Bastogne",
    "lat": 50.0054,
    "lng": 5.724,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1026681",
@@ -1830,7 +1753,7 @@
    "address": "Rue Notre Dame de Grâces 2, 6900 Marche-en-Famenne",
    "lat": 50.2299,
    "lng": 5.3424,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1026681",
@@ -1910,17 +1833,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027756",
-     "title": "Le Faux Soir",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/935/CineXtra%20Marche#movie1027756",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027858",
      "title": "Le Noël d'Ernest et Célestine",
      "originalTitle": "",
@@ -1951,7 +1863,7 @@
    "address": "Place Sainte-Croix, 1050 Bruxelles",
    "lat": 50.8266,
    "lng": 4.3727,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1024359",
@@ -2094,9 +2006,8 @@
      "rating": "12+",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie166",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "3527",
@@ -2106,8 +2017,9 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2026-12-29",
      "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie3527",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "1027851",
@@ -2150,9 +2062,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1005542",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1027608",
@@ -2185,7 +2096,7 @@
    "address": "Kaasstraat 4-6, 2000 Antwerpen",
    "lat": 51.2215,
    "lng": 4.398,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027637",
@@ -2293,9 +2204,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/778/Cinema%20Cartoon's#movie1028225",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1027595",
@@ -2329,17 +2239,6 @@
      "releaseDate": "2026-11-04",
      "url": "https://cinebel.dhnet.be/cinema/778/Cinema%20Cartoon's#movie1027608",
      "status": "now_showing"
-    },
-    {
-     "slug": "1027831",
-     "title": "Wildwood : La Prophétie de la forêt",
-     "originalTitle": "Wildwood",
-     "year": 2026,
-     "rating": "9+",
-     "language": "VO",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/778/Cinema%20Cartoon's#movie1027831",
-     "status": "now_showing"
     }
    ]
   },
@@ -2350,7 +2249,7 @@
    "address": "Ter Duinenlaan 51, 8670 Koksijde",
    "lat": 51.1113,
    "lng": 2.6293,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -2446,9 +2345,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/978/Cinema%20Koksijde#movie1028247",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1027503",
@@ -2514,7 +2412,7 @@
    "address": "Monicastraat, 11, 8420 De Haan",
    "lat": 51.2717,
    "lng": 3.0356,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -2545,8 +2443,9 @@
      "rating": "16+",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2026-12-22",
      "url": "https://cinebel.dhnet.be/cinema/971/Cinema%20Rio#movie1028035",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "1027126",
@@ -2593,17 +2492,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027746",
-     "title": "Fjord",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "AL",
-     "language": "VO",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/971/Cinema%20Rio#movie1027746",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027870",
      "title": "Jumanji: Bienvenue dans notre monde",
      "originalTitle": "Jumanji: Open World",
@@ -2645,7 +2533,7 @@
    "address": "Naamsestraat 96, 3000 Leuven",
    "lat": 50.8739,
    "lng": 4.6991,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1026681",
@@ -2724,17 +2612,6 @@
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/823/Cinema%20ZED-STUK#movie1027755",
      "status": "now_showing"
-    },
-    {
-     "slug": "1026656",
-     "title": "Le Chat chapeauté",
-     "originalTitle": "The Cat in the Hat",
-     "year": 2026,
-     "rating": "6+",
-     "language": "NV",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/823/Cinema%20ZED-STUK#movie1026656",
-     "status": "now_showing"
     }
    ]
   },
@@ -2745,7 +2622,7 @@
    "address": "Andreas Vesaliusstraat 9c, 3000 Leuven",
    "lat": 50.875,
    "lng": 4.7084,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027248",
@@ -2811,9 +2688,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/1126/Cinema%20ZED-Vesalius#movie791",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1027586",
@@ -2923,9 +2799,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/1126/Cinema%20ZED-Vesalius#movie1010641",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1027719",
@@ -3045,9 +2920,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/1126/Cinema%20ZED-Vesalius#movie1018305",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1010331",
@@ -3180,7 +3054,7 @@
    "address": "Avenue de Mérode 91, 1330 Rixensart",
    "lat": 50.7117,
    "lng": 4.521,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -3205,17 +3079,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027126",
-     "title": "Avengers: Doomsday",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VF",
-     "releaseDate": "2026-12-16",
-     "url": "https://cinebel.dhnet.be/cinema/754/Cin%C3%A9%20Centre#movie1027126",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027637",
      "title": "Billie à la croisée des mondes",
      "originalTitle": "Hexed",
@@ -3224,17 +3087,6 @@
      "language": "VF",
      "releaseDate": "2026-11-25",
      "url": "https://cinebel.dhnet.be/cinema/754/Cin%C3%A9%20Centre#movie1027637",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027754",
-     "title": "Camembert",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "9+",
-     "language": "VO",
-     "releaseDate": "2026-11-18",
-     "url": "https://cinebel.dhnet.be/cinema/754/Cin%C3%A9%20Centre#movie1027754",
      "status": "now_showing"
     },
     {
@@ -3334,7 +3186,7 @@
    "address": "Place Général Piron 6, 5660 Couvin",
    "lat": 50.0531,
    "lng": 4.4944,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -3425,17 +3277,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "1027756",
-     "title": "Le Faux Soir",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/902/Cin%C3%A9%20Couvin#movie1027756",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027858",
      "title": "Le Noël d'Ernest et Célestine",
      "originalTitle": "",
@@ -3477,7 +3318,7 @@
    "address": "Rue de Diekirch 36, 6700 Arlon",
    "lat": 49.6915,
    "lng": 5.8171,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1026681",
@@ -3510,17 +3351,6 @@
      "language": "VF",
      "releaseDate": "2026-11-25",
      "url": "https://cinebel.dhnet.be/cinema/923/Cin%C3%A9%20Espace#movie1027637",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027754",
-     "title": "Camembert",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "9+",
-     "language": "VO",
-     "releaseDate": "2026-11-18",
-     "url": "https://cinebel.dhnet.be/cinema/923/Cin%C3%A9%20Espace#movie1027754",
      "status": "now_showing"
     },
     {
@@ -3642,7 +3472,7 @@
    "address": "Rue de la Croisette 11, 5575 Gedinne",
    "lat": 49.9788,
    "lng": 4.9368,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -3741,7 +3571,7 @@
    "address": "Rue de l'Eglise 20, 5670 Viroinval",
    "lat": 50.0758,
    "lng": 4.5488,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027316",
@@ -3753,39 +3583,6 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/903/Cin%C3%A9-Chaplin#movie1027316",
      "status": "now_showing"
-    },
-    {
-     "slug": "1027746",
-     "title": "Fjord",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "AL",
-     "language": "VO",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/903/Cin%C3%A9-Chaplin#movie1027746",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027756",
-     "title": "Le Faux Soir",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/903/Cin%C3%A9-Chaplin#movie1027756",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027831",
-     "title": "Wildwood : La Prophétie de la forêt",
-     "originalTitle": "Wildwood",
-     "year": 2026,
-     "rating": "9+",
-     "language": "VF",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/903/Cin%C3%A9-Chaplin#movie1027831",
-     "status": "now_showing"
     }
    ]
   },
@@ -3796,7 +3593,7 @@
    "address": "Rue de Soignies 4, 1400 Nivelles",
    "lat": 50.5978,
    "lng": 4.3217,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1026681",
@@ -3818,17 +3615,6 @@
      "language": "VF",
      "releaseDate": "2026-11-25",
      "url": "https://cinebel.dhnet.be/cinema/1122/Cin%C3%A94%20Nivelles#movie1027637",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027754",
-     "title": "Camembert",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "9+",
-     "language": "VO",
-     "releaseDate": "2026-11-18",
-     "url": "https://cinebel.dhnet.be/cinema/1122/Cin%C3%A94%20Nivelles#movie1027754",
      "status": "now_showing"
     },
     {
@@ -3920,23 +3706,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027866",
-     "title": "Scrooge",
-     "originalTitle": "Ebenezer",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-11-11",
-     "url": "https://cinebel.dhnet.be/cinema/1122/Cin%C3%A94%20Nivelles#movie1027866",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027831",
      "title": "Wildwood : La Prophétie de la forêt",
      "originalTitle": "Wildwood",
      "year": 2026,
      "rating": "9+",
-     "language": "VF/VO",
+     "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/1122/Cin%C3%A94%20Nivelles#movie1027831",
      "status": "now_showing"
@@ -3950,7 +3725,7 @@
    "address": "Place de la Vieille Halle aux Blés, 1000 Bruxelles",
    "lat": 50.8444,
    "lng": 4.3525,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027647",
@@ -3971,8 +3746,9 @@
      "rating": "16+",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2026-12-22",
      "url": "https://cinebel.dhnet.be/cinema/1130/Cin%C3%A9Brel%20-%20Fondation%20Jacques%20Brel#movie1027648",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "1027649",
@@ -3993,9 +3769,8 @@
      "rating": "16+",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/1130/Cin%C3%A9Brel%20-%20Fondation%20Jacques%20Brel#movie1027650",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "11327",
@@ -4017,7 +3792,7 @@
    "address": "Rue des Carmes 49, 5000 Namur",
    "lat": 50.4668,
    "lng": 4.8637,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -4266,7 +4041,7 @@
      "originalTitle": "Wildwood",
      "year": 2026,
      "rating": "9+",
-     "language": "VF/VO",
+     "language": "VF",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/1104/Cin%C3%A9ma%20CAMEO#movie1027831",
      "status": "now_showing"
@@ -4280,7 +4055,7 @@
    "address": "Rue Notre Dame 27, 5060 Tamines",
    "lat": 50.442,
    "lng": 4.6082,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -4360,17 +4135,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "1027756",
-     "title": "Le Faux Soir",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/1064/Cin%C3%A9ma%20Cameo%20(Tamines)#movie1027756",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027858",
      "title": "Le Noël d'Ernest et Célestine",
      "originalTitle": "",
@@ -4412,7 +4176,7 @@
    "address": "Rue de la Marlière 31, 7700 Mouscron",
    "lat": 50.7424,
    "lng": 3.2045,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -4577,7 +4341,7 @@
    "address": "Avenue de Hinnisdael 17, 1150 Bruxelles",
    "lat": 50.841,
    "lng": 4.4657,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -4602,17 +4366,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027126",
-     "title": "Avengers: Doomsday",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VF",
-     "releaseDate": "2026-12-16",
-     "url": "https://cinebel.dhnet.be/cinema/739/Cin%C3%A9ma%20Le%20Stockel#movie1027126",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027637",
      "title": "Billie à la croisée des mondes",
      "originalTitle": "Hexed",
@@ -4621,17 +4374,6 @@
      "language": "VF",
      "releaseDate": "2026-11-25",
      "url": "https://cinebel.dhnet.be/cinema/739/Cin%C3%A9ma%20Le%20Stockel#movie1027637",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027754",
-     "title": "Camembert",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "9+",
-     "language": "VO",
-     "releaseDate": "2026-11-18",
-     "url": "https://cinebel.dhnet.be/cinema/739/Cin%C3%A9ma%20Le%20Stockel#movie1027754",
      "status": "now_showing"
     },
     {
@@ -4746,28 +4488,6 @@
     }
    ]
   },
-  "cinebel-707": {
-   "name": "Cinéma Nova",
-   "city": "Bruxelles",
-   "brand": "",
-   "address": "Rue d'Arenberg 3, 1000 Bruxelles",
-   "lat": 50.8484,
-   "lng": 4.3561,
-   "fetchedAt": "2026-12-20",
-   "films": [
-    {
-     "slug": "1005542",
-     "title": "Un soir de joie",
-     "originalTitle": "",
-     "year": 1955,
-     "rating": "AL",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://cinebel.dhnet.be/cinema/707/Cin%C3%A9ma%20Nova#movie1005542",
-     "status": "now_showing"
-    }
-   ]
-  },
   "cinebel-759": {
    "name": "Cinéma l'Etoile",
    "city": "Jodoigne",
@@ -4775,7 +4495,7 @@
    "address": "Grand'Place 40, 1370 Jodoigne",
    "lat": 50.7249,
    "lng": 4.8684,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -4877,17 +4597,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027756",
-     "title": "Le Faux Soir",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/759/Cin%C3%A9ma%20l'Etoile#movie1027756",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027858",
      "title": "Le Noël d'Ernest et Célestine",
      "originalTitle": "",
@@ -4907,7 +4616,7 @@
    "address": "Galerie de la Reine 26, 1000 Bruxelles",
    "lat": 50.8475,
    "lng": 4.3546,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027637",
@@ -5020,28 +4729,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027851",
-     "title": "Paper Tiger",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-11-25",
-     "url": "https://cinebel.dhnet.be/cinema/691/Galeries%20Cin%C3%A9ma#movie1027851",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1002778",
-     "title": "Tokyo Godfathers",
-     "originalTitle": "Tôkyô goddofâzâzu",
-     "year": 2003,
-     "rating": "AL",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://cinebel.dhnet.be/cinema/691/Galeries%20Cin%C3%A9ma#movie1002778",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027831",
      "title": "Wildwood : La Prophétie de la forêt",
      "originalTitle": "Wildwood",
@@ -5061,7 +4748,7 @@
    "address": "Avenue Delchambre 8, 4500 Huy",
    "lat": 50.5231,
    "lng": 5.241,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -5141,17 +4828,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027614",
-     "title": "In Waves",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "9+",
-     "language": "VO",
-     "releaseDate": "2026-07-01",
-     "url": "https://cinebel.dhnet.be/cinema/874/Imagix%20Huy#movie1027614",
-     "status": "now_showing"
-    },
-    {
      "slug": "1026656",
      "title": "Le Chat chapeauté",
      "originalTitle": "The Cat in the Hat",
@@ -5216,17 +4892,6 @@
      "releaseDate": "2026-11-11",
      "url": "https://cinebel.dhnet.be/cinema/874/Imagix%20Huy#movie1027866",
      "status": "now_showing"
-    },
-    {
-     "slug": "1027889",
-     "title": "Violent Night 2",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "16+",
-     "language": "VF",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/874/Imagix%20Huy#movie1027889",
-     "status": "now_showing"
     }
    ]
   },
@@ -5237,7 +4902,7 @@
    "address": "Boulevard André Delvaux 1, 7000 Mons",
    "lat": 50.4616,
    "lng": 3.9357,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -5465,7 +5130,7 @@
      "originalTitle": "Ebenezer",
      "year": 2026,
      "rating": "12+",
-     "language": "VF/VO",
+     "language": "VF",
      "releaseDate": "2026-11-11",
      "url": "https://cinebel.dhnet.be/cinema/940/Imagix%20Mons#movie1027866",
      "status": "now_showing"
@@ -5501,7 +5166,7 @@
    "address": "Boulevard Delwart 60, 7500 Tournai",
    "lat": 50.6147,
    "lng": 3.3866,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -5556,17 +5221,6 @@
      "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/952/Imagix%20Tournai#movie1027316",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027846",
-     "title": "Du fioul dans les artères",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "16+",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/952/Imagix%20Tournai#movie1027846",
      "status": "now_showing"
     },
     {
@@ -5644,17 +5298,6 @@
      "language": "VF",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/952/Imagix%20Tournai#movie1026656",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027756",
-     "title": "Le Faux Soir",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/952/Imagix%20Tournai#movie1027756",
      "status": "now_showing"
     },
     {
@@ -5754,7 +5397,7 @@
    "address": "Groenendaallaan 394, 2030 Antwerpen",
    "lat": 51.2458,
    "lng": 4.4173,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -6061,7 +5704,7 @@
    "address": "Boulevard du Centenaire 20, 1020 Bruxelles",
    "lat": 50.8954,
    "lng": 4.3374,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -6357,7 +6000,7 @@
    "address": "Boulevard de France, 1420 Braine-l'Alleud",
    "lat": 50.6662,
    "lng": 4.3788,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -6523,7 +6166,7 @@
    "address": "Chaussée de Tongres 200, 4000 Liège",
    "lat": 50.5557,
    "lng": 5.3065,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -6734,17 +6377,6 @@
      "releaseDate": "2026-12-02",
      "url": "https://cinebel.dhnet.be/cinema/862/Kinepolis%20Li%C3%A8ge#movie1027889",
      "status": "now_showing"
-    },
-    {
-     "slug": "1027831",
-     "title": "Wildwood : La Prophétie de la forêt",
-     "originalTitle": "Wildwood",
-     "year": 2026,
-     "rating": "9+",
-     "language": "VF",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/862/Kinepolis%20Li%C3%A8ge#movie1027831",
-     "status": "now_showing"
     }
    ]
   },
@@ -6755,7 +6387,7 @@
    "address": "Rue du Gouvernement 1, 7800 Ath",
    "lat": 50.6306,
    "lng": 3.7759,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027637",
@@ -6777,17 +6409,6 @@
      "language": "VO",
      "releaseDate": "2026-11-18",
      "url": "https://cinebel.dhnet.be/cinema/958/L'Ecran%20Ath#movie1027754",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027316",
-     "title": "Changer l'eau des fleurs",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/958/L'Ecran%20Ath#movie1027316",
      "status": "now_showing"
     },
     {
@@ -6824,17 +6445,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027871",
-     "title": "Un peu avant minuit",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "AL",
-     "language": "VO",
-     "releaseDate": "2026-12-16",
-     "url": "https://cinebel.dhnet.be/cinema/958/L'Ecran%20Ath#movie1027871",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027831",
      "title": "Wildwood : La Prophétie de la forêt",
      "originalTitle": "Wildwood",
@@ -6854,7 +6464,7 @@
    "address": "Rue du Mouton Blanc 20, 4000 Liège",
    "lat": 50.6413,
    "lng": 5.5699,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1026681",
@@ -7206,8 +6816,9 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2026-12-23",
      "url": "https://cinebel.dhnet.be/cinema/863/Le%20Churchill#movie2568",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "8900",
@@ -7239,8 +6850,9 @@
      "rating": "16+",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2026-12-22",
      "url": "https://cinebel.dhnet.be/cinema/863/Le%20Churchill#movie1027933",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "1027894",
@@ -7295,7 +6907,7 @@
    "address": "Place Saint-Etienne 6, 6723 Habay-la-Vieille",
    "lat": 49.7231,
    "lng": 5.6184,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -7307,17 +6919,6 @@
      "releaseDate": "2026-12-23",
      "url": "https://cinebel.dhnet.be/cinema/925/Le%20Foyer#movie1027817",
      "status": "coming_soon"
-    },
-    {
-     "slug": "1026681",
-     "title": "Astérix - Le Royaume de Nubie",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "6+",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/925/Le%20Foyer#movie1026681",
-     "status": "now_showing"
     },
     {
      "slug": "1027126",
@@ -7408,17 +7009,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027756",
-     "title": "Le Faux Soir",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/925/Le%20Foyer#movie1027756",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027858",
      "title": "Le Noël d'Ernest et Célestine",
      "originalTitle": "",
@@ -7449,7 +7039,7 @@
    "address": "Rue Paul Joseph Carpay 22, 4020 Liège",
    "lat": 50.6462,
    "lng": 5.6025,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -7625,7 +7215,7 @@
    "address": "Rue Sylvain Guyaux 16, 7100 La Louvière",
    "lat": 50.4754,
    "lng": 4.1864,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -7790,7 +7380,7 @@
    "address": "Avenue d’Houffalize 56D, 6800 Libramont",
    "lat": 49.9462,
    "lng": 5.4224,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1026681",
@@ -7892,17 +7482,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027755",
-     "title": "La bola negra",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "16+",
-     "language": "VO",
-     "releaseDate": "2026-12-16",
-     "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1027755",
-     "status": "now_showing"
-    },
-    {
      "slug": "1026656",
      "title": "Le Chat chapeauté",
      "originalTitle": "The Cat in the Hat",
@@ -7966,7 +7545,7 @@
    "address": "Avenue Edmond Leburton 39, 4300 Waremme",
    "lat": 50.6985,
    "lng": 5.2592,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -8010,17 +7589,6 @@
      "language": "VF",
      "releaseDate": "2026-11-25",
      "url": "https://cinebel.dhnet.be/cinema/873/Les%20Vari%C3%A9t%C3%A9s#movie1027637",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027316",
-     "title": "Changer l'eau des fleurs",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/873/Les%20Vari%C3%A9t%C3%A9s#movie1027316",
      "status": "now_showing"
     },
     {
@@ -8120,7 +7688,7 @@
    "address": "Lakenstraat 14, 2000 Antwerpen",
    "lat": 51.2094,
    "lng": 4.3876,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027503",
@@ -8178,17 +7746,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027914",
-     "title": "Minotaure",
-     "originalTitle": "Minotaur",
-     "year": 2026,
-     "rating": "16+",
-     "language": "VO",
-     "releaseDate": "2026-11-11",
-     "url": "https://cinebel.dhnet.be/cinema/1120/Lumi%C3%A8re%20Antwerpen#movie1027914",
-     "status": "now_showing"
-    },
-    {
      "slug": "1028225",
      "title": "Nijntje en vriendjes: winterpret",
      "originalTitle": "",
@@ -8230,7 +7787,7 @@
    "address": "Frederik de Merodestraat 28, 2800 Mechelen",
    "lat": 51.03,
    "lng": 4.482,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027637",
@@ -8360,9 +7917,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/1129/Lumi%C3%A8re%20Mechelen#movie1028225",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1027608",
@@ -8395,7 +7951,7 @@
    "address": "Avenue de la Libération 1a, 4960 Malmedy",
    "lat": 50.4319,
    "lng": 6.028,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -8527,7 +8083,7 @@
    "address": "Docks Bruxsel - Quai des Usines 163 bte 177, 1030 Bruxelles",
    "lat": 50.8796,
    "lng": 4.3713,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -8659,7 +8215,7 @@
    "address": "Rue Léon Colleaux 34, 6762 Saint-Mard",
    "lat": 49.5545,
    "lng": 5.5332,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -8780,7 +8336,7 @@
    "address": "Boulevard Anspach 85, 1000 Bruxelles",
    "lat": 50.8477,
    "lng": 4.3488,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1026681",
@@ -9105,16 +8661,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027933",
-     "title": "Talking to Men Who Have Sex",
-     "originalTitle": "",
-     "rating": "16+",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://cinebel.dhnet.be/cinema/1118/Palace#movie1027933",
-     "status": "now_showing"
-    },
-    {
      "slug": "1007651",
      "title": "Une séparation",
      "originalTitle": "Jodaeiye Nader az Simin",
@@ -9167,7 +8713,7 @@
    "address": "Rue Pont d'Avroy 21, 4000 Liège",
    "lat": 50.6402,
    "lng": 5.5704,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -9288,7 +8834,7 @@
    "address": "Rue de la Gare fleurie, 16, 5100 Namur (Jambes)",
    "lat": 50.4538,
    "lng": 4.8739,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -9475,7 +9021,7 @@
    "address": "Centre commercial Ville 2 - Grand Rue 141-143, 6000 Charleroi",
    "lat": 50.4163,
    "lng": 4.4485,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -9628,8 +9174,9 @@
      "rating": "AL",
      "language": "VF",
      "releaseDate": null,
+     "firstShowing": "2026-12-22",
      "url": "https://cinebel.dhnet.be/cinema/908/Path%C3%A9%20Charleroi#movie1018382",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "1027609",
@@ -9695,7 +9242,7 @@
    "address": "Grand Place 55, 1348 Louvain-la-Neuve",
    "lat": 50.6691,
    "lng": 4.6115,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -9848,8 +9395,9 @@
      "rating": "AL",
      "language": "VF",
      "releaseDate": null,
+     "firstShowing": "2026-12-22",
      "url": "https://cinebel.dhnet.be/cinema/758/Path%C3%A9%20Louvain-la-Neuve#movie1018382",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "1027904",
@@ -9937,7 +9485,7 @@
    "address": "Bd des Gérardchamps 7a, 4800 Verviers",
    "lat": 50.5905,
    "lng": 5.8481,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -10068,8 +9616,9 @@
      "rating": "AL",
      "language": "VF",
      "releaseDate": null,
+     "firstShowing": "2026-12-22",
      "url": "https://cinebel.dhnet.be/cinema/883/Path%C3%A9%20Verviers#movie1018382",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "1027609",
@@ -10124,7 +9673,7 @@
    "address": "Rue des Fossés 20, 6760 Virton",
    "lat": 49.5681,
    "lng": 5.5337,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -10157,17 +9706,6 @@
      "language": "VF",
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/926/Patria#movie1027126",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027316",
-     "title": "Changer l'eau des fleurs",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/926/Patria#movie1027316",
      "status": "now_showing"
     },
     {
@@ -10245,7 +9783,7 @@
    "address": "Rue de Nimy 12, 7000 Mons",
    "lat": 50.4553,
    "lng": 3.9534,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027757",
@@ -10278,17 +9816,6 @@
      "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/943/Plaza%20ArtHouse%20Cinema#movie1027746",
-     "status": "now_showing"
-    },
-    {
-     "slug": "7984",
-     "title": "Hook ou la Revanche du capitaine Crochet",
-     "originalTitle": "Hook",
-     "year": 1991,
-     "rating": "AL",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://cinebel.dhnet.be/cinema/943/Plaza%20ArtHouse%20Cinema#movie7984",
      "status": "now_showing"
     },
     {
@@ -10356,17 +9883,6 @@
      "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/943/Plaza%20ArtHouse%20Cinema#movie1027858",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027844",
-     "title": "Les Misérables",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-10-14",
-     "url": "https://cinebel.dhnet.be/cinema/943/Plaza%20ArtHouse%20Cinema#movie1027844",
      "status": "now_showing"
     },
     {
@@ -10444,7 +9960,7 @@
    "address": "Rue Simon 14, 6990 Hotton",
    "lat": 50.2666,
    "lng": 5.4483,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -10535,28 +10051,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "1027755",
-     "title": "La bola negra",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "16+",
-     "language": "VO",
-     "releaseDate": "2026-12-16",
-     "url": "https://cinebel.dhnet.be/cinema/938/Plaza%20Hotton#movie1027755",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1026656",
-     "title": "Le Chat chapeauté",
-     "originalTitle": "The Cat in the Hat",
-     "year": 2026,
-     "rating": "6+",
-     "language": "VF",
-     "releaseDate": "2026-12-09",
-     "url": "https://cinebel.dhnet.be/cinema/938/Plaza%20Hotton#movie1026656",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027858",
      "title": "Le Noël d'Ernest et Célestine",
      "originalTitle": "",
@@ -10565,17 +10059,6 @@
      "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/938/Plaza%20Hotton#movie1027858",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027852",
-     "title": "Panique à Noël",
-     "originalTitle": "Hvis ingen går i fella",
-     "year": 2025,
-     "rating": "AL",
-     "language": "VF",
-     "releaseDate": "2026-12-16",
-     "url": "https://cinebel.dhnet.be/cinema/938/Plaza%20Hotton#movie1027852",
      "status": "now_showing"
     }
    ]
@@ -10587,7 +10070,7 @@
    "address": "Rue de Montigny 58, 6000 Charleroi",
    "lat": 50.408,
    "lng": 4.4465,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027846",
@@ -10642,7 +10125,7 @@
    "address": "Quai Arthur Rimbaud 10, 6000 Charleroi",
    "lat": 50.4063,
    "lng": 4.441,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1026681",
@@ -10687,17 +10170,6 @@
      "releaseDate": "2026-11-18",
      "url": "https://cinebel.dhnet.be/cinema/1116/Quai10#movie1027754",
      "status": "now_showing"
-    },
-    {
-     "slug": "1028079",
-     "title": "Carmen, l'oiseau rebelle",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "6+",
-     "language": "VO",
-     "releaseDate": "2026-12-23",
-     "url": "https://cinebel.dhnet.be/cinema/1116/Quai10#movie1028079",
-     "status": "coming_soon"
     },
     {
      "slug": "1027316",
@@ -10773,8 +10245,9 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2026-12-23",
      "url": "https://cinebel.dhnet.be/cinema/1116/Quai10#movie1503",
-     "status": "now_showing"
+     "status": "coming_soon"
     }
    ]
   },
@@ -10785,7 +10258,7 @@
    "address": "Place Xavier Neujean 14, 4000 Liège",
    "lat": 50.6429,
    "lng": 5.5681,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -11079,9 +10552,8 @@
      "rating": "16+",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/1063/Sauveni%C3%A8re#movie1027933",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1028025",
@@ -11158,19 +10630,8 @@
    "address": "Sint-Michielshelling 3, 9000 Gent",
    "lat": 51.0537,
    "lng": 3.7214,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
-    {
-     "slug": "1026681",
-     "title": "Astérix - Le Royaume de Nubie",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "6+",
-     "language": "NV",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1026681",
-     "status": "now_showing"
-    },
     {
      "slug": "1027637",
      "title": "Billie à la croisée des mondes",
@@ -11216,25 +10677,15 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027945",
-     "title": "D'Andriezenstraat",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "AL",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1027945",
-     "status": "now_showing"
-    },
-    {
      "slug": "1028247",
      "title": "Dikkie Dik krijgt bezoek",
      "originalTitle": "",
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
+     "firstShowing": "2026-12-22",
      "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1028247",
-     "status": "now_showing"
+     "status": "coming_soon"
     },
     {
      "slug": "1027503",
@@ -11267,17 +10718,6 @@
      "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1027746",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1027719",
-     "title": "L'Invitation",
-     "originalTitle": "The Invite",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-09-16",
-     "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1027719",
      "status": "now_showing"
     },
     {
@@ -11342,9 +10782,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1028225",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1027852",
@@ -11399,7 +10838,7 @@
    "address": "Sint-Annaplein 63, 9000 Gent",
    "lat": 51.0488,
    "lng": 3.7339,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027637",
@@ -11452,9 +10891,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/995/Studio%20Skoop#movie1028247",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1027503",
@@ -11551,9 +10989,8 @@
      "rating": "AL",
      "language": "VO",
      "releaseDate": null,
-     "firstShowing": "2026-12-21",
      "url": "https://cinebel.dhnet.be/cinema/995/Studio%20Skoop#movie1028225",
-     "status": "coming_soon"
+     "status": "now_showing"
     },
     {
      "slug": "1027595",
@@ -11597,7 +11034,7 @@
    "address": "Place de Brouckère 38, 1000 Bruxelles",
    "lat": 50.8518,
    "lng": 4.3525,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -11803,7 +11240,7 @@
      "originalTitle": "Wildwood",
      "year": 2026,
      "rating": "9+",
-     "language": "VF/VO",
+     "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/713/UGC%20De%20Brouck%C3%A8re#movie1027831",
      "status": "now_showing"
@@ -11817,7 +11254,7 @@
    "address": "Avenue de la Toison d'Or 8-17, 1050 Bruxelles",
    "lat": 50.8384,
    "lng": 4.3618,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -12070,7 +11507,7 @@
    "address": "Rue Hottonruy 3, 4970 Stavelot",
    "lat": 50.3928,
    "lng": 5.9291,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
@@ -12100,7 +11537,7 @@
      "originalTitle": "",
      "year": 2026,
      "rating": "12+",
-     "language": "VF/VO",
+     "language": "VF",
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/888/Versailles#movie1027126",
      "status": "now_showing"
@@ -12194,17 +11631,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1027756",
-     "title": "Le Faux Soir",
-     "originalTitle": "",
-     "year": 2026,
-     "rating": "12+",
-     "language": "VO",
-     "releaseDate": "2026-12-02",
-     "url": "https://cinebel.dhnet.be/cinema/888/Versailles#movie1027756",
-     "status": "now_showing"
-    },
-    {
      "slug": "1027858",
      "title": "Le Noël d'Ernest et Célestine",
      "originalTitle": "",
@@ -12257,7 +11683,7 @@
    "address": "Chaussée de Bruxelles 165, 1410 Waterloo",
    "lat": 50.717,
    "lng": 4.399,
-   "fetchedAt": "2026-12-20",
+   "fetchedAt": "2026-12-21",
    "films": [
     {
      "slug": "1027817",
