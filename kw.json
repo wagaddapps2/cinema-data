@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T13:30:07.382Z",
+ "updatedAt": "2026-12-22T22:44:51.823Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -78,6 +78,22 @@
      "status": "now_showing"
     },
     {
+     "slug": "al-oyoon-al-sahera-arabic",
+     "title": "Al Oyoon Al Sahera",
+     "rating": "R15",
+     "language": "Arabic",
+     "url": "https://kwt.voxcinemas.com/movies/al-oyoon-al-sahera-arabic",
+     "status": "now_showing"
+    },
+    {
+     "slug": "athimanoharam-malayalam",
+     "title": "Athimanoharam",
+     "rating": "R18",
+     "language": "Malayalam",
+     "url": "https://kwt.voxcinemas.com/movies/athimanoharam-malayalam",
+     "status": "now_showing"
+    },
+    {
      "slug": "jumanji-open-world",
      "title": "Jumanji: Open World",
      "rating": "PG12",
@@ -104,7 +120,7 @@
     {
      "slug": "the-angry-birds-movie-3-arabic",
      "title": "The Angry Birds Movie 3",
-     "rating": "18TC",
+     "rating": "PG",
      "language": "Arabic",
      "url": "https://kwt.voxcinemas.com/movies/the-angry-birds-movie-3-arabic",
      "status": "now_showing"
@@ -112,7 +128,7 @@
     {
      "slug": "athimanoharam-malayalam",
      "title": "Athimanoharam",
-     "rating": "18TC",
+     "rating": "R18",
      "language": "Malayalam",
      "releaseDate": "2026-12-24",
      "url": "https://kwt.voxcinemas.com/movies/athimanoharam-malayalam",
@@ -139,7 +155,7 @@
     {
      "slug": "al-oyoon-al-sahera-arabic",
      "title": "Al Oyoon Al Sahera",
-     "rating": "18TC",
+     "rating": "R15",
      "language": "Arabic",
      "releaseDate": "2026-12-24",
      "url": "https://kwt.voxcinemas.com/movies/al-oyoon-al-sahera-arabic",
@@ -148,7 +164,7 @@
     {
      "slug": "the-angry-birds-movie-3-arabic",
      "title": "The Angry Birds Movie 3",
-     "rating": "18TC",
+     "rating": "PG",
      "language": "Arabic",
      "releaseDate": "2026-12-24",
      "url": "https://kwt.voxcinemas.com/movies/the-angry-birds-movie-3-arabic",
@@ -755,6 +771,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "mamsous-arabic",
+     "title": "Mamsous",
+     "rating": "",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
+     "status": "coming_soon"
+    },
+    {
      "slug": "fatima-indonesian",
      "title": "Fatima",
      "rating": "R15",
@@ -770,6 +795,15 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/relentless-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "golmaal-5-hindi",
+     "title": "Golmaal 5",
+     "rating": "",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/golmaal-5-hindi",
      "status": "coming_soon"
     },
     {
@@ -800,6 +834,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "kaaka-telugu",
+     "title": "Kaaka",
+     "rating": "",
+     "language": "Telugu",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/kaaka-telugu",
+     "status": "coming_soon"
+    },
+    {
      "slug": "bunker-english",
      "title": "Bunker",
      "rating": "",
@@ -815,15 +858,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/godzilla-x-kong-supernova-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "golmaal-5-hindi",
-     "title": "Golmaal 5",
-     "rating": "",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/golmaal-5-hindi",
      "status": "coming_soon"
     },
     {
@@ -860,15 +894,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/lords-of-war-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "mamsous-arabic",
-     "title": "Mamsous",
-     "rating": "",
-     "language": "Arabic",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
      "status": "coming_soon"
     },
     {
@@ -959,15 +984,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/day-drinker-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "kaaka-telugu",
-     "title": "Kaaka",
-     "rating": "",
-     "language": "Telugu",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/kaaka-telugu",
      "status": "coming_soon"
     },
     {
@@ -1075,15 +1091,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "bury-the-devil-english",
-     "title": "Bury the Devil",
-     "rating": "R15",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/bury-the-devil-english",
-     "status": "now_showing"
-    },
-    {
      "slug": "above-the-below-english",
      "title": "Above the Below",
      "rating": "PG12",
@@ -1156,6 +1163,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "mamsous-arabic",
+     "title": "Mamsous",
+     "rating": "",
+     "language": "Arabic",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
+     "status": "coming_soon"
+    },
+    {
      "slug": "fatima-indonesian",
      "title": "Fatima",
      "rating": "R15",
@@ -1171,6 +1187,15 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/relentless-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "golmaal-5-hindi",
+     "title": "Golmaal 5",
+     "rating": "",
+     "language": "Hindi",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/golmaal-5-hindi",
      "status": "coming_soon"
     },
     {
@@ -1201,6 +1226,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "kaaka-telugu",
+     "title": "Kaaka",
+     "rating": "",
+     "language": "Telugu",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/kaaka-telugu",
+     "status": "coming_soon"
+    },
+    {
      "slug": "bunker-english",
      "title": "Bunker",
      "rating": "",
@@ -1216,15 +1250,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/godzilla-x-kong-supernova-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "golmaal-5-hindi",
-     "title": "Golmaal 5",
-     "rating": "",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/golmaal-5-hindi",
      "status": "coming_soon"
     },
     {
@@ -1261,15 +1286,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/lords-of-war-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "mamsous-arabic",
-     "title": "Mamsous",
-     "rating": "",
-     "language": "Arabic",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
      "status": "coming_soon"
     },
     {
@@ -1360,15 +1376,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/day-drinker-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "kaaka-telugu",
-     "title": "Kaaka",
-     "rating": "",
-     "language": "Telugu",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/kaaka-telugu",
      "status": "coming_soon"
     },
     {
@@ -1473,15 +1480,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2101205/",
      "status": "now_showing"
     }
    ]

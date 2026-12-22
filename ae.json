@@ -1,10 +1,28 @@
 {
- "updatedAt": "2026-12-22T13:31:01.241Z",
+ "updatedAt": "2026-12-22T22:45:42.496Z",
  "territory": "AE",
  "cinemas": {
   "elcinema-ae": {
    "name": "Cinemas in United Arab Emirates",
    "films": [
+    {
+     "slug": "2103965",
+     "title": "Dada",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2103965/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103858",
      "title": "Love Bite",
@@ -60,24 +78,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097637",
-     "title": "Sophia",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2097637/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103108",
-     "title": "Mr Bhaarath",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103108/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103959",
      "title": "Makkal Kaavalan",
      "rating": "",
@@ -105,12 +105,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103108",
+     "title": "Mr Bhaarath",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103108/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2101205",
      "title": "Bury the Devil",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2101205/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097637",
+     "title": "Sophia",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2097637/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099761",
+     "title": "Maatrubhumi",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2099761/",
      "status": "now_showing"
     },
     {
@@ -132,12 +159,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099761",
-     "title": "Maatrubhumi",
+     "slug": "2103098",
+     "title": "Gunmaaster G9",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2099761/",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2103098/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -156,15 +192,6 @@
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2100835/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -195,21 +222,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101718",
-     "title": "You Can See Everything",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103111",
      "title": "A Star in the Sky",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2103111/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2101718/",
      "status": "now_showing"
     },
     {
@@ -249,15 +276,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2040977",
-     "title": "Kiki's Delivery Service",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2025-10-19",
-     "url": "https://elcinema.com/en/work/2040977/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2096705",
      "title": "Jumbo",
      "rating": "",
@@ -273,15 +291,6 @@
      "language": "",
      "releaseDate": "2024-02-29",
      "url": "https://elcinema.com/en/work/2078310/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2078316",
-     "title": "Wonka",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2023-12-14",
-     "url": "https://elcinema.com/en/work/2078316/",
      "status": "now_showing"
     },
     {
@@ -327,6 +336,15 @@
      "language": "",
      "releaseDate": "2020-12-26",
      "url": "https://elcinema.com/en/work/2035383/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2018097",
+     "title": "The Grand Budapest Hotel",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2014-05-01",
+     "url": "https://elcinema.com/en/work/2018097/",
      "status": "now_showing"
     },
     {
@@ -381,15 +399,6 @@
      "language": "",
      "releaseDate": "2027-02-12",
      "url": "https://elcinema.com/en/work/2096022/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2097128/",
      "status": "coming_soon"
     },
     {
@@ -462,33 +471,6 @@
      "language": "",
      "releaseDate": "2026-12-25",
      "url": "https://elcinema.com/en/work/2099107/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099197",
-     "title": "Golmaal 5",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099197/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099407",
-     "title": "Pinocchio and the Water of Life",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099407/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099545",
-     "title": "The Comeback King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-02-05",
-     "url": "https://elcinema.com/en/work/2099545/",
      "status": "coming_soon"
     },
     {
@@ -627,6 +609,33 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2102215",
+     "title": "The Exorcist: Martyrs",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-03-11",
+     "url": "https://elcinema.com/en/work/2102215/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2102318",
+     "title": "River",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102318/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2102525",
+     "title": "Witch on the Holy Night",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102525/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2103097",
      "title": "Himalayan Gold",
      "rating": "",
@@ -732,51 +741,6 @@
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2103847/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103866",
-     "title": "Visitation",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-01-29",
-     "url": "https://elcinema.com/en/work/2103866/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103965",
-     "title": "Dada",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103965/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103967",
-     "title": "Frostbite",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103967/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103969",
-     "title": "SB19 Wakas at Simula: The Trilogy Concert Finale in Cinemas",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103969/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103971",
-     "title": "Padayaatra",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103971/",
      "status": "coming_soon"
     },
     {

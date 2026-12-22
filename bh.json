@@ -1,17 +1,26 @@
 {
- "updatedAt": "2026-12-22T13:31:04.848Z",
+ "updatedAt": "2026-12-22T22:45:46.064Z",
  "territory": "BH",
  "cinemas": {
   "elcinema-bh": {
    "name": "Cinemas in Bahrain",
    "films": [
     {
-     "slug": "2103858",
-     "title": "Love Bite",
+     "slug": "2103109",
+     "title": "Athimanoharam",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-17",
-     "url": "https://elcinema.com/en/work/2103858/",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2103109/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -21,6 +30,15 @@
      "language": "",
      "releaseDate": "2026-12-17",
      "url": "https://elcinema.com/en/work/2102003/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103858",
+     "title": "Love Bite",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-17",
+     "url": "https://elcinema.com/en/work/2103858/",
      "status": "now_showing"
     },
     {
@@ -42,21 +60,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103117",
-     "title": "As Good As Dead 2",
+     "slug": "2096705",
+     "title": "Jumbo",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103117/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103106",
-     "title": "Eetha",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-04",
-     "url": "https://elcinema.com/en/work/2103106/",
+     "url": "https://elcinema.com/en/work/2096705/",
      "status": "now_showing"
     },
     {
@@ -66,6 +75,15 @@
      "language": "",
      "releaseDate": "2026-12-04",
      "url": "https://elcinema.com/en/work/2099761/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103106",
+     "title": "Eetha",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-04",
+     "url": "https://elcinema.com/en/work/2103106/",
      "status": "now_showing"
     },
     {
@@ -240,15 +258,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2098169",
      "title": "Children of Blood and Bone",
      "rating": "",
@@ -291,33 +300,6 @@
      "language": "",
      "releaseDate": "2026-12-25",
      "url": "https://elcinema.com/en/work/2099107/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099197",
-     "title": "Golmaal 5",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099197/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099407",
-     "title": "Pinocchio and the Water of Life",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099407/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099545",
-     "title": "The Comeback King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-02-05",
-     "url": "https://elcinema.com/en/work/2099545/",
      "status": "coming_soon"
     },
     {
@@ -456,6 +438,33 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2102215",
+     "title": "The Exorcist: Martyrs",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-03-11",
+     "url": "https://elcinema.com/en/work/2102215/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2102318",
+     "title": "River",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102318/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2102525",
+     "title": "Witch on the Holy Night",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102525/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2103097",
      "title": "Himalayan Gold",
      "rating": "",
@@ -471,15 +480,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103101/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103109",
-     "title": "Athimanoharam",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103109/",
      "status": "coming_soon"
     },
     {
@@ -561,51 +561,6 @@
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2103847/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103866",
-     "title": "Visitation",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-01-29",
-     "url": "https://elcinema.com/en/work/2103866/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103965",
-     "title": "Dada",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103965/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103967",
-     "title": "Frostbite",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103967/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103969",
-     "title": "SB19 Wakas at Simula: The Trilogy Concert Finale in Cinemas",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103969/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103971",
-     "title": "Padayaatra",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103971/",
      "status": "coming_soon"
     },
     {

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T13:30:56.977Z",
+ "updatedAt": "2026-12-22T22:45:39.070Z",
  "territory": "BE",
  "cinemas": {
   "cinebel-693": {
@@ -7105,12 +7105,23 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027839",
+     "title": "I Play Rocky",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-23",
+     "url": "https://cinebel.dhnet.be/cinema/716/Kinepolis%20Bruxelles#movie1027839",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027870",
      "title": "Jumanji: Bienvenue dans notre monde",
      "originalTitle": "Jumanji: Open World",
      "year": 2026,
      "rating": "",
-     "language": "VF",
+     "language": "VF/VO/NV",
      "releaseDate": "2026-12-23",
      "url": "https://cinebel.dhnet.be/cinema/716/Kinepolis%20Bruxelles#movie1027870",
      "status": "coming_soon"
@@ -7220,7 +7231,7 @@
      "originalTitle": "Ebenezer",
      "year": 2026,
      "rating": "12+",
-     "language": "VO",
+     "language": "VF/VO",
      "releaseDate": "2026-11-11",
      "url": "https://cinebel.dhnet.be/cinema/716/Kinepolis%20Bruxelles#movie1027866",
      "status": "now_showing"
