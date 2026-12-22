@@ -1,19 +1,10 @@
 {
- "updatedAt": "2026-12-21T14:17:01.086Z",
+ "updatedAt": "2026-12-22T00:04:27.698Z",
  "territory": "AE",
  "cinemas": {
   "elcinema-ae": {
    "name": "Cinemas in United Arab Emirates",
    "films": [
-    {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-17",
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "now_showing"
-    },
     {
      "slug": "2103858",
      "title": "Love Bite",
@@ -21,6 +12,15 @@
      "language": "",
      "releaseDate": "2026-12-17",
      "url": "https://elcinema.com/en/work/2103858/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-17",
+     "url": "https://elcinema.com/en/work/2102003/",
      "status": "now_showing"
     },
     {
@@ -51,12 +51,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101205",
-     "title": "Bury the Devil",
+     "slug": "2099962",
+     "title": "Above the Below",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2101205/",
+     "url": "https://elcinema.com/en/work/2099962/",
      "status": "now_showing"
     },
     {
@@ -69,12 +69,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099962",
-     "title": "Above the Below",
+     "slug": "2103108",
+     "title": "Mr Bhaarath",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2099962/",
+     "url": "https://elcinema.com/en/work/2103108/",
      "status": "now_showing"
     },
     {
@@ -105,21 +105,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103108",
-     "title": "Mr Bhaarath",
+     "slug": "2101205",
+     "title": "Bury the Devil",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103108/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099761",
-     "title": "Maatrubhumi",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2099761/",
+     "url": "https://elcinema.com/en/work/2101205/",
      "status": "now_showing"
     },
     {
@@ -141,21 +132,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103098",
-     "title": "Gunmaaster G9",
+     "slug": "2099761",
+     "title": "Maatrubhumi",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103098/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2099110/",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2099761/",
      "status": "now_showing"
     },
     {
@@ -174,6 +156,15 @@
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2100835/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -204,21 +195,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103111",
-     "title": "A Star in the Sky",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2103111/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2101718",
      "title": "You Can See Everything",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103111",
+     "title": "A Star in the Sky",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2103111/",
      "status": "now_showing"
     },
     {
@@ -258,6 +249,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2040977",
+     "title": "Kiki's Delivery Service",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2025-10-19",
+     "url": "https://elcinema.com/en/work/2040977/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2096705",
      "title": "Jumbo",
      "rating": "",
@@ -273,6 +273,15 @@
      "language": "",
      "releaseDate": "2024-02-29",
      "url": "https://elcinema.com/en/work/2078310/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2078316",
+     "title": "Wonka",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2023-12-14",
+     "url": "https://elcinema.com/en/work/2078316/",
      "status": "now_showing"
     },
     {

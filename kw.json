@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T14:16:09.943Z",
+ "updatedAt": "2026-12-22T00:03:38.855Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -99,6 +99,14 @@
      "rating": "PG",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/the-angry-birds-movie-3",
+     "status": "now_showing"
+    },
+    {
+     "slug": "the-angry-birds-movie-3-arabic",
+     "title": "The Angry Birds Movie 3",
+     "rating": "18TC",
+     "language": "Arabic",
+     "url": "https://kwt.voxcinemas.com/movies/the-angry-birds-movie-3-arabic",
      "status": "now_showing"
     },
     {
@@ -1669,6 +1677,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103117",
+     "title": "As Good As Dead 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103117/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
@@ -1711,15 +1728,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103117",
-     "title": "As Good As Dead 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103117/",
      "status": "now_showing"
     }
    ]
