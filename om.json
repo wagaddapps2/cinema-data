@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-22T00:04:30.420Z",
+ "updatedAt": "2026-12-22T13:31:06.012Z",
  "territory": "OM",
  "cinemas": {
   "elcinema-om": {
    "name": "Cinemas in Oman",
    "films": [
+    {
+     "slug": "2008356",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-22",
+     "url": "https://elcinema.com/en/work/2008356/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103858",
      "title": "Love Bite",
@@ -30,6 +39,15 @@
      "language": "",
      "releaseDate": "2026-12-15",
      "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103856",
+     "title": "The Gentleman",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103856/",
      "status": "now_showing"
     },
     {
@@ -60,15 +78,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103856",
-     "title": "The Gentleman",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103856/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103106",
      "title": "Eetha",
      "rating": "",
@@ -78,12 +87,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103103",
-     "title": "Mayan - Chapter 1",
+     "slug": "2101650",
+     "title": "Monster Mia",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103103/",
+     "url": "https://elcinema.com/en/work/2101650/",
      "status": "now_showing"
     },
     {
@@ -96,12 +105,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101650",
-     "title": "Monster Mia",
+     "slug": "2103103",
+     "title": "Mayan - Chapter 1",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2101650/",
+     "url": "https://elcinema.com/en/work/2103103/",
      "status": "now_showing"
     },
     {
@@ -147,15 +156,6 @@
      "language": "",
      "releaseDate": "2026-11-11",
      "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
