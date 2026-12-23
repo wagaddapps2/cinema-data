@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T04:50:47.892Z",
+ "updatedAt": "2026-12-23T13:07:41.897Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -14,62 +14,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "dune-part-three",
-     "title": "Dune: Part Three",
-     "rating": "R15",
-     "language": "English",
-     "url": "https://kwt.voxcinemas.com/movies/dune-part-three",
-     "status": "now_showing"
-    },
-    {
-     "slug": "hadoota-arabic",
-     "title": "Hadoota",
-     "rating": "PG12",
-     "language": "Arabic",
-     "url": "https://kwt.voxcinemas.com/movies/hadoota-arabic",
-     "status": "now_showing"
-    },
-    {
-     "slug": "the-hunger-games-sunrise-on-the-reaping",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "R15",
-     "language": "English",
-     "url": "https://kwt.voxcinemas.com/movies/the-hunger-games-sunrise-on-the-reaping",
-     "status": "now_showing"
-    },
-    {
-     "slug": "focker-in-law",
-     "title": "Focker In-Law",
-     "rating": "R18",
-     "language": "English",
-     "url": "https://kwt.voxcinemas.com/movies/focker-in-law",
-     "status": "now_showing"
-    },
-    {
-     "slug": "a-mouse-hunt-for-christmas",
-     "title": "A Mouse Hunt For Christmas",
-     "rating": "PG",
-     "language": "English",
-     "url": "https://kwt.voxcinemas.com/movies/a-mouse-hunt-for-christmas",
-     "status": "now_showing"
-    },
-    {
-     "slug": "hexed",
-     "title": "Hexed",
-     "rating": "PG",
-     "language": "English",
-     "url": "https://kwt.voxcinemas.com/movies/hexed",
-     "status": "now_showing"
-    },
-    {
-     "slug": "jumbo",
-     "title": "Jumbo",
-     "rating": "PG",
-     "language": "English",
-     "url": "https://kwt.voxcinemas.com/movies/jumbo",
-     "status": "now_showing"
-    },
-    {
      "slug": "avengers-doomsday",
      "title": "Avengers: Doomsday",
      "rating": "PG12",
@@ -78,19 +22,11 @@
      "status": "now_showing"
     },
     {
-     "slug": "al-oyoon-al-sahera-arabic",
-     "title": "Al Oyoon Al Sahera",
+     "slug": "dune-part-three",
+     "title": "Dune: Part Three",
      "rating": "R15",
-     "language": "Arabic",
-     "url": "https://kwt.voxcinemas.com/movies/al-oyoon-al-sahera-arabic",
-     "status": "now_showing"
-    },
-    {
-     "slug": "athimanoharam-malayalam",
-     "title": "Athimanoharam",
-     "rating": "R18",
-     "language": "Malayalam",
-     "url": "https://kwt.voxcinemas.com/movies/athimanoharam-malayalam",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/dune-part-three",
      "status": "now_showing"
     },
     {
@@ -118,11 +54,67 @@
      "status": "now_showing"
     },
     {
+     "slug": "hadoota-arabic",
+     "title": "Hadoota",
+     "rating": "PG12",
+     "language": "Arabic",
+     "url": "https://kwt.voxcinemas.com/movies/hadoota-arabic",
+     "status": "now_showing"
+    },
+    {
+     "slug": "al-oyoon-al-sahera-arabic",
+     "title": "Al Oyoon Al Sahera",
+     "rating": "R15",
+     "language": "Arabic",
+     "url": "https://kwt.voxcinemas.com/movies/al-oyoon-al-sahera-arabic",
+     "status": "now_showing"
+    },
+    {
+     "slug": "athimanoharam-malayalam",
+     "title": "Athimanoharam",
+     "rating": "R18",
+     "language": "Malayalam",
+     "url": "https://kwt.voxcinemas.com/movies/athimanoharam-malayalam",
+     "status": "now_showing"
+    },
+    {
+     "slug": "hexed",
+     "title": "Hexed",
+     "rating": "PG",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/hexed",
+     "status": "now_showing"
+    },
+    {
      "slug": "the-angry-birds-movie-3-arabic",
      "title": "The Angry Birds Movie 3",
      "rating": "PG",
      "language": "Arabic",
      "url": "https://kwt.voxcinemas.com/movies/the-angry-birds-movie-3-arabic",
+     "status": "now_showing"
+    },
+    {
+     "slug": "the-hunger-games-sunrise-on-the-reaping",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "R15",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/the-hunger-games-sunrise-on-the-reaping",
+     "status": "now_showing"
+    },
+    {
+     "slug": "focker-in-law",
+     "title": "Focker In-Law",
+     "rating": "R18",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/focker-in-law",
+     "status": "now_showing"
+    },
+    {
+     "slug": "a-mouse-hunt-for-christmas",
+     "title": "A Mouse Hunt For Christmas",
+     "rating": "PG",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/a-mouse-hunt-for-christmas",
      "status": "now_showing"
     },
     {
@@ -471,6 +463,15 @@
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/chickenhare-and-the-secret-of-the-groundhog/en",
      "status": "coming_soon"
+    },
+    {
+     "slug": "lords-of-war",
+     "title": "LORDS OF WAR",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/lords-of-war/en",
+     "status": "coming_soon"
     }
    ]
   },
@@ -568,6 +569,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "al-oyoon-al-sahera",
+     "title": "AL OYOON AL SAHERA",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/al-oyoon-al-sahera/en",
+     "status": "now_showing"
+    },
+    {
      "slug": "dune-part-three",
      "title": "DUNE: PART THREE",
      "rating": "R15",
@@ -629,6 +639,15 @@
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/chickenhare-and-the-secret-of-the-groundhog/en",
      "status": "coming_soon"
+    },
+    {
+     "slug": "lords-of-war",
+     "title": "LORDS OF WAR",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/lords-of-war/en",
+     "status": "coming_soon"
     }
    ]
   },
@@ -672,30 +691,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "makkal-kaavalan-tamil",
-     "title": "Makkal Kaavalan",
-     "rating": "R15",
-     "language": "Tamil",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/makkal-kaavalan-tamil",
-     "status": "now_showing"
-    },
-    {
      "slug": "mayan-chapter-1-malayalam",
      "title": "Mayan - Chapter 1",
      "rating": "R15",
      "language": "Malayalam",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/mayan-chapter-1-malayalam",
-     "status": "now_showing"
-    },
-    {
-     "slug": "maatrubhumi-hindi",
-     "title": "Maatrubhumi",
-     "rating": "R15",
-     "language": "Hindi",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/maatrubhumi-hindi",
      "status": "now_showing"
     },
     {
@@ -719,7 +720,7 @@
     {
      "slug": "pendulum-english",
      "title": "Pendulum",
-     "rating": "",
+     "rating": "R18",
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/pendulum-english",
@@ -773,7 +774,7 @@
     {
      "slug": "mamsous-arabic",
      "title": "Mamsous",
-     "rating": "",
+     "rating": "R15",
      "language": "Arabic",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
@@ -831,6 +832,15 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/the-nightingale-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "january-12-vidudala-telugu",
+     "title": "January 12 Vidudala",
+     "rating": "",
+     "language": "Telugu",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/january-12-vidudala-telugu",
      "status": "coming_soon"
     },
     {
@@ -1091,15 +1101,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "above-the-below-english",
-     "title": "Above the Below",
-     "rating": "PG12",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/above-the-below-english",
-     "status": "now_showing"
-    },
-    {
      "slug": "a-mouse-hunt-for-christmas-english",
      "title": "A Mouse Hunt for Christmas",
      "rating": "PG",
@@ -1111,7 +1112,7 @@
     {
      "slug": "pendulum-english",
      "title": "Pendulum",
-     "rating": "",
+     "rating": "R18",
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/pendulum-english",
@@ -1165,7 +1166,7 @@
     {
      "slug": "mamsous-arabic",
      "title": "Mamsous",
-     "rating": "",
+     "rating": "R15",
      "language": "Arabic",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/mamsous-arabic",
@@ -1223,6 +1224,15 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/the-nightingale-english",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "january-12-vidudala-telugu",
+     "title": "January 12 Vidudala",
+     "rating": "",
+     "language": "Telugu",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/january-12-vidudala-telugu",
      "status": "coming_soon"
     },
     {
@@ -1481,6 +1491,24 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
+    },
+    {
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098170/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
     }
    ]
   },
@@ -1512,6 +1540,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     }
    ]
@@ -1613,6 +1650,15 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
     }
    ]
   },
@@ -1674,6 +1720,24 @@
      "status": "now_showing"
     },
     {
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098170/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103117",
      "title": "As Good As Dead 2",
      "rating": "",
@@ -1721,6 +1785,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     }
    ]
@@ -1798,6 +1871,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     }
    ]

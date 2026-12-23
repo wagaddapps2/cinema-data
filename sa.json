@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T04:51:36.318Z",
+ "updatedAt": "2026-12-23T13:12:24.005Z",
  "territory": "SA",
  "cinemas": {
   "elcinema-sa": {
@@ -21,6 +21,15 @@
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103109",
+     "title": "Athimanoharam",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2103109/",
      "status": "now_showing"
     },
     {
@@ -105,15 +114,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2046784",
-     "title": "The Killing of a Sacred Deer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2046784/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099761",
      "title": "Maatrubhumi",
      "rating": "",
@@ -129,6 +129,15 @@
      "language": "",
      "releaseDate": "2026-12-03",
      "url": "https://elcinema.com/en/work/2103288/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2046784",
+     "title": "The Killing of a Sacred Deer",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2046784/",
      "status": "now_showing"
     },
     {
@@ -177,21 +186,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101989",
-     "title": "Crypto",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2101989/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2101718",
      "title": "You Can See Everything",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-18",
      "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101989",
+     "title": "Crypto",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2101989/",
      "status": "now_showing"
     },
     {
@@ -276,6 +285,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2079268",
+     "title": "Lords of War",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-22",
+     "url": "https://elcinema.com/en/work/2079268/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2091298",
      "title": "Cliffhanger",
      "rating": "",
@@ -318,6 +336,15 @@
      "language": "",
      "releaseDate": "2027-02-12",
      "url": "https://elcinema.com/en/work/2096022/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2096915",
+     "title": "Chickenhare and the Secret of the Groundhog",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096915/",
      "status": "coming_soon"
     },
     {
@@ -381,6 +408,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2099197/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2099255",
+     "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2099255/",
      "status": "coming_soon"
     },
     {
