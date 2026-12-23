@@ -1,64 +1,10 @@
 {
- "updatedAt": "2026-12-23T13:12:25.238Z",
+ "updatedAt": "2026-12-23T22:37:12.832Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
    "name": "Cinemas in Qatar",
    "films": [
-    {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2097128/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103109",
-     "title": "Athimanoharam",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2103109/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-20",
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103858",
-     "title": "Love Bite",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-18",
-     "url": "https://elcinema.com/en/work/2103858/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-15",
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "now_showing"
-    },
     {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
@@ -66,186 +12,6 @@
      "language": "",
      "releaseDate": "2026-12-15",
      "url": "https://elcinema.com/en/work/2097036/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103108",
-     "title": "Mr Bhaarath",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-11",
-     "url": "https://elcinema.com/en/work/2103108/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103959",
-     "title": "Makkal Kaavalan",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2103959/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096705",
-     "title": "Jumbo",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2096705/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101650",
-     "title": "Monster Mia",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2101650/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103106",
-     "title": "Eetha",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103106/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103103",
-     "title": "Mayan - Chapter 1",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2103103/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095523",
-     "title": "Maserati: The Brothers",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-02",
-     "url": "https://elcinema.com/en/work/2095523/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099776",
-     "title": "Violent Night 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-02",
-     "url": "https://elcinema.com/en/work/2099776/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103232",
-     "title": "Hail Mary",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2103232/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101718",
-     "title": "You Can See Everything",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-19",
-     "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2095116/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099122",
-     "title": "Forgotten Island",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099122/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-11",
-     "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-11",
-     "url": "https://elcinema.com/en/work/2099108/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2095318/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101672",
-     "title": "The Crystal Planet",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-10-01",
-     "url": "https://elcinema.com/en/work/2101672/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095765",
-     "title": "Spider-Man: Brand New Day - Extended Footage",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-07-29",
-     "url": "https://elcinema.com/en/work/2095765/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098251",
-     "title": "Curly Burly",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-02-05",
-     "url": "https://elcinema.com/en/work/2098251/",
      "status": "now_showing"
     },
     {
@@ -654,15 +420,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2103967",
-     "title": "Frostbite",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103967/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2103969",
      "title": "SB19 Wakas at Simula: The Trilogy Concert Finale in Cinemas",
      "rating": "",
@@ -726,15 +483,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2104092",
-     "title": "Moonwalk",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2104092/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2104093",
      "title": "2nd Miracle in Cell No. 7",
      "rating": "",
@@ -759,6 +507,42 @@
      "language": "",
      "releaseDate": "2027-01-07",
      "url": "https://elcinema.com/en/work/2104095/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104340",
+     "title": "Paradise Lost",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2104340/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104344",
+     "title": "The Night Driver",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2104344/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104346",
+     "title": "Bollywoof",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2104346/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2104347",
+     "title": "Happiloop",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-08",
+     "url": "https://elcinema.com/en/work/2104347/",
      "status": "coming_soon"
     }
    ]
