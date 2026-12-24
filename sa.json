@@ -1,19 +1,10 @@
 {
- "updatedAt": "2026-12-24T13:17:38.874Z",
+ "updatedAt": "2026-12-24T22:31:06.750Z",
  "territory": "SA",
  "cinemas": {
   "elcinema-sa": {
    "name": "Cinemas in Saudi Arabia",
    "films": [
-    {
-     "slug": "2103847",
-     "title": "Thagappan",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103847/",
-     "status": "now_showing"
-    },
     {
      "slug": "2103965",
      "title": "Dada",
@@ -21,15 +12,6 @@
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2103965/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2097128/",
      "status": "now_showing"
     },
     {
@@ -42,21 +24,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
+     "slug": "2097128",
+     "title": "King",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098170/",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2097128/",
      "status": "now_showing"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
+     "slug": "2097507",
+     "title": "Artificial",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098162/",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2097507/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103847",
+     "title": "Thagappan",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2103847/",
      "status": "now_showing"
     },
     {
@@ -69,12 +60,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2093426",
-     "title": "Sudan Ya Ghali",
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-17",
-     "url": "https://elcinema.com/en/work/2093426/",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2098170/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103957",
+     "title": "Porte Bagage",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-19",
+     "url": "https://elcinema.com/en/work/2103957/",
      "status": "now_showing"
     },
     {
@@ -96,21 +105,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2018112",
-     "title": "Rain Man",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2018112/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2096404",
      "title": "Dune: Part Three",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-10",
      "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2018112",
+     "title": "Rain Man",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2018112/",
      "status": "now_showing"
     },
     {
@@ -132,15 +141,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
@@ -156,6 +156,15 @@
      "language": "",
      "releaseDate": "2026-11-25",
      "url": "https://elcinema.com/en/work/2096575/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097394",
+     "title": "Focker In-Law",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2097394/",
      "status": "now_showing"
     },
     {
@@ -204,12 +213,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "2042469",
+     "title": "La La Land",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-08-27",
+     "url": "https://elcinema.com/en/work/2042469/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099377",
      "title": "Athar Al Farasha Azaam",
      "rating": "",
      "language": "",
      "releaseDate": "2026-06-25",
      "url": "https://elcinema.com/en/work/2099377/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097744",
+     "title": "A Matter of Life and Death",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2025-12-08",
+     "url": "https://elcinema.com/en/work/2097744/",
      "status": "now_showing"
     },
     {
