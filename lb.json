@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-24T04:57:15.495Z",
+ "updatedAt": "2026-12-24T13:17:43.054Z",
  "territory": "LB",
  "cinemas": {
   "elcinema-lb": {
    "name": "Cinemas in Lebanon",
    "films": [
     {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
+     "slug": "2104091",
+     "title": "Never Without My Therapist",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2098170/",
+     "url": "https://elcinema.com/en/work/2104091/",
      "status": "now_showing"
     },
     {
@@ -30,6 +30,15 @@
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2098170/",
      "status": "now_showing"
     },
     {
@@ -69,6 +78,24 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103829",
+     "title": "Sabaa",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2103829/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095523",
+     "title": "Maserati: The Brothers",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2095523/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097394",
      "title": "Focker In-Law",
      "rating": "",
@@ -96,21 +123,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099108",
-     "title": "Ebenezer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-12",
-     "url": "https://elcinema.com/en/work/2099108/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-12",
      "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099108",
+     "title": "Ebenezer",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-12",
+     "url": "https://elcinema.com/en/work/2099108/",
      "status": "now_showing"
     },
     {
@@ -264,15 +291,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103835/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2104091",
-     "title": "Never Without My Therapist",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2104091/",
      "status": "coming_soon"
     }
    ]
