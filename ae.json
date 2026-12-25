@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-25T13:06:20.181Z",
+ "updatedAt": "2026-12-25T22:30:55.261Z",
  "territory": "AE",
  "cinemas": {
   "elcinema-ae": {
    "name": "Cinemas in United Arab Emirates",
    "films": [
     {
-     "slug": "2103288",
-     "title": "Al Oyoon Al Sahera",
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103288/",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -24,24 +24,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103109",
-     "title": "Athimanoharam",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103109/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103847",
      "title": "Thagappan",
      "rating": "",
@@ -51,12 +33,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
+     "slug": "2103288",
+     "title": "Al Oyoon Al Sahera",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098170/",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2103288/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103109",
+     "title": "Athimanoharam",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2103109/",
      "status": "now_showing"
     },
     {
@@ -75,6 +66,15 @@
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2098170/",
      "status": "now_showing"
     },
     {
@@ -177,6 +177,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-19",
+     "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2100998",
      "title": "Hadoota",
      "rating": "",
@@ -246,6 +255,24 @@
      "language": "",
      "releaseDate": "2021-12-02",
      "url": "https://elcinema.com/en/work/1513219/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2035383",
+     "title": "The Grinch",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2020-12-26",
+     "url": "https://elcinema.com/en/work/2035383/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2018097",
+     "title": "The Grand Budapest Hotel",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2014-05-01",
+     "url": "https://elcinema.com/en/work/2018097/",
      "status": "now_showing"
     },
     {

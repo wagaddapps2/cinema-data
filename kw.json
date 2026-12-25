@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:04:44.073Z",
+ "updatedAt": "2026-12-25T22:29:27.171Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -434,15 +434,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/al-oyoon-al-sahera/en",
-     "status": "now_showing"
-    },
-    {
-     "slug": "the-angry-birds-movie-3-ar",
-     "title": "THE ANGRY BIRDS MOVIE 3 (Ar.)",
-     "rating": "PG",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/the-angry-birds-movie-3-ar/en",
      "status": "now_showing"
     },
     {
@@ -1226,12 +1217,30 @@
    "name": "Cinescape 360",
    "films": [
     {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097036/",
+     "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103288",
+     "title": "Al Oyoon Al Sahera",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103288/",
      "status": "now_showing"
     },
     {
@@ -1253,51 +1262,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097128/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103109",
-     "title": "Athimanoharam",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103109/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103288",
-     "title": "Al Oyoon Al Sahera",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103288/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2098170",
      "title": "The Angry Birds Movie 3",
      "rating": "",
@@ -1307,12 +1271,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2102003",
      "title": "A Mouse Hunt for Christmas",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2102003/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103109",
+     "title": "Athimanoharam",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103109/",
      "status": "now_showing"
     }
    ]
@@ -1402,15 +1393,6 @@
   "cinescape-3101208": {
    "name": "Cinescape Al Kout",
    "films": [
-    {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "now_showing"
-    },
     {
      "slug": "2098162",
      "title": "Jumanji: Open World",
@@ -1575,12 +1557,12 @@
    "name": "Cinescape 1954 Film House",
    "films": [
     {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098170/",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -1593,12 +1575,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
+     "url": "https://elcinema.com/en/work/2098170/",
      "status": "now_showing"
     },
     {
@@ -1685,6 +1667,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102003/",
      "status": "now_showing"
     }
    ]
