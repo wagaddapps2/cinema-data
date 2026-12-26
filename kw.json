@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T22:29:27.171Z",
+ "updatedAt": "2026-12-26T04:39:25.327Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -8,7 +8,7 @@
     {
      "slug": "avengers-doomsday-infinity-vision",
      "title": "Avengers: Doomsday (Infinity Vision)",
-     "rating": "PG12",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
      "status": "now_showing"
@@ -16,7 +16,7 @@
     {
      "slug": "avengers-doomsday",
      "title": "Avengers: Doomsday",
-     "rating": "PG12",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/avengers-doomsday",
      "status": "now_showing"
@@ -24,7 +24,7 @@
     {
      "slug": "dune-part-three",
      "title": "Dune: Part Three",
-     "rating": "R15",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/dune-part-three",
      "status": "now_showing"
@@ -32,7 +32,7 @@
     {
      "slug": "jumanji-open-world",
      "title": "Jumanji: Open World",
-     "rating": "PG12",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/jumanji-open-world",
      "status": "now_showing"
@@ -56,7 +56,7 @@
     {
      "slug": "hadoota-arabic",
      "title": "Hadoota",
-     "rating": "PG12",
+     "rating": "18TC",
      "language": "Arabic",
      "url": "https://kwt.voxcinemas.com/movies/hadoota-arabic",
      "status": "now_showing"
@@ -72,7 +72,7 @@
     {
      "slug": "athimanoharam-malayalam",
      "title": "Athimanoharam",
-     "rating": "R18",
+     "rating": "18TC",
      "language": "Malayalam",
      "url": "https://kwt.voxcinemas.com/movies/athimanoharam-malayalam",
      "status": "now_showing"
@@ -80,7 +80,7 @@
     {
      "slug": "hexed",
      "title": "Hexed",
-     "rating": "PG",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/hexed",
      "status": "now_showing"
@@ -1312,6 +1312,15 @@
    "name": "Cinescape Al-Bairaq",
    "films": [
     {
+     "slug": "2103288",
+     "title": "Al Oyoon Al Sahera",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103288/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2098162",
      "title": "Jumanji: Open World",
      "rating": "",
@@ -1345,15 +1354,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2097036/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103288",
-     "title": "Al Oyoon Al Sahera",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103288/",
      "status": "now_showing"
     }
    ]
@@ -1394,30 +1394,21 @@
    "name": "Cinescape Al Kout",
    "films": [
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098170/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097128/",
      "status": "now_showing"
     },
     {
@@ -1430,21 +1421,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103288",
-     "title": "Al Oyoon Al Sahera",
+     "slug": "2100998",
+     "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103288/",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
-     "slug": "2097128",
-     "title": "King",
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097128/",
+     "url": "https://elcinema.com/en/work/2098170/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -1457,12 +1457,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100998",
-     "title": "Hadoota",
+     "slug": "2103288",
+     "title": "Al Oyoon Al Sahera",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
+     "url": "https://elcinema.com/en/work/2103288/",
      "status": "now_showing"
     }
    ]
@@ -1471,12 +1471,12 @@
    "name": "Cinescape Avenues",
    "films": [
     {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
+     "slug": "2103109",
+     "title": "Athimanoharam",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098170/",
+     "url": "https://elcinema.com/en/work/2103109/",
      "status": "now_showing"
     },
     {
@@ -1489,21 +1489,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103288",
-     "title": "Al Oyoon Al Sahera",
+     "slug": "2097128",
+     "title": "King",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103288/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103109",
-     "title": "Athimanoharam",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103109/",
+     "url": "https://elcinema.com/en/work/2097128/",
      "status": "now_showing"
     },
     {
@@ -1516,12 +1507,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097128",
-     "title": "King",
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097128/",
+     "url": "https://elcinema.com/en/work/2098170/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103288",
+     "title": "Al Oyoon Al Sahera",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103288/",
      "status": "now_showing"
     },
     {
@@ -1598,15 +1598,6 @@
    "name": "Cinescape Assima",
    "films": [
     {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098170/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
@@ -1625,6 +1616,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097128",
      "title": "King",
      "rating": "",
@@ -1634,12 +1634,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100998",
-     "title": "Hadoota",
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
+     "url": "https://elcinema.com/en/work/2102003/",
      "status": "now_showing"
     },
     {
@@ -1652,30 +1652,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098170/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103109",
      "title": "Athimanoharam",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103109/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102003/",
      "status": "now_showing"
     }
    ]
