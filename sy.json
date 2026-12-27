@@ -1,19 +1,10 @@
 {
- "updatedAt": "2026-12-27T04:25:45.709Z",
+ "updatedAt": "2026-12-27T12:42:36.334Z",
  "territory": "SY",
  "cinemas": {
   "elcinema-sy": {
    "name": "Cinemas in Syria",
    "films": [
-    {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2095318/",
-     "status": "now_showing"
-    },
     {
      "slug": "2098162",
      "title": "Jumanji: Open World",
@@ -21,6 +12,15 @@
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
@@ -42,6 +42,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2104335",
+     "title": "The Other Side of the Sun",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2104335/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
@@ -57,6 +66,24 @@
      "language": "",
      "releaseDate": "2026-11-12",
      "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099198",
+     "title": "Swapped",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-08-18",
+     "url": "https://elcinema.com/en/work/2099198/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2087711",
+     "title": "Riverdance: The Animated Adventure",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2024-07-22",
+     "url": "https://elcinema.com/en/work/2087711/",
      "status": "now_showing"
     },
     {
