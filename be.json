@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T04:52:56.610Z",
+ "updatedAt": "2026-12-28T15:38:42.049Z",
  "territory": "BE",
  "cinemas": {
   "cinebel-693": {
@@ -274,6 +274,17 @@
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/931/Bouillon%20Cin%C3%A9#movie1027852",
      "status": "now_showing"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VF",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/931/Bouillon%20Cin%C3%A9#movie1027840",
+     "status": "coming_soon"
     }
    ]
   },
@@ -1537,6 +1548,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1028131",
+     "title": "Avis de tempête",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "6+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/921/CineXtra%20Bastogne#movie1028131",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027637",
      "title": "Billie à la croisée des mondes",
      "originalTitle": "Hexed",
@@ -1567,6 +1589,17 @@
      "language": "VF",
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/921/CineXtra%20Bastogne#movie1027503",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027839",
+     "title": "I Play Rocky",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VF",
+     "releaseDate": "2026-12-23",
+     "url": "https://cinebel.dhnet.be/cinema/921/CineXtra%20Bastogne#movie1027839",
      "status": "now_showing"
     },
     {
@@ -1647,6 +1680,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1028131",
+     "title": "Avis de tempête",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "6+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/935/CineXtra%20Marche#movie1028131",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027637",
      "title": "Billie à la croisée des mondes",
      "originalTitle": "Hexed",
@@ -1724,6 +1768,29 @@
      "status": "now_showing"
     },
     {
+     "slug": "1026937",
+     "title": "Aucun autre choix / No Other Choice",
+     "originalTitle": "Eojjeolsuga eobsda",
+     "year": 2025,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-02-11",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1026937",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1028278",
+     "title": "Banou",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-31",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1028278",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1028079",
      "title": "Carmen, l'oiseau rebelle",
      "originalTitle": "",
@@ -1735,6 +1802,18 @@
      "status": "now_showing"
     },
     {
+     "slug": "1028161",
+     "title": "Ce qui nous restera d’Auschwitz",
+     "originalTitle": "",
+     "year": 2024,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-27",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1028161",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1028017",
      "title": "Club Kid",
      "originalTitle": "",
@@ -1744,6 +1823,50 @@
      "releaseDate": "2026-11-11",
      "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1028017",
      "status": "now_showing"
+    },
+    {
+     "slug": "8992",
+     "title": "Cowboy Bebop: Le Film",
+     "originalTitle": "Cowboy Bebop: Tengoku No Tobira",
+     "year": 2001,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2003-09-24",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie8992",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1028028",
+     "title": "Everybody Digs Bill Evans",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-09",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1028028",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027751",
+     "title": "Fatherland",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2027-01-13",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1027751",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028055",
+     "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2027-01-13",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1028055",
+     "status": "coming_soon"
     },
     {
      "slug": "1027746",
@@ -1779,6 +1902,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "1028184",
+     "title": "La Maison au bout de la rue",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-14",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1028184",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1001639",
+     "title": "La Montagne sacrée",
+     "originalTitle": "La montaña sagrada",
+     "year": 1973,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-23",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1001639",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027756",
      "title": "Le Faux Soir",
      "originalTitle": "",
@@ -1787,6 +1934,17 @@
      "language": "VO",
      "releaseDate": "2026-12-02",
      "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1027756",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1000313",
+     "title": "Le Labyrinthe de Pan",
+     "originalTitle": "El laberinto del fauno",
+     "year": 2006,
+     "rating": "16+",
+     "language": "VO",
+     "releaseDate": "2006-11-22",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1000313",
      "status": "now_showing"
     },
     {
@@ -1801,6 +1959,29 @@
      "status": "now_showing"
     },
     {
+     "slug": "1519",
+     "title": "Les Amants du Pont-Neuf",
+     "originalTitle": "",
+     "year": 1991,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-24",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1519",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028068",
+     "title": "Les Coeurs affamés",
+     "originalTitle": "Succederà questa notte",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2027-01-20",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1028068",
+     "status": "coming_soon"
+    },
+    {
      "slug": "3527",
      "title": "Metropolis",
      "originalTitle": "",
@@ -1810,6 +1991,29 @@
      "releaseDate": null,
      "firstShowing": "2026-12-29",
      "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie3527",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "13575",
+     "title": "Mo' Better Blues",
+     "originalTitle": "",
+     "year": 1990,
+     "rating": "16+",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-17",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie13575",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028069",
+     "title": "Mona",
+     "originalTitle": "The Debut",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2027-02-03",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1028069",
      "status": "coming_soon"
     },
     {
@@ -1824,6 +2028,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "1023195",
+     "title": "Pingu",
+     "originalTitle": "",
+     "year": 2006,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-16",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1023195",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1021942",
+     "title": "The Lighthouse",
+     "originalTitle": "",
+     "year": 2019,
+     "rating": "16+",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-08",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1021942",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1017348",
      "title": "The Lost City of Z",
      "originalTitle": "",
@@ -1835,6 +2063,18 @@
      "status": "now_showing"
     },
     {
+     "slug": "1023498",
+     "title": "The Witch",
+     "originalTitle": "",
+     "year": 2015,
+     "rating": "16+",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-07",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1023498",
+     "status": "coming_soon"
+    },
+    {
      "slug": "4461",
      "title": "The Yards",
      "originalTitle": "",
@@ -1844,6 +2084,17 @@
      "releaseDate": "2001-02-21",
      "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie4461",
      "status": "now_showing"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/725/Cineflagey#movie1027840",
+     "status": "coming_soon"
     },
     {
      "slug": "1027608",
@@ -2204,6 +2455,17 @@
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/978/Cinema%20Koksijde#movie1027852",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/978/Cinema%20Koksijde#movie1028110",
+     "status": "coming_soon"
     }
    ]
   },
@@ -2249,6 +2511,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027126",
+     "title": "Avengers: Doomsday",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-16",
+     "url": "https://cinebel.dhnet.be/cinema/971/Cinema%20Rio#movie1027126",
+     "status": "now_showing"
+    },
+    {
      "slug": "1027637",
      "title": "Billie à la croisée des mondes",
      "originalTitle": "Hexed",
@@ -2282,6 +2555,28 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027839",
+     "title": "I Play Rocky",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-23",
+     "url": "https://cinebel.dhnet.be/cinema/971/Cinema%20Rio#movie1027839",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027870",
+     "title": "Jumanji: Bienvenue dans notre monde",
+     "originalTitle": "Jumanji: Open World",
+     "year": 2026,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": "2026-12-23",
+     "url": "https://cinebel.dhnet.be/cinema/971/Cinema%20Rio#movie1027870",
+     "status": "now_showing"
+    },
+    {
      "slug": "1027755",
      "title": "La bola negra",
      "originalTitle": "",
@@ -2290,6 +2585,17 @@
      "language": "VO",
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/971/Cinema%20Rio#movie1027755",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1026656",
+     "title": "Le Chat chapeauté",
+     "originalTitle": "The Cat in the Hat",
+     "year": 2026,
+     "rating": "6+",
+     "language": "NV",
+     "releaseDate": "2026-12-09",
+     "url": "https://cinebel.dhnet.be/cinema/971/Cinema%20Rio#movie1026656",
      "status": "now_showing"
     },
     {
@@ -2313,6 +2619,28 @@
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/971/Cinema%20Rio#movie1027852",
      "status": "now_showing"
+    },
+    {
+     "slug": "1027944",
+     "title": "Tabloïd",
+     "originalTitle": "Ink",
+     "year": 2026,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/971/Cinema%20Rio#movie1027944",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/971/Cinema%20Rio#movie1027840",
+     "status": "coming_soon"
     },
     {
      "slug": "1028110",
@@ -2662,7 +2990,7 @@
      "title": "Werwulf: La Bête Maudite",
      "originalTitle": "Werwulf",
      "year": 2026,
-     "rating": "",
+     "rating": "18+",
      "language": "VO",
      "releaseDate": "2027-01-06",
      "url": "https://cinebel.dhnet.be/cinema/1126/Cinema%20ZED-Vesalius#movie1027840",
@@ -2751,7 +3079,7 @@
      "originalTitle": "",
      "year": 2026,
      "rating": "12+",
-     "language": "VO",
+     "language": "VF/VO",
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/754/Cin%C3%A9%20Centre#movie1027126",
      "status": "now_showing"
@@ -2823,6 +3151,50 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027858",
+     "title": "Le Noël d'Ernest et Célestine",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2026-12-09",
+     "url": "https://cinebel.dhnet.be/cinema/754/Cin%C3%A9%20Centre#movie1027858",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027944",
+     "title": "Tabloïd",
+     "originalTitle": "Ink",
+     "year": 2026,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/754/Cin%C3%A9%20Centre#movie1027944",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028025",
+     "title": "Un bon petit soldat",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/754/Cin%C3%A9%20Centre#movie1028025",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/754/Cin%C3%A9%20Centre#movie1027840",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027831",
      "title": "Wildwood : La Prophétie de la forêt",
      "originalTitle": "Wildwood",
@@ -2883,7 +3255,7 @@
      "originalTitle": "",
      "year": 2026,
      "rating": "12+",
-     "language": "VO",
+     "language": "VF/VO",
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/902/Cin%C3%A9%20Couvin#movie1027126",
      "status": "now_showing"
@@ -2919,6 +3291,17 @@
      "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/902/Cin%C3%A9%20Couvin#movie1027316",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027503",
+     "title": "Dune: Troisième partie",
+     "originalTitle": "Dune: Part Three",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-16",
+     "url": "https://cinebel.dhnet.be/cinema/902/Cin%C3%A9%20Couvin#movie1027503",
      "status": "now_showing"
     },
     {
@@ -2977,6 +3360,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027944",
+     "title": "Tabloïd",
+     "originalTitle": "Ink",
+     "year": 2026,
+     "rating": "",
+     "language": "VF",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/902/Cin%C3%A9%20Couvin#movie1027944",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028025",
+     "title": "Un bon petit soldat",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/902/Cin%C3%A9%20Couvin#movie1028025",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VF",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/902/Cin%C3%A9%20Couvin#movie1027840",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027831",
      "title": "Wildwood : La Prophétie de la forêt",
      "originalTitle": "Wildwood",
@@ -3030,6 +3446,17 @@
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/923/Cin%C3%A9%20Espace#movie1027126",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028131",
+     "title": "Avis de tempête",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "6+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/923/Cin%C3%A9%20Espace#movie1028131",
+     "status": "coming_soon"
     },
     {
      "slug": "1027637",
@@ -3106,6 +3533,17 @@
      "language": "VF",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/923/Cin%C3%A9%20Espace#movie1026656",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027756",
+     "title": "Le Faux Soir",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-02",
+     "url": "https://cinebel.dhnet.be/cinema/923/Cin%C3%A9%20Espace#movie1027756",
      "status": "now_showing"
     },
     {
@@ -4038,7 +4476,7 @@
      "title": "Werwulf: La Bête Maudite",
      "originalTitle": "Werwulf",
      "year": 2026,
-     "rating": "",
+     "rating": "18+",
      "language": "VO",
      "releaseDate": "2027-01-06",
      "url": "https://cinebel.dhnet.be/cinema/1104/Cin%C3%A9ma%20CAMEO#movie1027840",
@@ -4155,6 +4593,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027503",
+     "title": "Dune: Troisième partie",
+     "originalTitle": "Dune: Part Three",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-16",
+     "url": "https://cinebel.dhnet.be/cinema/1064/Cin%C3%A9ma%20Cameo%20(Tamines)#movie1027503",
+     "status": "now_showing"
+    },
+    {
      "slug": "1027870",
      "title": "Jumanji: Bienvenue dans notre monde",
      "originalTitle": "Jumanji: Open World",
@@ -4197,6 +4646,39 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/1064/Cin%C3%A9ma%20Cameo%20(Tamines)#movie1027858",
      "status": "now_showing"
+    },
+    {
+     "slug": "1027944",
+     "title": "Tabloïd",
+     "originalTitle": "Ink",
+     "year": 2026,
+     "rating": "",
+     "language": "VF",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/1064/Cin%C3%A9ma%20Cameo%20(Tamines)#movie1027944",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028025",
+     "title": "Un bon petit soldat",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/1064/Cin%C3%A9ma%20Cameo%20(Tamines)#movie1028025",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VF",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/1064/Cin%C3%A9ma%20Cameo%20(Tamines)#movie1027840",
+     "status": "coming_soon"
     },
     {
      "slug": "1027831",
@@ -4252,6 +4734,17 @@
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/956/Cin%C3%A9ma%20For%26ver#movie1027126",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028131",
+     "title": "Avis de tempête",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "6+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/956/Cin%C3%A9ma%20For%26ver#movie1028131",
+     "status": "coming_soon"
     },
     {
      "slug": "1027637",
@@ -4362,6 +4855,17 @@
      "releaseDate": "2026-11-11",
      "url": "https://cinebel.dhnet.be/cinema/956/Cin%C3%A9ma%20For%26ver#movie1027866",
      "status": "now_showing"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VF",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/956/Cin%C3%A9ma%20For%26ver#movie1027840",
+     "status": "coming_soon"
     }
    ]
   },
@@ -4402,7 +4906,7 @@
      "originalTitle": "",
      "year": 2026,
      "rating": "12+",
-     "language": "VF",
+     "language": "VF/VO",
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/739/Cin%C3%A9ma%20Le%20Stockel#movie1027126",
      "status": "now_showing"
@@ -4446,7 +4950,7 @@
      "originalTitle": "Jumanji: Open World",
      "year": 2026,
      "rating": "",
-     "language": "VF",
+     "language": "VF/VO",
      "releaseDate": "2026-12-23",
      "url": "https://cinebel.dhnet.be/cinema/739/Cin%C3%A9ma%20Le%20Stockel#movie1027870",
      "status": "now_showing"
@@ -4472,6 +4976,39 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/739/Cin%C3%A9ma%20Le%20Stockel#movie1027858",
      "status": "now_showing"
+    },
+    {
+     "slug": "1027944",
+     "title": "Tabloïd",
+     "originalTitle": "Ink",
+     "year": 2026,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/739/Cin%C3%A9ma%20Le%20Stockel#movie1027944",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028025",
+     "title": "Un bon petit soldat",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/739/Cin%C3%A9ma%20Le%20Stockel#movie1028025",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/739/Cin%C3%A9ma%20Le%20Stockel#movie1027840",
+     "status": "coming_soon"
     },
     {
      "slug": "1028110",
@@ -4648,6 +5185,17 @@
      "releaseDate": "2026-11-04",
      "url": "https://cinebel.dhnet.be/cinema/731/Cin%C3%A9ma%20Vend%C3%B4me#movie1027608",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/731/Cin%C3%A9ma%20Vend%C3%B4me#movie1028110",
+     "status": "coming_soon"
     }
    ]
   },
@@ -4691,6 +5239,17 @@
      "language": "VO",
      "releaseDate": "2026-12-02",
      "url": "https://cinebel.dhnet.be/cinema/759/Cin%C3%A9ma%20l'Etoile#movie1026681",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027126",
+     "title": "Avengers: Doomsday",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VF",
+     "releaseDate": "2026-12-16",
+     "url": "https://cinebel.dhnet.be/cinema/759/Cin%C3%A9ma%20l'Etoile#movie1027126",
      "status": "now_showing"
     },
     {
@@ -4771,6 +5330,50 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027858",
+     "title": "Le Noël d'Ernest et Célestine",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2026-12-09",
+     "url": "https://cinebel.dhnet.be/cinema/759/Cin%C3%A9ma%20l'Etoile#movie1027858",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027944",
+     "title": "Tabloïd",
+     "originalTitle": "Ink",
+     "year": 2026,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/759/Cin%C3%A9ma%20l'Etoile#movie1027944",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028025",
+     "title": "Un bon petit soldat",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/759/Cin%C3%A9ma%20l'Etoile#movie1028025",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VF",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/759/Cin%C3%A9ma%20l'Etoile#movie1027840",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1028110",
      "title": "You Can See Everything",
      "originalTitle": "",
@@ -4848,6 +5451,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1011460",
+     "title": "Ida",
+     "originalTitle": "",
+     "year": 2013,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2014-02-12",
+     "url": "https://cinebel.dhnet.be/cinema/691/Galeries%20Cin%C3%A9ma#movie1011460",
+     "status": "now_showing"
+    },
+    {
      "slug": "1024876",
      "title": "L'Incroyable Noël de Shaun le mouton",
      "originalTitle": "",
@@ -4903,6 +5517,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027851",
+     "title": "Paper Tiger",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-11-25",
+     "url": "https://cinebel.dhnet.be/cinema/691/Galeries%20Cin%C3%A9ma#movie1027851",
+     "status": "now_showing"
+    },
+    {
      "slug": "1026827",
      "title": "Premières neiges",
      "originalTitle": "",
@@ -4926,6 +5551,29 @@
      "status": "coming_soon"
     },
     {
+     "slug": "1002778",
+     "title": "Tokyo Godfathers",
+     "originalTitle": "Tôkyô goddofâzâzu",
+     "year": 2003,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-03",
+     "url": "https://cinebel.dhnet.be/cinema/691/Galeries%20Cin%C3%A9ma#movie1002778",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/691/Galeries%20Cin%C3%A9ma#movie1027840",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027831",
      "title": "Wildwood : La Prophétie de la forêt",
      "originalTitle": "Wildwood",
@@ -4935,6 +5583,17 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/691/Galeries%20Cin%C3%A9ma#movie1027831",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/691/Galeries%20Cin%C3%A9ma#movie1028110",
+     "status": "coming_soon"
     }
    ]
   },
@@ -5826,6 +6485,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/787/Kinepolis%20Antwerpen#movie1027840",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027831",
      "title": "Wildwood : La Prophétie de la forêt",
      "originalTitle": "Wildwood",
@@ -5835,6 +6505,17 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/787/Kinepolis%20Antwerpen#movie1027831",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/787/Kinepolis%20Antwerpen#movie1028110",
+     "status": "coming_soon"
     }
    ]
   },
@@ -6319,6 +7000,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1028131",
+     "title": "Avis de tempête",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "6+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/862/Kinepolis%20Li%C3%A8ge#movie1028131",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027637",
      "title": "Billie à la croisée des mondes",
      "originalTitle": "Hexed",
@@ -6493,6 +7185,17 @@
      "releaseDate": "2026-12-02",
      "url": "https://cinebel.dhnet.be/cinema/862/Kinepolis%20Li%C3%A8ge#movie1027889",
      "status": "now_showing"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VF",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/862/Kinepolis%20Li%C3%A8ge#movie1027840",
+     "status": "coming_soon"
     },
     {
      "slug": "1027831",
@@ -7169,12 +7872,23 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027316",
+     "title": "Changer l'eau des fleurs",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-09",
+     "url": "https://cinebel.dhnet.be/cinema/925/Le%20Foyer#movie1027316",
+     "status": "now_showing"
+    },
+    {
      "slug": "1027503",
      "title": "Dune: Troisième partie",
      "originalTitle": "Dune: Part Three",
      "year": 2026,
      "rating": "12+",
-     "language": "VF",
+     "language": "VF/VO",
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/925/Le%20Foyer#movie1027503",
      "status": "now_showing"
@@ -7233,6 +7947,50 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/925/Le%20Foyer#movie1027858",
      "status": "now_showing"
+    },
+    {
+     "slug": "1027944",
+     "title": "Tabloïd",
+     "originalTitle": "Ink",
+     "year": 2026,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/925/Le%20Foyer#movie1027944",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028025",
+     "title": "Un bon petit soldat",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/925/Le%20Foyer#movie1028025",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VF",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/925/Le%20Foyer#movie1027840",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/925/Le%20Foyer#movie1028110",
+     "status": "coming_soon"
     }
    ]
   },
@@ -7543,6 +8301,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027126",
+     "title": "Avengers: Doomsday",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VF",
+     "releaseDate": "2026-12-16",
+     "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1027126",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1028131",
+     "title": "Avis de tempête",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "6+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1028131",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027637",
+     "title": "Billie à la croisée des mondes",
+     "originalTitle": "Hexed",
+     "year": 2026,
+     "rating": "6+",
+     "language": "VF",
+     "releaseDate": "2026-11-25",
+     "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1027637",
+     "status": "now_showing"
+    },
+    {
      "slug": "1028079",
      "title": "Carmen, l'oiseau rebelle",
      "originalTitle": "",
@@ -7587,6 +8378,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027746",
+     "title": "Fjord",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2026-12-09",
+     "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1027746",
+     "status": "now_showing"
+    },
+    {
      "slug": "1027469",
      "title": "Hunger Games: Lever de soleil sur la moisson",
      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
@@ -7603,7 +8405,7 @@
      "originalTitle": "",
      "year": 2026,
      "rating": "12+",
-     "language": "VO",
+     "language": "VF/VO",
      "releaseDate": "2026-12-23",
      "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1027839",
      "status": "now_showing"
@@ -7642,6 +8444,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027756",
+     "title": "Le Faux Soir",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-02",
+     "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1027756",
+     "status": "now_showing"
+    },
+    {
      "slug": "1027858",
      "title": "Le Noël d'Ernest et Célestine",
      "originalTitle": "",
@@ -7650,6 +8463,17 @@
      "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1027858",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027892",
+     "title": "Mouse",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-23",
+     "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1027892",
      "status": "now_showing"
     },
     {
@@ -7673,6 +8497,17 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1027831",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/1128/Le%20Totem#movie1028110",
+     "status": "coming_soon"
     }
    ]
   },
@@ -7763,6 +8598,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1028040",
+     "title": "Gabin",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/873/Les%20Vari%C3%A9t%C3%A9s#movie1028040",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027839",
      "title": "I Play Rocky",
      "originalTitle": "",
@@ -7785,6 +8631,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1028041",
+     "title": "L'Homme qui s'envola",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "9+",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/873/Les%20Vari%C3%A9t%C3%A9s#movie1028041",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1026656",
      "title": "Le Chat chapeauté",
      "originalTitle": "The Cat in the Hat",
@@ -7804,6 +8661,28 @@
      "language": "VO",
      "releaseDate": "2026-12-02",
      "url": "https://cinebel.dhnet.be/cinema/873/Les%20Vari%C3%A9t%C3%A9s#movie1027756",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027841",
+     "title": "No Good Men",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-11-25",
+     "url": "https://cinebel.dhnet.be/cinema/873/Les%20Vari%C3%A9t%C3%A9s#movie1027841",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027852",
+     "title": "Panique à Noël",
+     "originalTitle": "Hvis ingen går i fella",
+     "year": 2025,
+     "rating": "AL",
+     "language": "VF",
+     "releaseDate": "2026-12-16",
+     "url": "https://cinebel.dhnet.be/cinema/873/Les%20Vari%C3%A9t%C3%A9s#movie1027852",
      "status": "now_showing"
     }
    ]
@@ -8067,6 +8946,17 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/1129/Lumi%C3%A8re%20Mechelen#movie1027831",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/1129/Lumi%C3%A8re%20Mechelen#movie1028110",
+     "status": "coming_soon"
     }
    ]
   },
@@ -8776,6 +9666,17 @@
      "status": "coming_soon"
     },
     {
+     "slug": "1027595",
+     "title": "Soudain",
+     "originalTitle": "All of a Sudden",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2026-11-18",
+     "url": "https://cinebel.dhnet.be/cinema/1118/Palace#movie1027595",
+     "status": "now_showing"
+    },
+    {
      "slug": "1027933",
      "title": "Talking to Men Who Have Sex",
      "originalTitle": "",
@@ -8784,6 +9685,18 @@
      "releaseDate": null,
      "firstShowing": "2026-12-29",
      "url": "https://cinebel.dhnet.be/cinema/1118/Palace#movie1027933",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028279",
+     "title": "The Illusion of an Everlasting Summer",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "firstShowing": "2027-01-25",
+     "url": "https://cinebel.dhnet.be/cinema/1118/Palace#movie1028279",
      "status": "coming_soon"
     },
     {
@@ -8806,6 +9719,17 @@
      "language": "VO",
      "releaseDate": "2011-06-08",
      "url": "https://cinebel.dhnet.be/cinema/1118/Palace#movie1007651",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027608",
+     "title": "Wild Horse Nine",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "16+",
+     "language": "VO",
+     "releaseDate": "2026-11-04",
+     "url": "https://cinebel.dhnet.be/cinema/1118/Palace#movie1027608",
      "status": "now_showing"
     },
     {
@@ -10826,7 +11750,7 @@
      "title": "Werwulf: La Bête Maudite",
      "originalTitle": "Werwulf",
      "year": 2026,
-     "rating": "",
+     "rating": "18+",
      "language": "VO",
      "releaseDate": "2027-01-06",
      "url": "https://cinebel.dhnet.be/cinema/1063/Sauveni%C3%A8re#movie1027840",
@@ -11074,6 +11998,17 @@
      "status": "coming_soon"
     },
     {
+     "slug": "1027852",
+     "title": "Panique à Noël",
+     "originalTitle": "Hvis ingen går i fella",
+     "year": 2025,
+     "rating": "AL",
+     "language": "NV",
+     "releaseDate": "2026-12-16",
+     "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1027852",
+     "status": "now_showing"
+    },
+    {
      "slug": "1027851",
      "title": "Paper Tiger",
      "originalTitle": "",
@@ -11082,6 +12017,28 @@
      "language": "VO",
      "releaseDate": "2026-11-25",
      "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1027851",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027595",
+     "title": "Soudain",
+     "originalTitle": "All of a Sudden",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2026-11-18",
+     "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1027595",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1027608",
+     "title": "Wild Horse Nine",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "16+",
+     "language": "VO",
+     "releaseDate": "2026-11-04",
+     "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1027608",
      "status": "now_showing"
     },
     {
@@ -11094,6 +12051,17 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1027831",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/994/Sphinx#movie1028110",
+     "status": "coming_soon"
     }
    ]
   },
@@ -11126,6 +12094,17 @@
      "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/995/Studio%20Skoop#movie1027316",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1028017",
+     "title": "Club Kid",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "16+",
+     "language": "VO",
+     "releaseDate": "2026-11-11",
+     "url": "https://cinebel.dhnet.be/cinema/995/Studio%20Skoop#movie1028017",
      "status": "now_showing"
     },
     {
@@ -11170,6 +12149,28 @@
      "language": "VO",
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/995/Studio%20Skoop#movie1027746",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1028040",
+     "title": "Gabin",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/995/Studio%20Skoop#movie1028040",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027719",
+     "title": "L'Invitation",
+     "originalTitle": "The Invite",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-09-16",
+     "url": "https://cinebel.dhnet.be/cinema/995/Studio%20Skoop#movie1027719",
      "status": "now_showing"
     },
     {
@@ -11249,6 +12250,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/995/Studio%20Skoop#movie1027840",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027608",
      "title": "Wild Horse Nine",
      "originalTitle": "",
@@ -11269,6 +12281,17 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/995/Studio%20Skoop#movie1027831",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/995/Studio%20Skoop#movie1028110",
+     "status": "coming_soon"
     }
    ]
   },
@@ -11535,6 +12558,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1028131",
+     "title": "Avis de tempête",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "6+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/730/UGC%20Toison%20d'Or#movie1028131",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027637",
      "title": "Billie à la croisée des mondes",
      "originalTitle": "Hexed",
@@ -11799,6 +12833,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/730/UGC%20Toison%20d'Or#movie1027840",
+     "status": "coming_soon"
+    },
+    {
      "slug": "1027608",
      "title": "Wild Horse Nine",
      "originalTitle": "",
@@ -11819,6 +12864,17 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/730/UGC%20Toison%20d'Or#movie1027831",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/730/UGC%20Toison%20d'Or#movie1028110",
+     "status": "coming_soon"
     }
    ]
   },
@@ -11937,7 +12993,7 @@
      "originalTitle": "Dune: Part Three",
      "year": 2026,
      "rating": "12+",
-     "language": "VO",
+     "language": "VF/VO",
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/888/Versailles#movie1027503",
      "status": "now_showing"
@@ -11963,6 +13019,17 @@
      "releaseDate": "2026-12-23",
      "url": "https://cinebel.dhnet.be/cinema/888/Versailles#movie1027870",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028041",
+     "title": "L'Homme qui s'envola",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "9+",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/888/Versailles#movie1028041",
+     "status": "coming_soon"
     },
     {
      "slug": "1027755",
@@ -12007,6 +13074,39 @@
      "releaseDate": "2026-12-09",
      "url": "https://cinebel.dhnet.be/cinema/888/Versailles#movie1027858",
      "status": "now_showing"
+    },
+    {
+     "slug": "1027944",
+     "title": "Tabloïd",
+     "originalTitle": "Ink",
+     "year": 2026,
+     "rating": "",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/888/Versailles#movie1027944",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1028025",
+     "title": "Un bon petit soldat",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "AL",
+     "language": "VO",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/888/Versailles#movie1028025",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "1027840",
+     "title": "Werwulf: La Bête Maudite",
+     "originalTitle": "Werwulf",
+     "year": 2026,
+     "rating": "18+",
+     "language": "VF",
+     "releaseDate": "2027-01-06",
+     "url": "https://cinebel.dhnet.be/cinema/888/Versailles#movie1027840",
+     "status": "coming_soon"
     },
     {
      "slug": "1028110",
@@ -12097,6 +13197,17 @@
      "status": "now_showing"
     },
     {
+     "slug": "1027839",
+     "title": "I Play Rocky",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-23",
+     "url": "https://cinebel.dhnet.be/cinema/762/Wellington#movie1027839",
+     "status": "now_showing"
+    },
+    {
      "slug": "1027870",
      "title": "Jumanji: Bienvenue dans notre monde",
      "originalTitle": "Jumanji: Open World",
@@ -12139,6 +13250,17 @@
      "releaseDate": "2026-12-16",
      "url": "https://cinebel.dhnet.be/cinema/762/Wellington#movie1027852",
      "status": "now_showing"
+    },
+    {
+     "slug": "1028110",
+     "title": "You Can See Everything",
+     "originalTitle": "",
+     "year": 2026,
+     "rating": "12+",
+     "language": "VO",
+     "releaseDate": "2026-12-30",
+     "url": "https://cinebel.dhnet.be/cinema/762/Wellington#movie1028110",
+     "status": "coming_soon"
     }
    ]
   }

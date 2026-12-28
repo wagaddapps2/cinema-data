@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T04:51:24.294Z",
+ "updatedAt": "2026-12-28T15:37:13.508Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -94,12 +94,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "voice-message",
-     "title": "Voice Message",
+     "slug": "paradise-lost-korean",
+     "title": "Paradise Lost",
+     "rating": "18TC",
+     "language": "Korean",
+     "releaseDate": "2026-12-31",
+     "url": "https://kwt.voxcinemas.com/movies/paradise-lost-korean",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "night-driver",
+     "title": "Night Driver",
      "rating": "18TC",
      "language": "English",
-     "releaseDate": "2027-01-07",
-     "url": "https://kwt.voxcinemas.com/movies/voice-message",
+     "releaseDate": "2026-12-31",
+     "url": "https://kwt.voxcinemas.com/movies/night-driver",
      "status": "coming_soon"
     },
     {
@@ -154,6 +163,15 @@
      "language": "English",
      "releaseDate": "2027-01-14",
      "url": "https://kwt.voxcinemas.com/movies/the-beekeeper-2",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "voice-message",
+     "title": "Voice Message",
+     "rating": "18TC",
+     "language": "English",
+     "releaseDate": "2027-01-21",
+     "url": "https://kwt.voxcinemas.com/movies/voice-message",
      "status": "coming_soon"
     },
     {
@@ -360,15 +378,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "chickenhare-and-the-secret-of-the-groundhog",
-     "title": "Chickenhare and the Secret of the Groundhog",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/chickenhare-and-the-secret-of-the-groundhog/en",
-     "status": "coming_soon"
-    },
-    {
      "slug": "lords-of-war",
      "title": "LORDS OF WAR",
      "rating": "",
@@ -428,6 +437,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "chickenhare-and-the-secret-of-the-groundhog",
+     "title": "Chickenhare and the Secret of the Groundhog",
+     "rating": "PG",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/chickenhare-and-the-secret-of-the-groundhog/en",
+     "status": "now_showing"
+    },
+    {
      "slug": "king-hindi",
      "title": "KING (HINDI)",
      "rating": "R15",
@@ -443,6 +461,24 @@
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/al-oyoon-al-sahera/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "paradise-lost",
+     "title": "PARADISE LOST",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/paradise-lost/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "the-night-driver",
+     "title": "The Night Driver",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/the-night-driver/en",
      "status": "now_showing"
     },
     {
@@ -500,15 +536,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "chickenhare-and-the-secret-of-the-groundhog",
-     "title": "Chickenhare and the Secret of the Groundhog",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://kw.grandcinemasme.com/movie/chickenhare-and-the-secret-of-the-groundhog/en",
-     "status": "coming_soon"
-    },
-    {
      "slug": "lords-of-war",
      "title": "LORDS OF WAR",
      "rating": "",
@@ -522,6 +549,15 @@
   "ozone-0000000274": {
    "name": "Ozone Cinemas Khaitan",
    "films": [
+    {
+     "slug": "asareeri-tamil",
+     "title": "Asareeri",
+     "rating": "R15",
+     "language": "Tamil",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/asareeri-tamil",
+     "status": "now_showing"
+    },
     {
      "slug": "king-hindi",
      "title": "King",
@@ -565,15 +601,6 @@
      "language": "Tamil",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/irandu-vaanam-tamil",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "asareeri-tamil",
-     "title": "Asareeri",
-     "rating": "R15",
-     "language": "Tamil",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/asareeri-tamil",
      "status": "coming_soon"
     },
     {
@@ -736,15 +763,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/lords-of-war-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "chickenhare-andthesecret-ofthe-groundhog-english",
-     "title": "Chickenhare andtheSecret ofthe Groundhog",
-     "rating": "PG",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/chickenhare-andthesecret-ofthe-groundhog-english",
      "status": "coming_soon"
     },
     {
@@ -924,6 +942,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "chickenhare-andthesecret-ofthe-groundhog-english",
+     "title": "Chickenhare andtheSecret ofthe Groundhog",
+     "rating": "PG",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/chickenhare-andthesecret-ofthe-groundhog-english",
+     "status": "now_showing"
+    },
+    {
      "slug": "pendulum-english",
      "title": "Pendulum",
      "rating": "R18",
@@ -939,15 +966,6 @@
      "language": "Tamil",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/irandu-vaanam-tamil",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "asareeri-tamil",
-     "title": "Asareeri",
-     "rating": "R15",
-     "language": "Tamil",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/asareeri-tamil",
      "status": "coming_soon"
     },
     {
@@ -1110,15 +1128,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/lords-of-war-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "chickenhare-andthesecret-ofthe-groundhog-english",
-     "title": "Chickenhare andtheSecret ofthe Groundhog",
-     "rating": "PG",
-     "language": "English",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/chickenhare-andthesecret-ofthe-groundhog-english",
      "status": "coming_soon"
     },
     {
@@ -1607,21 +1616,21 @@
    "name": "Cinescape Assima",
    "films": [
     {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097036/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2098162",
      "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097036/",
      "status": "now_showing"
     },
     {
@@ -1692,6 +1701,33 @@
   "sky-salmiya": {
    "name": "SKY Cinemas Salmiya",
    "films": [
+    {
+     "slug": "the-night-driver/9999001587",
+     "title": "THE NIGHT DRIVER",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/the-night-driver/9999001587",
+     "status": "now_showing"
+    },
+    {
+     "slug": "paradise-lost-korean/9999001586",
+     "title": "PARADISE LOST",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/paradise-lost-korean/9999001586",
+     "status": "now_showing"
+    },
+    {
+     "slug": "chickenhare-and-the-secret-of-the-groundhog/9999001585",
+     "title": "CHICKENHARE AND THE SECRET OF THE GROUNDHOG",
+     "rating": "",
+     "language": "English",
+     "releaseDate": null,
+     "url": "https://www.skycinemaskw.com/movie-information/chickenhare-and-the-secret-of-the-groundhog/9999001585",
+     "status": "now_showing"
+    },
     {
      "slug": "jumanji-open-world/9999001584",
      "title": "JUMANJI: OPEN WORLD",
