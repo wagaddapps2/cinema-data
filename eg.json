@@ -1,19 +1,10 @@
 {
- "updatedAt": "2026-12-28T15:38:43.449Z",
+ "updatedAt": "2026-12-29T01:31:04.414Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
-    {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "now_showing"
-    },
     {
      "slug": "2098170",
      "title": "The Angry Birds Movie 3",
@@ -24,12 +15,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097128",
-     "title": "King",
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2097128/",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -42,12 +33,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2098162/",
+     "url": "https://elcinema.com/en/work/2102003/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2097128/",
      "status": "now_showing"
     },
     {
@@ -87,21 +87,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097394",
      "title": "Focker In-Law",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2097394/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096575",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2096575/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -159,21 +168,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2095318",
-     "title": "The Cat in the Hat",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-05",
-     "url": "https://elcinema.com/en/work/2095318/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2102069",
      "title": "Üç Harfliler: Mühür",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-05",
      "url": "https://elcinema.com/en/work/2102069/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-05",
+     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {

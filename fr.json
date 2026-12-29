@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T15:38:02.285Z",
+ "updatedAt": "2026-12-29T01:30:23.329Z",
  "territory": "FR",
  "cinemas": {
   "linternaute-90": {
@@ -9,7 +9,7 @@
    "address": "Forum des Halles, niveau - 3, place de la Rotonde, 75001 Paris",
    "lat": 48.8626,
    "lng": 2.3364,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -272,7 +272,7 @@
    "address": "2 cour Saint-Emilion, 75012 Paris",
    "lat": 48.8322,
    "lng": 2.3853,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -463,7 +463,7 @@
    "address": "128 avenue de France, 75013 Paris",
    "lat": 48.8321,
    "lng": 2.3759,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -663,7 +663,7 @@
    "address": "Place de la Porte Maillot - Palais des Congrès - Niveau -1, 75017 Paris",
    "lat": 48.8873,
    "lng": 2.3068,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -809,7 +809,7 @@
    "address": "30 avenue Corentin cariou, Cité des Sciences et de l'Industrie - Vill'Up, 75019 Paris",
    "lat": 48.8871,
    "lng": 2.3848,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -887,7 +887,7 @@
      "slug": "11311087",
      "title": "Wildwood-la prophétie de la forêt",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311087-wildwood-la-prophetie-de-la-foret/",
      "status": "now_showing"
@@ -911,15 +911,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "11303099",
-     "title": "Léo le chant des océans",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303099-leo-le-chant-des-oceans/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2190302",
      "title": "La Famille indienne",
      "rating": "",
@@ -929,21 +920,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "11338359",
-     "title": "Jumanji : Bienvenue dans notre monde",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11338359-jumanji-bienvenue-dans-notre-monde/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11316771",
      "title": "Angry Birds 3-La grande envolée",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316771-angry-birds-3-la-grande-envolee/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11338359",
+     "title": "Jumanji : Bienvenue dans notre monde",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11338359-jumanji-bienvenue-dans-notre-monde/",
      "status": "now_showing"
     }
    ]
@@ -955,7 +946,7 @@
    "address": "3 rue d'Odessa, 75014 Paris",
    "lat": 48.8424,
    "lng": 2.3245,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -1030,12 +1021,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "10435888",
-     "title": "La Bataille De Gaulle : L'âge de fer",
+     "slug": "10637222",
+     "title": "La Bataille de Gaulle : J'écris ton nom",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10435888-la-bataille-de-gaulle-l-age-de-fer-faut-il-voir-le-blockbuster-historique-a-la-francaise-notre-avis-tranche/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10637222-la-bataille-de-gaulle-j-ecris-ton-nom-pourquoi-le-film-sort-il-un-vendredi/",
      "status": "now_showing"
     },
     {
@@ -1067,6 +1058,107 @@
     }
    ]
   },
+  "linternaute-2796": {
+   "name": "Pathé Beaugrenelle",
+   "city": "Paris",
+   "brand": "Pathé",
+   "address": "7 rue Linois, 75015 Paris",
+   "lat": 48.8489,
+   "lng": 2.2826,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "5433313",
+     "title": "Hunger Games : lever de soleil sur la moisson",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311787",
+     "title": "Billie à la croisée des mondes",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312983",
+     "title": "Astérix-Le Royaume de Nubie",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11314215",
+     "title": "Changer l'eau des fleurs",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-l-adaptation-de-valerie-perrin-est-elle-reussie-ce-qu-en-disent-les-critiques/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10067181",
+     "title": "Dune, troisième partie",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11303117",
+     "title": "Le Noël d'Ernest et Célestine",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310321",
+     "title": "Les braves (Coward)",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11316769",
+     "title": "I Play Rocky",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316769-i-play-rocky/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2667702",
+     "title": "Avengers 5 : Doomsday",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2667702-avengers-doomsday-le-film-se-fait-degommer-par-la-critique-les-realisateurs-ont-un-message-pour-les-fans-de-marvel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11338359",
+     "title": "Jumanji : Bienvenue dans notre monde",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11338359-jumanji-bienvenue-dans-notre-monde/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-70": {
    "name": "Pathé Aquaboulevard",
    "city": "Paris",
@@ -1074,17 +1166,8 @@
    "address": "8 rue du Colonel Pierre Avia, 75015 Paris",
    "lat": 48.8308,
    "lng": 2.2768,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
-    {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
     {
      "slug": "5433313",
      "title": "Hunger Games : lever de soleil sur la moisson",
@@ -1137,15 +1220,6 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11303117",
-     "title": "Le Noël d'Ernest et Célestine",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
      "status": "now_showing"
     },
     {
@@ -1220,7 +1294,7 @@
    "address": "166 boulevard Macdonald, 75019 Paris",
    "lat": 48.899,
    "lng": 2.3768,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -1265,15 +1339,6 @@
      "language": "VF/VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311783",
-     "title": "Mon beau-père, ma belle-fille et moi",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
      "status": "now_showing"
     },
     {
@@ -1359,107 +1424,6 @@
     }
    ]
   },
-  "linternaute-2796": {
-   "name": "Pathé Beaugrenelle",
-   "city": "Paris",
-   "brand": "Pathé",
-   "address": "7 rue Linois, 75015 Paris",
-   "lat": 48.8489,
-   "lng": 2.2826,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "5433313",
-     "title": "Hunger Games : lever de soleil sur la moisson",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312983",
-     "title": "Astérix-Le Royaume de Nubie",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312983-asterix-le-royaume-de-nubie/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314215",
-     "title": "Changer l'eau des fleurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-l-adaptation-de-valerie-perrin-est-elle-reussie-ce-qu-en-disent-les-critiques/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10067181",
-     "title": "Dune, troisième partie",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11303117",
-     "title": "Le Noël d'Ernest et Célestine",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310321",
-     "title": "Les braves (Coward)",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11316769",
-     "title": "I Play Rocky",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316769-i-play-rocky/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2667702",
-     "title": "Avengers 5 : Doomsday",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2667702-avengers-doomsday-le-film-se-fait-degommer-par-la-critique-les-realisateurs-ont-un-message-pour-les-fans-de-marvel/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11338359",
-     "title": "Jumanji : Bienvenue dans notre monde",
-     "rating": "",
-     "language": "VF/VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11338359-jumanji-bienvenue-dans-notre-monde/",
-     "status": "now_showing"
-    }
-   ]
-  },
   "linternaute-84": {
    "name": "UGC Gobelins",
    "city": "Paris",
@@ -1467,7 +1431,7 @@
    "address": "66 avenue des Gobelins, 75013 Paris",
    "lat": 48.833,
    "lng": 2.3542,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -1586,7 +1550,7 @@
    "address": "140 boulevard de Clichy et 8, avenue de Clichy, 75018 Paris",
    "lat": 48.8926,
    "lng": 2.3482,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -1705,7 +1669,7 @@
    "address": "27 rue Alain-Chartier, 75015 Paris",
    "lat": 48.8378,
    "lng": 2.2963,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -1833,7 +1797,7 @@
    "address": "73 avenue du Général-Leclerc, 75014 Paris",
    "lat": 48.8281,
    "lng": 2.3278,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -1890,15 +1854,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "10916629",
-     "title": "Gabin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11316769",
      "title": "I Play Rocky",
      "rating": "",
@@ -1925,7 +1880,7 @@
    "address": "place du Maquis du Vercors, 75020 Paris",
    "lat": 48.8779,
    "lng": 2.4094,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -1991,21 +1946,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "9080249",
-     "title": "Premières neiges",
+     "slug": "6428351",
+     "title": "Les Ours gloutons au Pôle Nord",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/9080249-premieres-neiges/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/6428351-les-ours-gloutons-au-pole-nord/",
      "status": "now_showing"
     },
     {
-     "slug": "6467891",
-     "title": "Il faut sauver Noël",
+     "slug": "5275570",
+     "title": "León",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/6467891-il-faut-sauver-noel/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/5275570-leon/",
      "status": "now_showing"
     },
     {
@@ -2035,7 +1990,7 @@
    "address": "2 boulevard des Capucines, 75009 Paris",
    "lat": 48.8705,
    "lng": 2.3311,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11312983",
@@ -2065,12 +2020,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "10637222",
-     "title": "La Bataille de Gaulle : J'écris ton nom",
+     "slug": "10435888",
+     "title": "La Bataille De Gaulle : L'âge de fer",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10637222-la-bataille-de-gaulle-j-ecris-ton-nom-pourquoi-le-film-sort-il-un-vendredi/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10435888-la-bataille-de-gaulle-l-age-de-fer-faut-il-voir-le-blockbuster-historique-a-la-francaise-notre-avis-tranche/",
      "status": "now_showing"
     },
     {
@@ -2091,7 +2046,7 @@
    "address": "98 boulevard du Montparnasse, 75014 Paris",
    "lat": 48.842,
    "lng": 2.3275,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311781",
@@ -2174,7 +2129,7 @@
    "address": "14 quai de la Seine, 75019 Paris",
    "lat": 48.885,
    "lng": 2.3715,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -2248,7 +2203,7 @@
    "address": "50 rue Rambuteau, 75003 Paris",
    "lat": 48.8616,
    "lng": 2.3524,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "10067181",
@@ -2367,7 +2322,7 @@
    "address": "6 rue Belgrand, 75020 Paris",
    "lat": 48.8649,
    "lng": 2.3993,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311787",
@@ -2450,7 +2405,7 @@
    "address": "7 quai de la Loire, 75019 Paris",
    "lat": 48.8841,
    "lng": 2.372,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11312983",
@@ -2515,7 +2470,7 @@
    "address": "1 boulevard Poissonnière, 75002 Paris",
    "lat": 48.8706,
    "lng": 2.3477,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11312983",
@@ -2571,7 +2526,7 @@
    "address": "133 boulevard Diderot, 75012 Paris",
    "lat": 48.8482,
    "lng": 2.3931,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -2672,7 +2627,7 @@
    "address": "12 rue de Lyon, 75012 Paris",
    "lat": 48.8475,
    "lng": 2.3718,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -2755,7 +2710,7 @@
    "address": "113 boulevard Saint-Germain, 75006 Paris",
    "lat": 48.8524,
    "lng": 2.3383,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -2811,7 +2766,7 @@
    "address": "124 boulevard Saint-Germain, 75006 Paris",
    "lat": 48.8524,
    "lng": 2.3398,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -2885,7 +2840,7 @@
    "address": "101 rue Saint-Lazare, 75009 Paris",
    "lat": 48.8756,
    "lng": 2.328,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -2968,7 +2923,7 @@
    "address": "58 avenue des Gobelins, 75013 Paris",
    "lat": 48.8336,
    "lng": 2.3538,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11312983",
@@ -3042,7 +2997,7 @@
    "address": "83 boulevard du Montparnasse, 75006 Paris",
    "lat": 48.8435,
    "lng": 2.3257,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -3118,136 +3073,6 @@
     }
    ]
   },
-  "linternaute-52": {
-   "name": "mk2 Odéon - (côté St-Michel)",
-   "city": "Paris",
-   "brand": "MK2",
-   "address": "7 rue Hautefeuille, 75006 Paris",
-   "lat": 48.8522,
-   "lng": 2.3429,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "11313557",
-     "title": "Mariage au goût d'orange",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313557-mariage-au-gout-d-orange/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312981",
-     "title": "Fatherland",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299497",
-     "title": "La Gradiva",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10662288",
-     "title": "La bola negra",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10662288-la-bola-negra/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11303105",
-     "title": "Je vois des immeubles tomber comme la foudre",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303105-je-vois-des-immeubles-tomber-comme-la-foudre/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-60": {
-   "name": "UGC Danton",
-   "city": "Paris",
-   "brand": "UGC",
-   "address": "99 boulevard Saint-Germain, 75006 Paris",
-   "lat": 48.8521,
-   "lng": 2.3389,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314215",
-     "title": "Changer l'eau des fleurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-l-adaptation-de-valerie-perrin-est-elle-reussie-ce-qu-en-disent-les-critiques/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10067181",
-     "title": "Dune, troisième partie",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11313557",
-     "title": "Mariage au goût d'orange",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313557-mariage-au-gout-d-orange/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312981",
-     "title": "Fatherland",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
-     "status": "now_showing"
-    }
-   ]
-  },
   "linternaute-18": {
    "name": "Cinéma le Brady",
    "city": "Paris",
@@ -3255,7 +3080,7 @@
    "address": "39 boulevard de Strasbourg, 75010 Paris",
    "lat": 48.8718,
    "lng": 2.3554,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11310305",
@@ -3276,12 +3101,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11280742",
-     "title": "Demain je tombe amoureux",
+     "slug": "11303117",
+     "title": "Le Noël d'Ernest et Célestine",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
      "status": "now_showing"
     },
     {
@@ -3291,6 +3116,15 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310315",
+     "title": "Moulin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
      "status": "now_showing"
     },
     {
@@ -3357,15 +3191,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2558468",
-     "title": "Si tu tends l'oreille",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2558468-si-tu-tends-l-oreille/",
-     "status": "now_showing"
-    },
-    {
      "slug": "10916645",
      "title": "Minotaure",
      "rating": "",
@@ -3384,12 +3209,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2204218",
-     "title": "La Vie est belle",
+     "slug": "2138692",
+     "title": "Le Labyrinthe de Pan",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2204218-la-vie-est-belle/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2138692-le-labyrinthe-de-pan/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2165864",
+     "title": "Les Amants du Pont-Neuf",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2165864-les-amants-du-pont-neuf/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2191666",
+     "title": "Princes et princesses",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2191666-princes-et-princesses/",
      "status": "now_showing"
     },
     {
@@ -3400,14 +3243,135 @@
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/2030337-en-promenade/",
      "status": "now_showing"
-    },
+    }
+   ]
+  },
+  "linternaute-52": {
+   "name": "mk2 Odéon - (côté St-Michel)",
+   "city": "Paris",
+   "brand": "MK2",
+   "address": "7 rue Hautefeuille, 75006 Paris",
+   "lat": 48.8522,
+   "lng": 2.3429,
+   "fetchedAt": "2026-12-29",
+   "films": [
     {
-     "slug": "1943782",
-     "title": "La Sorcière dans les airs",
+     "slug": "11313557",
+     "title": "Mariage au goût d'orange",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1943782-la-sorciere-dans-les-airs/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313557-mariage-au-gout-d-orange/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312981",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299497",
+     "title": "La Gradiva",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10662288",
+     "title": "La bola negra",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10662288-la-bola-negra/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11303105",
+     "title": "Je vois des immeubles tomber comme la foudre",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303105-je-vois-des-immeubles-tomber-comme-la-foudre/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-60": {
+   "name": "UGC Danton",
+   "city": "Paris",
+   "brand": "UGC",
+   "address": "99 boulevard Saint-Germain, 75006 Paris",
+   "lat": 48.8521,
+   "lng": 2.3389,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "11313559",
+     "title": "Jupiter",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11314215",
+     "title": "Changer l'eau des fleurs",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314215-changer-l-eau-des-fleurs-l-adaptation-de-valerie-perrin-est-elle-reussie-ce-qu-en-disent-les-critiques/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10067181",
+     "title": "Dune, troisième partie",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11313557",
+     "title": "Mariage au goût d'orange",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313557-mariage-au-gout-d-orange/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312981",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
      "status": "now_showing"
     }
    ]
@@ -3419,7 +3383,7 @@
    "address": "4 boulevard Beaumarchais, 75011 Paris",
    "lat": 48.8546,
    "lng": 2.3691,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "10067181",
@@ -3459,6 +3423,71 @@
     }
    ]
   },
+  "linternaute-3": {
+   "name": "Le Cinéma des cinéastes",
+   "city": "Paris",
+   "brand": "",
+   "address": "7 avenue de Clichy, 75017 Paris",
+   "lat": 48.8843,
+   "lng": 2.3269,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "11303117",
+     "title": "Le Noël d'Ernest et Célestine",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11313557",
+     "title": "Mariage au goût d'orange",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11313557-mariage-au-gout-d-orange/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916651",
+     "title": "Du fioul dans les artères",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "9067827",
+     "title": "La Petite fanfare de Noël",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/9067827-la-petite-fanfare-de-noel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11303105",
+     "title": "Je vois des immeubles tomber comme la foudre",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303105-je-vois-des-immeubles-tomber-comme-la-foudre/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11316765",
+     "title": "Roma Elastica",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316765-roma-elastica/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-16": {
    "name": "Chaplin Saint-Lambert",
    "city": "Paris",
@@ -3466,7 +3495,7 @@
    "address": "6 rue Peclet, 75015 Paris",
    "lat": 48.8431,
    "lng": 2.2985,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11310305",
@@ -3484,6 +3513,15 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11280742",
+     "title": "Demain je tombe amoureux",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
      "status": "now_showing"
     },
     {
@@ -3505,12 +3543,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11310315",
-     "title": "Moulin",
+     "slug": "10916629",
+     "title": "Gabin",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
      "status": "now_showing"
     },
     {
@@ -3541,39 +3579,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11310303",
-     "title": "Malika",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310303-malika/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916651",
-     "title": "Du fioul dans les artères",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11311085",
      "title": "Gruffalo, de père en fils",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11309179",
-     "title": "L'âge d'or",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309179-l-age-d-or/",
      "status": "now_showing"
     },
     {
@@ -3586,12 +3597,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "10916649",
-     "title": "Notre salut",
+     "slug": "11314221",
+     "title": "Everybody Digs Bill Evans",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314221-everybody-digs-bill-evans/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2136804",
+     "title": "1984",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2136804-1984/",
      "status": "now_showing"
     },
     {
@@ -3604,12 +3624,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "10435888",
-     "title": "La Bataille De Gaulle : L'âge de fer",
+     "slug": "2204218",
+     "title": "La Vie est belle",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10435888-la-bataille-de-gaulle-l-age-de-fer-faut-il-voir-le-blockbuster-historique-a-la-francaise-notre-avis-tranche/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2204218-la-vie-est-belle/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2621355",
+     "title": "Tokyo Godfathers",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2621355-tokyo-godfathers/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2081159",
+     "title": "Furyo",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2081159-furyo/",
      "status": "now_showing"
     }
    ]
@@ -3621,7 +3659,7 @@
    "address": "32 rue Louis-le-Grand, 75002 Paris",
    "lat": 48.8706,
    "lng": 2.3343,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311787",
@@ -3645,7 +3683,7 @@
      "slug": "11316769",
      "title": "I Play Rocky",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316769-i-play-rocky/",
      "status": "now_showing"
@@ -3654,7 +3692,7 @@
      "slug": "2667702",
      "title": "Avengers 5 : Doomsday",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/2667702-avengers-doomsday-le-film-se-fait-degommer-par-la-critique-les-realisateurs-ont-un-message-pour-les-fans-de-marvel/",
      "status": "now_showing"
@@ -3663,65 +3701,9 @@
      "slug": "10662288",
      "title": "La bola negra",
      "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10662288-la-bola-negra/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-3": {
-   "name": "Le Cinéma des cinéastes",
-   "city": "Paris",
-   "brand": "",
-   "address": "7 avenue de Clichy, 75017 Paris",
-   "lat": 48.8843,
-   "lng": 2.3269,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "11303117",
-     "title": "Le Noël d'Ernest et Célestine",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11313557",
-     "title": "Mariage au goût d'orange",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313557-mariage-au-gout-d-orange/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916651",
-     "title": "Du fioul dans les artères",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11303105",
-     "title": "Je vois des immeubles tomber comme la foudre",
-     "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303105-je-vois-des-immeubles-tomber-comme-la-foudre/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11316765",
-     "title": "Roma Elastica",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316765-roma-elastica/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10662288-la-bola-negra/",
      "status": "now_showing"
     }
    ]
@@ -3733,7 +3715,7 @@
    "address": "16 Rue d'Odessa, 75017 Paris",
    "lat": 48.8421,
    "lng": 2.3245,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -3789,7 +3771,7 @@
    "address": "3/7, rue Champollion, 75005 Paris",
    "lat": 48.8495,
    "lng": 2.3427,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314221",
@@ -3798,15 +3780,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11314221-everybody-digs-bill-evans/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2558468",
-     "title": "Si tu tends l'oreille",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2558468-si-tu-tends-l-oreille/",
      "status": "now_showing"
     },
     {
@@ -3846,6 +3819,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "11309163",
+     "title": "Pierre ou les ambiguïtés (version restaurée)",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309163-pierre-ou-les-ambiguites-version-restauree/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11316763",
      "title": "Six mois dans la maison rose et bleue",
      "rating": "",
@@ -3855,12 +3837,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2549584",
-     "title": "Annette",
+     "slug": "1990721",
+     "title": "Holy Motors",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2549584-annette-de-quoi-parle-la-comedie-musicale-de-leos-carax-avec-les-sparks/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/1990721-holy-motors/",
      "status": "now_showing"
     }
    ]
@@ -3872,8 +3854,17 @@
    "address": "53 rue Notre-Dame-des-Champs, 75006 Paris",
    "lat": 48.8443,
    "lng": 2.3305,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
+    {
+     "slug": "11303117",
+     "title": "Le Noël d'Ernest et Célestine",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
+     "status": "now_showing"
+    },
     {
      "slug": "10916629",
      "title": "Gabin",
@@ -3983,12 +3974,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2558468",
-     "title": "Si tu tends l'oreille",
+     "slug": "2165974",
+     "title": "Mauvais Sang",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2558468-si-tu-tends-l-oreille/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2165974-mauvais-sang/",
      "status": "now_showing"
     }
    ]
@@ -4000,7 +3991,7 @@
    "address": "67 rue Monsieur-le-Prince, 75006 Paris",
    "lat": 48.8484,
    "lng": 2.3408,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11310305",
@@ -4027,6 +4018,15 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310321",
+     "title": "Les braves (Coward)",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
      "status": "now_showing"
     },
     {
@@ -4066,12 +4066,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2025861",
-     "title": "Octobre à Paris",
+     "slug": "9080249",
+     "title": "Premières neiges",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2025861-octobre-a-paris/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/9080249-premieres-neiges/",
      "status": "now_showing"
     },
     {
@@ -4081,15 +4081,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11314775-le-proces/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1975371",
-     "title": "Les Cinq Légendes",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1975371-les-cinq-legendes/",
      "status": "now_showing"
     },
     {
@@ -4110,7 +4101,7 @@
    "address": "14 rue Lincoln, 75008 Paris",
    "lat": 48.8705,
    "lng": 2.3032,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11316769",
@@ -4166,8 +4157,17 @@
    "address": "76 rue de Rennes, 75006 Paris",
    "lat": 48.8512,
    "lng": 2.3304,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
     {
      "slug": "11312981",
      "title": "Fatherland",
@@ -4213,7 +4213,7 @@
    "address": "18 rue de Passy, 75016 Paris",
    "lat": 48.8582,
    "lng": 2.2823,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -4271,6 +4271,89 @@
     }
    ]
   },
+  "linternaute-2560": {
+   "name": "Le Louxor",
+   "city": "Paris",
+   "brand": "",
+   "address": "170 boulevard de Magenta, 75010 Paris",
+   "lat": 48.8835,
+   "lng": 2.3498,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "10067181",
+     "title": "Dune, troisième partie",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312981",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299497",
+     "title": "La Gradiva",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11304009",
+     "title": "Petite Casbah",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11304009-petite-casbah/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10662288",
+     "title": "La bola negra",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10662288-la-bola-negra/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2621701",
+     "title": "C'est Magic !-De père en fils",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2621701-c-est-magic-de-pere-en-fils/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-4020": {
    "name": "mk2 Bastille - côté Faubourg St Antoine",
    "city": "Paris",
@@ -4278,7 +4361,7 @@
    "address": "5 rue du faubourg St Antoine, 75011 Paris",
    "lat": 48.8531,
    "lng": 2.3708,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311781",
@@ -4327,282 +4410,6 @@
     }
    ]
   },
-  "linternaute-41": {
-   "name": "Grand Action",
-   "city": "Paris",
-   "brand": "",
-   "address": "5 rue des Ecoles, 75005 Paris",
-   "lat": 48.8475,
-   "lng": 2.3521,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312977",
-     "title": "Les Horizons disparus",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312977-les-horizons-disparus/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2500581",
-     "title": "La Faille",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2500581-la-faille/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11305453",
-     "title": "Peking Opera Blues (version restaurée)",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11305453-peking-opera-blues-version-restauree/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11315471",
-     "title": "Route Algéricaine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11315471-route-algericaine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2133170",
-     "title": "Bled number one",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2133170-bled-number-one/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096317",
-     "title": "Dernier maquis",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2096317-dernier-maquis/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "1799229",
-     "title": "Ad Astra",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1799229-ad-astra-que-signifie-le-titre-du-film-avec-brad-pitt/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-2560": {
-   "name": "Le Louxor",
-   "city": "Paris",
-   "brand": "",
-   "address": "170 boulevard de Magenta, 75010 Paris",
-   "lat": 48.8835,
-   "lng": 2.3498,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "10067181",
-     "title": "Dune, troisième partie",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11303117",
-     "title": "Le Noël d'Ernest et Célestine",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11312981",
-     "title": "Fatherland",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299497",
-     "title": "La Gradiva",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11083547",
-     "title": "Lucy Lost",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11083547-lucy-lost/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10662288",
-     "title": "La bola negra",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10662288-la-bola-negra/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-57": {
-   "name": "mk2 Parnasse",
-   "city": "Paris",
-   "brand": "MK2",
-   "address": "11 rue Jules-Chaplain, 75006 Paris",
-   "lat": 48.8428,
-   "lng": 2.3306,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916627",
-     "title": "Le Corset",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916627-le-corset/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916651",
-     "title": "Du fioul dans les artères",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310319",
-     "title": "Club Kid",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11306679",
-     "title": "Hope",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11306679-hope/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2210648",
-     "title": "Dune",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2210648-dune/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2193920",
-     "title": "Mysterious skin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2193920-mysterious-skin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2180996",
-     "title": "Blue Velvet",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2180996-blue-velvet/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2200704",
-     "title": "Sailor et Lula",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2200704-sailor-et-lula/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2177832",
-     "title": "Une histoire vraie",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2177832-une-histoire-vraie/",
-     "status": "now_showing"
-    }
-   ]
-  },
   "linternaute-4": {
    "name": "L'Entrepôt",
    "city": "Paris",
@@ -4610,7 +4417,7 @@
    "address": "7-9, rue Francis-de-Pressensé, 75014 Paris",
    "lat": 48.8338,
    "lng": 2.3166,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11310323",
@@ -4619,6 +4426,15 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310309",
+     "title": "Le Merveilleux hiver de Tom le chat",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310309-le-merveilleux-hiver-de-tom-le-chat/",
      "status": "now_showing"
     },
     {
@@ -4677,6 +4493,190 @@
     }
    ]
   },
+  "linternaute-41": {
+   "name": "Grand Action",
+   "city": "Paris",
+   "brand": "",
+   "address": "5 rue des Ecoles, 75005 Paris",
+   "lat": 48.8475,
+   "lng": 2.3521,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "11311781",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312977",
+     "title": "Les Horizons disparus",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312977-les-horizons-disparus/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2500581",
+     "title": "La Faille",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2500581-la-faille/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2168726",
+     "title": "The Yards",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2168726-the-yards/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11315471",
+     "title": "Route Algéricaine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11315471-route-algericaine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2679558",
+     "title": "Le Gang Des Bois Du Temple",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2679558-le-gang-des-bois-du-temple/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2311221",
+     "title": "Terminal Sud",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2311221-terminal-sud/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-57": {
+   "name": "mk2 Parnasse",
+   "city": "Paris",
+   "brand": "MK2",
+   "address": "11 rue Jules-Chaplain, 75006 Paris",
+   "lat": 48.8428,
+   "lng": 2.3306,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "11311083",
+     "title": "Un bon petit soldat",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916627",
+     "title": "Le Corset",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916627-le-corset/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916651",
+     "title": "Du fioul dans les artères",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11299497",
+     "title": "La Gradiva",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2210648",
+     "title": "Dune",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2210648-dune/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2193920",
+     "title": "Mysterious skin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2193920-mysterious-skin/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2180996",
+     "title": "Blue Velvet",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2180996-blue-velvet/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2200704",
+     "title": "Sailor et Lula",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2200704-sailor-et-lula/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2177832",
+     "title": "Une histoire vraie",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2177832-une-histoire-vraie/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-58": {
    "name": "Saint-André des Arts",
    "city": "Paris",
@@ -4684,7 +4684,7 @@
    "address": "30 rue Saint-André-des-Arts, 75006 Paris",
    "lat": 48.8534,
    "lng": 2.3421,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -4714,21 +4714,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "11310315",
-     "title": "Moulin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11310323",
      "title": "Wild Horse Nine",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11309171",
+     "title": "15/18",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309171-15-18/",
      "status": "now_showing"
     },
     {
@@ -4775,6 +4775,15 @@
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
      "status": "now_showing"
+    },
+    {
+     "slug": "11285020",
+     "title": "Digger",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11285020-digger/",
+     "status": "now_showing"
     }
    ]
   },
@@ -4785,7 +4794,7 @@
    "address": "7 place Saint-Michel, 75005 Paris",
    "lat": 48.8531,
    "lng": 2.3442,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11280738",
@@ -4803,15 +4812,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11306137-viendra-la-revolution/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11248136",
-     "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11248136-fini-de-rire-l-humour-politique-au-garde-a-vous/",
      "status": "now_showing"
     },
     {
@@ -4833,12 +4833,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2178806",
-     "title": "Sueurs froides",
+     "slug": "2180694",
+     "title": "Fenêtre sur cour",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2178806-sueurs-froides/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2180694-fenetre-sur-cour/",
      "status": "now_showing"
     },
     {
@@ -4848,6 +4848,15 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11315469-le-facteur-humain/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11315473",
+     "title": "Classe libre",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11315473-classe-libre/",
      "status": "now_showing"
     }
    ]
@@ -4859,7 +4868,7 @@
    "address": "32 boulevard des Italiens, 75009 Paris",
    "lat": 48.8713,
    "lng": 2.3352,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -4906,7 +4915,7 @@
    "address": "51 rue des Ecoles, 75005 Paris",
    "lat": 48.85,
    "lng": 2.3432,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "1845447",
@@ -4915,6 +4924,15 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/1845447-la-la-land-emma-stone-et-ryan-gosling-chantent-ils-vraiment-dans-le-film/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2136804",
+     "title": "1984",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2136804-1984/",
      "status": "now_showing"
     },
     {
@@ -4945,21 +4963,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102639",
-     "title": "Fleurs d'équinoxe",
+     "slug": "2166682",
+     "title": "Printemps tardif",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2102639-fleurs-d-equinoxe/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2142256",
-     "title": "Récit d'un propriétaire",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2142256-recit-d-un-proprietaire/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2166682-printemps-tardif/",
      "status": "now_showing"
     }
    ]
@@ -4971,7 +4980,7 @@
    "address": "1 rue Balzac, 75008 Paris",
    "lat": 48.8729,
    "lng": 2.2997,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313557",
@@ -4989,6 +4998,15 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312965",
+     "title": "Ruy Blas (Comédie-Française)",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312965-ruy-blas-comedie-francaise/",
      "status": "now_showing"
     },
     {
@@ -5011,103 +5029,159 @@
     }
    ]
   },
-  "linternaute-78": {
-   "name": "Archipel",
+  "linternaute-10": {
+   "name": "Luminor Hôtel de Ville",
    "city": "Paris",
    "brand": "",
-   "address": "17 boulevard de Strasbourg, 75010 Paris",
-   "lat": 48.8705,
-   "lng": 2.3547,
-   "fetchedAt": "2026-12-28",
+   "address": "20 rue du Temple, 75004 Paris",
+   "lat": 48.8587,
+   "lng": 2.3536,
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "11299497",
-     "title": "La Gradiva",
+     "slug": "11303117",
+     "title": "Le Noël d'Ernest et Célestine",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
      "status": "now_showing"
     },
     {
-     "slug": "2070847",
-     "title": "Blonde Vénus",
+     "slug": "10916629",
+     "title": "Gabin",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2070847-blonde-venus/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
      "status": "now_showing"
     },
     {
-     "slug": "1852675",
-     "title": "Le Grand méchant renard",
+     "slug": "11312977",
+     "title": "Les Horizons disparus",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1852675-le-grand-mechant-renard/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312977-les-horizons-disparus/",
      "status": "now_showing"
     },
     {
-     "slug": "11305453",
-     "title": "Peking Opera Blues (version restaurée)",
+     "slug": "11280736",
+     "title": "Barça Zou",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280736-barca-zou/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11315471",
+     "title": "Route Algéricaine",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11315471-route-algericaine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11303991",
+     "title": "Solo Mamma",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303991-solo-mamma/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-40": {
+   "name": "Écoles Cinéma Club",
+   "city": "Paris",
+   "brand": "",
+   "address": "23 rue des Ecoles, 75005 Paris",
+   "lat": 48.8484,
+   "lng": 2.349,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "2177016",
+     "title": "Les Sentiers de la gloire",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11305453-peking-opera-blues-version-restauree/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2177016-les-sentiers-de-la-gloire/",
      "status": "now_showing"
     },
     {
-     "slug": "11306677",
-     "title": "Leaving Amerika",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11306677-leaving-amerika/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10994086",
-     "title": "Des jours et des nuits dans la forêt (version restaurée)",
+     "slug": "11312961",
+     "title": "Qui sera tué demain ? (version restaurée)",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10994086-des-jours-et-des-nuits-dans-la-foret-version-restauree/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312961-qui-sera-tue-demain-version-restauree/",
      "status": "now_showing"
     },
     {
-     "slug": "11314229",
-     "title": "Une femme comme Eva (version restaurée)",
+     "slug": "2144114",
+     "title": "Persona",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314229-une-femme-comme-eva-version-restauree/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2144114-persona/",
      "status": "now_showing"
     },
     {
-     "slug": "11248118",
-     "title": "Les Roches Rouges",
+     "slug": "2204546",
+     "title": "Shining",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11248118-les-roches-rouges/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2204546-shining/",
      "status": "now_showing"
     },
     {
-     "slug": "11309163",
-     "title": "Pierre ou les ambiguïtés (version restaurée)",
+     "slug": "2106863",
+     "title": "Le Limier",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309163-pierre-ou-les-ambiguites-version-restauree/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2106863-le-limier/",
      "status": "now_showing"
     },
     {
-     "slug": "11312963",
-     "title": "Opération Tramway",
+     "slug": "2133944",
+     "title": "If....",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2133944-if/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2186964",
+     "title": "A Bittersweet Life",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2186964-a-bittersweet-life/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2195204",
+     "title": "Magnolia",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2195204-magnolia/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11315469",
+     "title": "Le Facteur humain",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312963-operation-tramway/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11315469-le-facteur-humain/",
      "status": "now_showing"
     }
    ]
@@ -5119,7 +5193,7 @@
    "address": "4 boulevard Richard-Lenoir, 75011 Paris",
    "lat": 48.854,
    "lng": 2.37,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11310319",
@@ -5166,7 +5240,7 @@
    "address": "11 boulevard du Port-Royal, 75013 Paris",
    "lat": 48.838,
    "lng": 2.345,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311083",
@@ -5215,58 +5289,85 @@
     }
    ]
   },
-  "linternaute-10": {
-   "name": "Luminor Hôtel de Ville",
+  "linternaute-12": {
+   "name": "Christine Cinéma Club",
    "city": "Paris",
    "brand": "",
-   "address": "20 rue du Temple, 75004 Paris",
-   "lat": 48.8587,
-   "lng": 2.3536,
-   "fetchedAt": "2026-12-28",
+   "address": "4 rue Christine, 75006 Paris",
+   "lat": 48.8545,
+   "lng": 2.3402,
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "11312977",
-     "title": "Les Horizons disparus",
+     "slug": "2203912",
+     "title": "Trainspotting",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312977-les-horizons-disparus/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2203912-trainspotting/",
      "status": "now_showing"
     },
     {
-     "slug": "11280736",
-     "title": "Barça Zou",
+     "slug": "2169278",
+     "title": "Chungking Express",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280736-barca-zou/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2169278-chungking-express/",
      "status": "now_showing"
     },
     {
-     "slug": "11311089",
-     "title": "Nina Roza",
+     "slug": "2104787",
+     "title": "Alice dans les villes",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311089-nina-roza/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2104787-alice-dans-les-villes/",
      "status": "now_showing"
     },
     {
-     "slug": "11315471",
-     "title": "Route Algéricaine",
+     "slug": "2203610",
+     "title": "Seven",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11315471-route-algericaine/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2203610-seven/",
      "status": "now_showing"
     },
     {
-     "slug": "11303991",
-     "title": "Solo Mamma",
+     "slug": "2206982",
+     "title": "Les Affranchis",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303991-solo-mamma/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2206982-les-affranchis/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2115881",
+     "title": "Les Tueurs",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2115881-les-tueurs/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2141558",
+     "title": "Donnie Darko",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2141558-donnie-darko/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2186556",
+     "title": "Carrie au bal du diable",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2186556-carrie-au-bal-du-diable/",
      "status": "now_showing"
     }
    ]
@@ -5278,146 +5379,7 @@
    "address": "9 rue Champollion, 75005 Paris",
    "lat": 48.8496,
    "lng": 2.3428,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "2205524",
-     "title": "Taxi Driver",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2205524-taxi-driver/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2205636",
-     "title": "In the mood for love",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2205636-in-the-mood-for-love/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2161870",
-     "title": "La Femme et le pantin",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2161870-la-femme-et-le-pantin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2166554",
-     "title": "Millennium Mambo",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2166554-millennium-mambo/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2137752",
-     "title": "Sérénade à trois",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2137752-serenade-a-trois/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2101851",
-     "title": "Jeune et innocent",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2101851-jeune-et-innocent/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2191472",
-     "title": "Les Enchaînés",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2191472-les-enchaines/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-40": {
-   "name": "Écoles Cinéma Club",
-   "city": "Paris",
-   "brand": "",
-   "address": "23 rue des Ecoles, 75005 Paris",
-   "lat": 48.8484,
-   "lng": 2.349,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "2156376",
-     "title": "Sonate d'automne",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2156376-sonate-d-automne/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2180996",
-     "title": "Blue Velvet",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2180996-blue-velvet/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2144782",
-     "title": "Blade Runner",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2144782-blade-runner/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2184682",
-     "title": "The Thing",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2184682-the-thing/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2188990",
-     "title": "Memories of Murder",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2188990-memories-of-murder/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2127370",
-     "title": "Un après-midi de chien",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2127370-un-apres-midi-de-chien/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-12": {
-   "name": "Christine Cinéma Club",
-   "city": "Paris",
-   "brand": "",
-   "address": "4 rue Christine, 75006 Paris",
-   "lat": 48.8545,
-   "lng": 2.3402,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "2169476",
@@ -5429,57 +5391,66 @@
      "status": "now_showing"
     },
     {
-     "slug": "2138692",
-     "title": "Le Labyrinthe de Pan",
+     "slug": "2205392",
+     "title": "Thelma et Louise",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2138692-le-labyrinthe-de-pan/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2205392-thelma-et-louise/",
      "status": "now_showing"
     },
     {
-     "slug": "2131601",
-     "title": "Boulevard du crépuscule",
+     "slug": "2204758",
+     "title": "Mulholland Drive",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2131601-boulevard-du-crepuscule/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2204758-mulholland-drive-vous-n-avez-rien-compris-on-essaie-de-vous-expliquer-le-film-culte-de-david-lynch/",
      "status": "now_showing"
     },
     {
-     "slug": "2170308",
-     "title": "L'Impasse",
+     "slug": "2179118",
+     "title": "Le ciel peut attendre",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2170308-l-impasse/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2179118-le-ciel-peut-attendre/",
      "status": "now_showing"
     },
     {
-     "slug": "2170560",
-     "title": "Blow Out",
+     "slug": "2107995",
+     "title": "Meurtre",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2170560-blow-out/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2107995-meurtre/",
      "status": "now_showing"
     },
     {
-     "slug": "2205636",
-     "title": "In the mood for love",
+     "slug": "2099043",
+     "title": "Quand Harry rencontre Sally",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2205636-in-the-mood-for-love/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2099043-quand-harry-rencontre-sally-la-fin-du-film-culte-a-ete-changee-la-version-originale-n-aurait-pas-plu-au-public/",
      "status": "now_showing"
     },
     {
-     "slug": "2206630",
-     "title": "Apocalypse Now",
+     "slug": "2202140",
+     "title": "Collateral",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2206630-apocalypse-now/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2202140-collateral/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1898273",
+     "title": "Sicario",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/1898273-sicario/",
      "status": "now_showing"
     }
    ]
@@ -5491,7 +5462,7 @@
    "address": "103 boulevard du Montparnasse, 75006 Paris",
    "lat": 48.8424,
    "lng": 2.3289,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -5531,67 +5502,85 @@
     }
    ]
   },
-  "linternaute-98": {
-   "name": "Pathé La Géode",
+  "linternaute-78": {
+   "name": "Archipel",
    "city": "Paris",
-   "brand": "Pathé",
-   "address": "26 avenue Corentin-Cariou, 75019 Paris",
-   "lat": 48.896,
-   "lng": 2.3846,
-   "fetchedAt": "2026-12-28",
+   "brand": "",
+   "address": "17 boulevard de Strasbourg, 75010 Paris",
+   "lat": 48.8705,
+   "lng": 2.3547,
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "10067181",
-     "title": "Dune, troisième partie",
+     "slug": "11311085",
+     "title": "Gruffalo, de père en fils",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
      "status": "now_showing"
     },
     {
-     "slug": "11316785",
-     "title": "Antarctique : Une aventure au coeur de la banquise",
+     "slug": "11299497",
+     "title": "La Gradiva",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316785-antarctique-une-aventure-au-coeur-de-la-banquise/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
      "status": "now_showing"
     },
     {
-     "slug": "8803146",
-     "title": "Deep Sky",
+     "slug": "11299505",
+     "title": "Merci d'être venu",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/8803146-deep-sky/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299505-merci-d-etre-venu/",
      "status": "now_showing"
     },
     {
-     "slug": "11305433",
-     "title": "Volcans : Plongez au coeur du cratère",
+     "slug": "11311777",
+     "title": "La libertad doble",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11305433-volcans-plongez-au-coeur-du-cratere/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311777-la-libertad-doble/",
      "status": "now_showing"
     },
     {
-     "slug": "7253926",
-     "title": "Les baleines bleues : le retour des géants",
+     "slug": "8919485",
+     "title": "Ari",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/7253926-les-baleines-bleues-le-retour-des-geants/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/8919485-ari/",
      "status": "now_showing"
     },
     {
-     "slug": "11032532",
-     "title": "Le Royaume des requins",
+     "slug": "11312963",
+     "title": "Opération Tramway",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11032532-le-royaume-des-requins/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312963-operation-tramway/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11318239",
+     "title": "I'm Still Kind of a Daydreamer",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11318239-i-m-still-kind-of-a-daydreamer/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11045411",
+     "title": "L'Inconnue",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11045411-l-inconnue-c-etait-le-film-le-plus-etrange-de-l-annee-a-cannes-on-n-a-pas-tout-compris/",
      "status": "now_showing"
     }
    ]
@@ -5603,7 +5592,7 @@
    "address": "100 rue Mouffetard, 75005 Paris",
    "lat": 48.8413,
    "lng": 2.3496,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11310321",
@@ -5633,21 +5622,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "10916649",
-     "title": "Notre salut",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2558468",
-     "title": "Si tu tends l'oreille",
+     "slug": "2204218",
+     "title": "La Vie est belle",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2558468-si-tu-tends-l-oreille/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2204218-la-vie-est-belle/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2198946",
+     "title": "Love actually",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2198946-love-actually-vous-ne-le-savez-peut-etre-pas-mais-le-film-culte-de-noel-a-une-suite/",
      "status": "now_showing"
     },
     {
@@ -5670,6 +5659,71 @@
     }
    ]
   },
+  "linternaute-98": {
+   "name": "Pathé La Géode",
+   "city": "Paris",
+   "brand": "Pathé",
+   "address": "26 avenue Corentin-Cariou, 75019 Paris",
+   "lat": 48.896,
+   "lng": 2.3846,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "10067181",
+     "title": "Dune, troisième partie",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11305433",
+     "title": "Volcans : Plongez au coeur du cratère",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11305433-volcans-plongez-au-coeur-du-cratere/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "8803146",
+     "title": "Deep Sky",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/8803146-deep-sky/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11032532",
+     "title": "Le Royaume des requins",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11032532-le-royaume-des-requins/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11316785",
+     "title": "Antarctique : Une aventure au coeur de la banquise",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316785-antarctique-une-aventure-au-coeur-de-la-banquise/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "7253926",
+     "title": "Les baleines bleues : le retour des géants",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/7253926-les-baleines-bleues-le-retour-des-geants/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-86": {
    "name": "Chaplin Denfert",
    "city": "Paris",
@@ -5677,15 +5731,33 @@
    "address": "24 place Denfert-Rochereau, 75014 Paris",
    "lat": 48.8338,
    "lng": 2.3309,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "10916629",
-     "title": "Gabin",
+     "slug": "11309169",
+     "title": "Il faut brûler Maman",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11303117",
+     "title": "Le Noël d'Ernest et Célestine",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310315",
+     "title": "Moulin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310315-moulin/",
      "status": "now_showing"
     },
     {
@@ -5698,30 +5770,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "10916627",
-     "title": "Le Corset",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916627-le-corset/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11311085",
      "title": "Gruffalo, de père en fils",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299497",
-     "title": "La Gradiva",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
      "status": "now_showing"
     },
     {
@@ -5751,7 +5805,7 @@
    "address": "129 avenue des Champs-Elysées, 75008 Paris",
    "lat": 48.8727,
    "lng": 2.2974,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -5780,7 +5834,7 @@
    "address": "6 rue de l'Ecole-de-Médecine, 75006 Paris",
    "lat": 48.8508,
    "lng": 2.3418,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "10916629",
@@ -5789,15 +5843,6 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
      "status": "now_showing"
     },
     {
@@ -5817,6 +5862,15 @@
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10916627-le-corset/",
      "status": "now_showing"
+    },
+    {
+     "slug": "10916649",
+     "title": "Notre salut",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
+     "status": "now_showing"
     }
    ]
   },
@@ -5827,17 +5881,8 @@
    "address": "10 rue Tholozé, 75018 Paris",
    "lat": 48.8861,
    "lng": 2.3354,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
-    {
-     "slug": "11309169",
-     "title": "Il faut brûler Maman",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
-     "status": "now_showing"
-    },
     {
      "slug": "11311083",
      "title": "Un bon petit soldat",
@@ -5848,21 +5893,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "11280742",
+     "title": "Demain je tombe amoureux",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312981",
+     "title": "Fatherland",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "status": "now_showing"
+    },
+    {
      "slug": "10916651",
      "title": "Du fioul dans les artères",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299497",
-     "title": "La Gradiva",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
      "status": "now_showing"
     }
    ]
@@ -5874,7 +5928,7 @@
    "address": "13 rue Victor-Cousin, 75005 Paris",
    "lat": 48.8475,
    "lng": 2.3425,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "8919485",
@@ -5886,21 +5940,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2203824",
-     "title": "Lost in translation",
+     "slug": "2181502",
+     "title": "Gremlins",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2203824-lost-in-translation-que-dit-bob-a-charlotte-a-la-fin-du-film/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2181502-gremlins/",
      "status": "now_showing"
     },
     {
-     "slug": "1899196",
-     "title": "Carol",
+     "slug": "10916637",
+     "title": "Les Eléphants dans la brume",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1899196-carol/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916637-les-elephants-dans-la-brume/",
      "status": "now_showing"
     },
     {
@@ -5914,6 +5968,53 @@
     }
    ]
   },
+  "linternaute-49": {
+   "name": "Le Studio des Ursulines",
+   "city": "Paris",
+   "brand": "",
+   "address": "10 rue des Ursulines, 75005 Paris",
+   "lat": 48.8427,
+   "lng": 2.342,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "11311085",
+     "title": "Gruffalo, de père en fils",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11316761",
+     "title": "Carmen, l'oiseau rebelle",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316761-carmen-l-oiseau-rebelle/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "9067827",
+     "title": "La Petite fanfare de Noël",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/9067827-la-petite-fanfare-de-noel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2672872",
+     "title": "Titina",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2672872-titina/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-51": {
    "name": "Max Linder Panorama",
    "city": "Paris",
@@ -5921,7 +6022,7 @@
    "address": "24 boulevard Poissonnière, 75009 Paris",
    "lat": 48.8714,
    "lng": 2.3449,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "10067181",
@@ -5941,138 +6042,91 @@
    "address": "42 rue Galande, 75005 Paris",
    "lat": 48.8516,
    "lng": 2.3471,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "2193628",
-     "title": "Memento",
+     "slug": "2203824",
+     "title": "Lost in translation",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2193628-memento/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2203824-lost-in-translation-que-dit-bob-a-charlotte-a-la-fin-du-film/",
      "status": "now_showing"
     },
     {
-     "slug": "2190030",
-     "title": "Salo ou les 120 Journées de Sodome",
+     "slug": "2204758",
+     "title": "Mulholland Drive",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2190030-salo-ou-les-120-journees-de-sodome/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2204758-mulholland-drive-vous-n-avez-rien-compris-on-essaie-de-vous-expliquer-le-film-culte-de-david-lynch/",
      "status": "now_showing"
     },
     {
-     "slug": "2090045",
-     "title": "Portier de nuit",
+     "slug": "2169556",
+     "title": "Virgin Suicides",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2090045-portier-de-nuit/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2169556-virgin-suicides/",
      "status": "now_showing"
     }
    ]
   },
-  "linternaute-49": {
-   "name": "Le Studio des Ursulines",
+  "linternaute-1317": {
+   "name": "Espace du Jeu de Paume",
    "city": "Paris",
    "brand": "",
-   "address": "10 rue des Ursulines, 75005 Paris",
-   "lat": 48.8427,
-   "lng": 2.342,
-   "fetchedAt": "2026-12-28",
+   "address": "place de la Concorde, 75001 Paris",
+   "lat": 48.8656,
+   "lng": 2.3212,
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "11316761",
-     "title": "Carmen, l'oiseau rebelle",
+     "slug": "2203512",
+     "title": "West Side Story",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316761-carmen-l-oiseau-rebelle/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2203512-west-side-story/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2083679",
+     "title": "Le Parrain 2",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2083679-le-parrain-2/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2454227",
+     "title": "Wattstax, copie restaurée intégrale inédite",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2454227-wattstax-copie-restauree-integrale-inedite/",
      "status": "now_showing"
     }
    ]
   },
-  "linternaute-94": {
-   "name": "Mac-Mahon",
+  "linternaute-3108": {
+   "name": "Fondation Jérôme Seydoux - Pathé",
    "city": "Paris",
    "brand": "",
-   "address": "5 avenue Mac-Mahon, 75017 Paris",
-   "lat": 48.8755,
-   "lng": 2.2945,
-   "fetchedAt": "2026-12-28",
+   "address": "73 avenue des Gobelins, 75013 Paris",
+   "lat": 48.8334,
+   "lng": 2.3545,
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "2126261",
-     "title": "Le Président",
+     "slug": "2064227",
+     "title": "Le Film du poilu",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2126261-le-president/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11338343",
-     "title": "Elémentaire, mon cher... Lock Holmes",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11338343-elementaire-mon-cher-lock-holmes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11338353",
-     "title": "L'aigle s'est envolé",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11338353-l-aigle-s-est-envole/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2204238",
-     "title": "Les Tontons flingueurs",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2204238-les-tontons-flingueurs/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-1473": {
-   "name": "Cinémathèque française Musée du cinéma",
-   "city": "Paris",
-   "brand": "",
-   "address": "51 rue de Bercy, 75012 Paris",
-   "lat": 48.8368,
-   "lng": 2.3824,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "2167806",
-     "title": "Grizzly Man",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2167806-grizzly-man/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10276275",
-     "title": "Tables séparées",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10276275-tables-separees/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2053813",
-     "title": "La Reine de Broadway",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2053813-la-reine-de-broadway/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2064227-le-film-du-poilu/",
      "status": "now_showing"
     }
    ]
@@ -6084,7 +6138,7 @@
    "address": "36 avenue du Prado, 13006 Marseille",
    "lat": 43.2839,
    "lng": 5.3845,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -6239,7 +6293,7 @@
    "address": "2 boulevard Léon-Bancal, 13011 Marseille",
    "lat": 43.2931,
    "lng": 5.4807,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -6284,15 +6338,6 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311783",
-     "title": "Mon beau-père, ma belle-fille et moi",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
      "status": "now_showing"
     },
     {
@@ -6376,7 +6421,7 @@
    "address": "54 Rue de Chanterac, 13001 Marseille",
    "lat": 43.3128,
    "lng": 5.3701,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -6463,7 +6508,7 @@
      "slug": "11316769",
      "title": "I Play Rocky",
      "rating": "",
-     "language": "VF/VO",
+     "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316769-i-play-rocky/",
      "status": "now_showing"
@@ -6475,6 +6520,15 @@
      "language": "VF/VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/2667702-avengers-doomsday-le-film-se-fait-degommer-par-la-critique-les-realisateurs-ont-un-message-pour-les-fans-de-marvel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10091705",
+     "title": "BTS World Tour \"Arirang\" in Japan : Live viewing",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10091705-bts-world-tour-arirang-in-japan-live-viewing/",
      "status": "now_showing"
     },
     {
@@ -6504,7 +6558,7 @@
    "address": "125 La Canebière, 13001 Marseille",
    "lat": 43.2988,
    "lng": 5.3832,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -6597,6 +6651,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2203888",
+     "title": "Les Quatre Cents Coups",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2203888-les-quatre-cents-coups/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11338359",
      "title": "Jumanji : Bienvenue dans notre monde",
      "rating": "",
@@ -6614,26 +6677,8 @@
    "address": "37 rue Vincent-Scotto, 13001 Marseille",
    "lat": 43.2974,
    "lng": 5.3797,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
-    {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11303117",
-     "title": "Le Noël d'Ernest et Célestine",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
-     "status": "now_showing"
-    },
     {
      "slug": "11311087",
      "title": "Wildwood-la prophétie de la forêt",
@@ -6689,6 +6734,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "11311085",
+     "title": "Gruffalo, de père en fils",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11299497",
      "title": "La Gradiva",
      "rating": "",
@@ -6722,24 +6776,6 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316761-carmen-l-oiseau-rebelle/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11280736",
-     "title": "Barça Zou",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280736-barca-zou/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2204218",
-     "title": "La Vie est belle",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2204218-la-vie-est-belle/",
      "status": "now_showing"
     },
     {
@@ -6797,6 +6833,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "11316763",
+     "title": "Six mois dans la maison rose et bleue",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316763-six-mois-dans-la-maison-rose-et-bleue/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11316773",
      "title": "Une famille de Singapour",
      "rating": "",
@@ -6814,7 +6859,7 @@
    "address": "36 Avenue Maréchal Foch, 13004 Marseille",
    "lat": 43.3004,
    "lng": 5.3999,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311787",
@@ -6924,17 +6969,8 @@
    "address": "100 avenue de Hambourg, 13008 Marseille",
    "lat": 43.2492,
    "lng": 5.3891,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
-    {
-     "slug": "11310305",
-     "title": "Camembert",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
-     "status": "now_showing"
-    },
     {
      "slug": "11311787",
      "title": "Billie à la croisée des mondes",
@@ -6966,9 +7002,18 @@
      "slug": "10067181",
      "title": "Dune, troisième partie",
      "rating": "",
-     "language": "VF",
+     "language": "VF/VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311783",
+     "title": "Mon beau-père, ma belle-fille et moi",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
      "status": "now_showing"
     },
     {
@@ -6999,15 +7044,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "11303119",
-     "title": "L'Affaire Marie-Claire",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303119-l-affaire-marie-claire-ce-qu-on-a-pense-du-film-sur-gisele-halimi-avec-charlotte-gainsbourg/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11303099",
      "title": "Léo le chant des océans",
      "rating": "",
@@ -7017,12 +7053,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "6309909",
-     "title": "Flow, le chat qui n'avait plus peur de l'eau",
+     "slug": "2179168",
+     "title": "Balto, chien loup, héros des neiges",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/6309909-flow-le-chat-qui-n-avait-plus-peur-de-l-eau/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2179168-balto-chien-loup-heros-des-neiges/",
      "status": "now_showing"
     },
     {
@@ -7043,7 +7079,7 @@
    "address": "283 avenue du Prado, 13008 Marseille",
    "lat": 43.2732,
    "lng": 5.3913,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -7064,21 +7100,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11311781",
      "title": "Paper Tiger",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
      "status": "now_showing"
     },
     {
@@ -7110,6 +7146,71 @@
     }
    ]
   },
+  "linternaute-2605": {
+   "name": "Château de la Buzine",
+   "city": "Marseille",
+   "brand": "",
+   "address": "56 Traverse de la Buzine, 13011 Marseille",
+   "lat": 43.2955,
+   "lng": 5.5048,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "11303119",
+     "title": "L'Affaire Marie-Claire",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303119-l-affaire-marie-claire-ce-qu-on-a-pense-du-film-sur-gisele-halimi-avec-charlotte-gainsbourg/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310309",
+     "title": "Le Merveilleux hiver de Tom le chat",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310309-le-merveilleux-hiver-de-tom-le-chat/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311085",
+     "title": "Gruffalo, de père en fils",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11309179",
+     "title": "L'âge d'or",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309179-l-age-d-or/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310329",
+     "title": "Peppa fête Noël",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310329-peppa-fete-noel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310307",
+     "title": "Dernier coup de chapeau pour Capelito",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310307-dernier-coup-de-chapeau-pour-capelito/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-120": {
    "name": "Alhambra",
    "city": "Marseille",
@@ -7117,17 +7218,8 @@
    "address": "2 rue du Cinéma, 13016 Marseille",
    "lat": 43.3606,
    "lng": 5.3303,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
     {
      "slug": "11311781",
      "title": "Paper Tiger",
@@ -7147,12 +7239,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "11315467",
-     "title": "La Ciociara (version restaurée)",
+     "slug": "11311085",
+     "title": "Gruffalo, de père en fils",
      "rating": "",
-     "language": "VO",
+     "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11315467-la-ciociara-version-restauree/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11316761",
+     "title": "Carmen, l'oiseau rebelle",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316761-carmen-l-oiseau-rebelle/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11303099",
+     "title": "Léo le chant des océans",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303099-leo-le-chant-des-oceans/",
      "status": "now_showing"
     }
    ]
@@ -7164,42 +7274,71 @@
    "address": "59 Cours Julien, 13001 Marseille",
    "lat": 43.2936,
    "lng": 5.3837,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "11303117",
-     "title": "Le Noël d'Ernest et Célestine",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916629",
-     "title": "Gabin",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2193920",
-     "title": "Mysterious skin",
+     "slug": "11312977",
+     "title": "Les Horizons disparus",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2193920-mysterious-skin/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312977-les-horizons-disparus/",
      "status": "now_showing"
     },
     {
-     "slug": "9261009",
-     "title": "La brèche de Roland",
+     "slug": "11299505",
+     "title": "Merci d'être venu",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/9261009-la-breche-de-roland/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299505-merci-d-etre-venu/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916649",
+     "title": "Notre salut",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11315471",
+     "title": "Route Algéricaine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11315471-route-algericaine/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-3597": {
+   "name": "Le Gyptis",
+   "city": "Marseille",
+   "brand": "",
+   "address": "136 Rue Loubon, 13003 Marseille",
+   "lat": 43.3127,
+   "lng": 5.3844,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "11303099",
+     "title": "Léo le chant des océans",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303099-leo-le-chant-des-oceans/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11304009",
+     "title": "Petite Casbah",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11304009-petite-casbah/",
      "status": "now_showing"
     }
    ]
@@ -7211,7 +7350,7 @@
    "address": "17 Rue du Docteur Bouchut, Centre commercial La Part-Dieu, 69003 Lyon",
    "lat": 45.7533,
    "lng": 4.8694,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -7235,7 +7374,7 @@
      "slug": "5433313",
      "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
-     "language": "VO",
+     "language": "VF/VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
      "status": "now_showing"
@@ -7411,7 +7550,7 @@
    "address": "43 Rue des Docks, 69009 Lyon",
    "lat": 45.7873,
    "lng": 4.8121,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -7584,7 +7723,7 @@
    "address": "112 Cours Charlemagne, Pôle de loisirs de commerces, 69002 Lyon",
    "lat": 45.7484,
    "lng": 4.8256,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -7671,7 +7810,7 @@
      "slug": "11316769",
      "title": "I Play Rocky",
      "rating": "",
-     "language": "VF",
+     "language": "VF/VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316769-i-play-rocky/",
      "status": "now_showing"
@@ -7730,7 +7869,7 @@
    "address": "80 Quai Charles de Gaulle, Cité Internationale, 69006 Lyon",
    "lat": 45.7845,
    "lng": 4.8522,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11310305",
@@ -7868,21 +8007,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "11338359",
+     "title": "Jumanji : Bienvenue dans notre monde",
+     "rating": "",
+     "language": "VF/VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11338359-jumanji-bienvenue-dans-notre-monde/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11316771",
      "title": "Angry Birds 3-La grande envolée",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316771-angry-birds-3-la-grande-envolee/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11338359",
-     "title": "Jumanji : Bienvenue dans notre monde",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11338359-jumanji-bienvenue-dans-notre-monde/",
      "status": "now_showing"
     }
    ]
@@ -7894,7 +8033,7 @@
    "address": "79 Rue de la République, 69002 Lyon",
    "lat": 45.7587,
    "lng": 4.8349,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -7995,7 +8134,7 @@
    "address": "13 avenue Berthelot, 69007 Lyon",
    "lat": 45.7474,
    "lng": 4.8356,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "10067181",
@@ -8168,7 +8307,7 @@
    "address": "40 rue du Président-Edouard-Herriot, 69001 Lyon",
    "lat": 45.7701,
    "lng": 4.8287,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "10067181",
@@ -8223,15 +8362,6 @@
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316765-roma-elastica/",
      "status": "now_showing"
-    },
-    {
-     "slug": "11320369",
-     "title": "Le Fils idéal",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11320369-le-fils-ideal/",
-     "status": "now_showing"
     }
    ]
   },
@@ -8242,7 +8372,7 @@
    "address": "31 Cours Vitton, 69006 Lyon",
    "lat": 45.7697,
    "lng": 4.853,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -8325,7 +8455,7 @@
    "address": "68 rue Pierre-Corneille, 69003 Lyon",
    "lat": 45.7633,
    "lng": 4.8438,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -8364,6 +8494,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "11280742",
+     "title": "Demain je tombe amoureux",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11311781",
      "title": "Paper Tiger",
      "rating": "",
@@ -8382,15 +8521,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "11310321",
-     "title": "Les braves (Coward)",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11310323",
      "title": "Wild Horse Nine",
      "rating": "",
@@ -8406,15 +8536,6 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10916627-le-corset/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11304007",
-     "title": "Les Misérables",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304007-les-miserables-faut-il-voir-la-nouvelle-adaptation-du-roman-de-victor-hugo-ce-qu-en-disent-les-critiques/",
      "status": "now_showing"
     },
     {
@@ -8453,7 +8574,7 @@
    "address": "12 rue de la Barre, 69002 Lyon",
    "lat": 45.7575,
    "lng": 4.8356,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "10916651",
@@ -8526,6 +8647,15 @@
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316773-une-famille-de-singapour/",
      "status": "now_showing"
+    },
+    {
+     "slug": "2198156",
+     "title": "La Marche de l'Empereur",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2198156-la-marche-de-l-empereur/",
+     "status": "now_showing"
     }
    ]
   },
@@ -8536,8 +8666,26 @@
    "address": "6 rue Joseph-Serlin, 69001 Lyon",
    "lat": 45.7673,
    "lng": 4.835,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
+    {
+     "slug": "11303117",
+     "title": "Le Noël d'Ernest et Célestine",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11280738",
+     "title": "Congo Boy",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
+     "status": "now_showing"
+    },
     {
      "slug": "11312981",
      "title": "Fatherland",
@@ -8548,21 +8696,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "10916627",
-     "title": "Le Corset",
+     "slug": "11083547",
+     "title": "Lucy Lost",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916627-le-corset/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311085",
-     "title": "Gruffalo, de père en fils",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11083547-lucy-lost/",
      "status": "now_showing"
     },
     {
@@ -8583,15 +8722,15 @@
    "address": "18 impasse Saint-Polycarpe, 69001 Lyon",
    "lat": 45.7685,
    "lng": 4.8341,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "10916629",
-     "title": "Gabin",
+     "slug": "11312985",
+     "title": "Mon fils président",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312985-mon-fils-president/",
      "status": "now_showing"
     },
     {
@@ -8604,21 +8743,59 @@
      "status": "now_showing"
     },
     {
-     "slug": "11303991",
-     "title": "Solo Mamma",
+     "slug": "10916649",
+     "title": "Notre salut",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303991-solo-mamma/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
      "status": "now_showing"
     },
     {
-     "slug": "11316763",
-     "title": "Six mois dans la maison rose et bleue",
+     "slug": "11311089",
+     "title": "Nina Roza",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311089-nina-roza/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-136": {
+   "name": "Institut-Lumière",
+   "city": "Lyon",
+   "brand": "",
+   "address": "25 rue du Premier-Film, 69008 Lyon",
+   "lat": 45.745,
+   "lng": 4.8705,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "2204402",
+     "title": "Le Dictateur",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2204402-le-dictateur/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2179842",
+     "title": "Elephant Man",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316763-six-mois-dans-la-maison-rose-et-bleue/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2179842-elephant-man/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2196076",
+     "title": "Coup de foudre à Notting Hill",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2196076-coup-de-foudre-a-notting-hill-avec-qui-hugh-grant-et-julia-roberts-sont-ils-en-couple/",
      "status": "now_showing"
     }
    ]
@@ -8630,7 +8807,7 @@
    "address": "308 avenue Andreï-Sakharov, 69009 Lyon",
    "lat": 45.7884,
    "lng": 4.8006,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311787",
@@ -8651,68 +8828,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11280742",
-     "title": "Demain je tombe amoureux",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280742-demain-je-tombe-amoureux/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11303117",
      "title": "Le Noël d'Ernest et Célestine",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-123": {
-   "name": "Cinéma Bellecombe",
-   "city": "Lyon",
-   "brand": "",
-   "address": "61 rue Inkermann, 69006 Lyon",
-   "lat": 45.7658,
-   "lng": 4.8659,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310309",
-     "title": "Le Merveilleux hiver de Tom le chat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310309-le-merveilleux-hiver-de-tom-le-chat/",
      "status": "now_showing"
     }
    ]
@@ -8724,24 +8845,15 @@
    "address": "77 grande rue de la Croix-Rousse, 69004 Lyon",
    "lat": 45.78,
    "lng": 4.8323,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311781",
-     "title": "Paper Tiger",
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
      "status": "now_showing"
     }
    ]
@@ -8753,7 +8865,7 @@
    "address": "3 place du Président Wilson, 31000 Toulouse",
    "lat": 43.6045,
    "lng": 1.4478,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -8926,13 +9038,13 @@
    "address": "Place Marcel Bouilloux-Lafont, 31000 Toulouse",
    "lat": 43.5718,
    "lng": 1.4791,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
      "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
      "status": "now_showing"
@@ -8986,7 +9098,7 @@
      "slug": "11338359",
      "title": "Jumanji : Bienvenue dans notre monde",
      "rating": "",
-     "language": "VF/VO",
+     "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11338359-jumanji-bienvenue-dans-notre-monde/",
      "status": "now_showing"
@@ -9000,7 +9112,7 @@
    "address": "13 rue Saint-Bernard, 31000 Toulouse",
    "lat": 43.609,
    "lng": 1.444,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311781",
@@ -9009,15 +9121,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311781-paper-tiger/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11303117",
-     "title": "Le Noël d'Ernest et Célestine",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
      "status": "now_showing"
     },
     {
@@ -9048,15 +9151,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "11304827",
-     "title": "Un peu avant minuit",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304827-un-peu-avant-minuit/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11316761",
      "title": "Carmen, l'oiseau rebelle",
      "rating": "",
@@ -9066,12 +9160,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2558468",
-     "title": "Si tu tends l'oreille",
+     "slug": "2202996",
+     "title": "E.T. l'extraterrestre",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2558468-si-tu-tends-l-oreille/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2202996-e-t-l-extraterrestre/",
      "status": "now_showing"
     },
     {
@@ -9112,6 +9206,134 @@
     }
    ]
   },
+  "linternaute-1438": {
+   "name": "American Cosmograph",
+   "city": "Toulouse",
+   "brand": "",
+   "address": "24 rue Montardy, 31000 Toulouse",
+   "lat": 43.604,
+   "lng": 1.4468,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "11309169",
+     "title": "Il faut brûler Maman",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311083",
+     "title": "Un bon petit soldat",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311087",
+     "title": "Wildwood-la prophétie de la forêt",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311087-wildwood-la-prophetie-de-la-foret/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916651",
+     "title": "Du fioul dans les artères",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11306137",
+     "title": "Viendra la révolution",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11306137-viendra-la-revolution/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310307",
+     "title": "Dernier coup de chapeau pour Capelito",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310307-dernier-coup-de-chapeau-pour-capelito/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916649",
+     "title": "Notre salut",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10662288",
+     "title": "La bola negra",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10662288-la-bola-negra/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2193920",
+     "title": "Mysterious skin",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2193920-mysterious-skin/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11316765",
+     "title": "Roma Elastica",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316765-roma-elastica/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11316763",
+     "title": "Six mois dans la maison rose et bleue",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316763-six-mois-dans-la-maison-rose-et-bleue/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11316773",
+     "title": "Une famille de Singapour",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316773-une-famille-de-singapour/",
+     "status": "now_showing"
+    }
+   ]
+  },
   "linternaute-4447": {
    "name": "Utopia Borderouge",
    "city": "Toulouse",
@@ -9119,7 +9341,7 @@
    "address": "59 Avenue Maurice Bourges-Mauroury, 31000 Toulouse",
    "lat": 43.6054,
    "lng": 1.44,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11309169",
@@ -9185,15 +9407,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "10916627",
-     "title": "Le Corset",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916627-le-corset/",
-     "status": "now_showing"
-    },
-    {
      "slug": "10916651",
      "title": "Du fioul dans les artères",
      "rating": "",
@@ -9212,21 +9425,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "11083547",
-     "title": "Lucy Lost",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11083547-lucy-lost/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11316761",
      "title": "Carmen, l'oiseau rebelle",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316761-carmen-l-oiseau-rebelle/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11248136",
+     "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11248136-fini-de-rire-l-humour-politique-au-garde-a-vous/",
      "status": "now_showing"
     },
     {
@@ -9249,67 +9462,22 @@
     }
    ]
   },
-  "linternaute-1438": {
-   "name": "American Cosmograph",
+  "linternaute-140": {
+   "name": "Cinéma le Cratère",
    "city": "Toulouse",
    "brand": "",
-   "address": "24 rue Montardy, 31000 Toulouse",
-   "lat": 43.604,
-   "lng": 1.4468,
-   "fetchedAt": "2026-12-28",
+   "address": "95 Grande Rue Saint Michel, 31000 Toulouse",
+   "lat": 43.5889,
+   "lng": 1.446,
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
+     "slug": "11308401",
+     "title": "Ce qui nous mène à toi",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311087",
-     "title": "Wildwood-la prophétie de la forêt",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311087-wildwood-la-prophetie-de-la-foret/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916651",
-     "title": "Du fioul dans les artères",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11306137",
-     "title": "Viendra la révolution",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11306137-viendra-la-revolution/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11314221",
-     "title": "Everybody Digs Bill Evans",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11314221-everybody-digs-bill-evans/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11308401-ce-qui-nous-mene-a-toi-un-film-bouleversant-sur-le-parcours-de-la-pma-notre-critique/",
      "status": "now_showing"
     },
     {
@@ -9322,104 +9490,48 @@
      "status": "now_showing"
     },
     {
-     "slug": "10662288",
-     "title": "La bola negra",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10662288-la-bola-negra/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2193920",
-     "title": "Mysterious skin",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2193920-mysterious-skin/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11316765",
-     "title": "Roma Elastica",
+     "slug": "11299505",
+     "title": "Merci d'être venu",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316765-roma-elastica/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11299505-merci-d-etre-venu/",
      "status": "now_showing"
     },
     {
-     "slug": "11316763",
-     "title": "Six mois dans la maison rose et bleue",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316763-six-mois-dans-la-maison-rose-et-bleue/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11316773",
-     "title": "Une famille de Singapour",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316773-une-famille-de-singapour/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-140": {
-   "name": "Cinéma le Cratère",
-   "city": "Toulouse",
-   "brand": "",
-   "address": "95 Grande Rue Saint Michel, 31000 Toulouse",
-   "lat": 43.5889,
-   "lng": 1.446,
-   "fetchedAt": "2026-12-28",
-   "films": [
-    {
-     "slug": "11310323",
-     "title": "Wild Horse Nine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11280738",
-     "title": "Congo Boy",
+     "slug": "2558468",
+     "title": "Si tu tends l'oreille",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2558468-si-tu-tends-l-oreille/",
      "status": "now_showing"
     },
     {
-     "slug": "9745030",
-     "title": "Fais-moi un signe",
+     "slug": "11311777",
+     "title": "La libertad doble",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/9745030-fais-moi-un-signe/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311777-la-libertad-doble/",
      "status": "now_showing"
     },
     {
-     "slug": "11304825",
-     "title": "Irish Travellers",
+     "slug": "11315471",
+     "title": "Route Algéricaine",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304825-irish-travellers/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11315471-route-algericaine/",
      "status": "now_showing"
     },
     {
-     "slug": "11316787",
-     "title": "L'Arche de Noé",
+     "slug": "2159579",
+     "title": "Promène-toi donc tout nu!",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316787-l-arche-de-noe/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2159579-promene-toi-donc-tout-nu/",
      "status": "now_showing"
     }
    ]
@@ -9431,13 +9543,13 @@
    "address": "604 Boulevard du Mercantour, 06000 Nice",
    "lat": 43.7273,
    "lng": 7.1893,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
      "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
-     "language": "VF/VO",
+     "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
      "status": "now_showing"
@@ -9446,7 +9558,7 @@
      "slug": "11311787",
      "title": "Billie à la croisée des mondes",
      "rating": "",
-     "language": "VF",
+     "language": "VF/VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
      "status": "now_showing"
@@ -9485,6 +9597,15 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311783-mon-beau-pere-ma-belle-fille-et-moi/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312969",
+     "title": "Claude",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312969-claude/",
      "status": "now_showing"
     },
     {
@@ -9551,6 +9672,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "10091705",
+     "title": "BTS World Tour \"Arirang\" in Japan : Live viewing",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10091705-bts-world-tour-arirang-in-japan-live-viewing/",
+     "status": "now_showing"
+    },
+    {
      "slug": "8384003",
      "title": "Y a-t-il un flic pour sauver le monde ?",
      "rating": "",
@@ -9577,7 +9707,7 @@
    "address": "9 Allée Charles Pasqua, 06000 Nice",
    "lat": 43.7093,
    "lng": 7.2607,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -9673,7 +9803,7 @@
      "slug": "11316771",
      "title": "Angry Birds 3-La grande envolée",
      "rating": "",
-     "language": "VF/VO",
+     "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316771-angry-birds-3-la-grande-envolee/",
      "status": "now_showing"
@@ -9687,7 +9817,7 @@
    "address": "5 boulevard Victor-Hugo, 06000 Nice",
    "lat": 43.6999,
    "lng": 7.2664,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -9806,7 +9936,7 @@
    "address": "31 avenue Jean Médecin, 06000 Nice",
    "lat": 43.702,
    "lng": 7.2669,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11310305",
@@ -9830,9 +9960,18 @@
      "slug": "10067181",
      "title": "Dune, troisième partie",
      "rating": "",
-     "language": "VF/VO",
+     "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10067181-dune-3-pourquoi-le-film-nous-a-decu-critique/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311083",
+     "title": "Un bon petit soldat",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
      "status": "now_showing"
     },
     {
@@ -9866,18 +10005,18 @@
      "slug": "2667702",
      "title": "Avengers 5 : Doomsday",
      "rating": "",
-     "language": "VO",
+     "language": "VF/VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/2667702-avengers-doomsday-le-film-se-fait-degommer-par-la-critique-les-realisateurs-ont-un-message-pour-les-fans-de-marvel/",
      "status": "now_showing"
     },
     {
-     "slug": "11312981",
-     "title": "Fatherland",
+     "slug": "11310319",
+     "title": "Club Kid",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11312981-fatherland/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
      "status": "now_showing"
     },
     {
@@ -9907,7 +10046,7 @@
    "address": "4 rue de Rivoli, 06000 Nice",
    "lat": 43.6961,
    "lng": 7.2586,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311781",
@@ -9919,12 +10058,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11311087",
-     "title": "Wildwood-la prophétie de la forêt",
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311087-wildwood-la-prophetie-de-la-foret/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
      "status": "now_showing"
     },
     {
@@ -9991,6 +10130,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2203554",
+     "title": "Chantons sous la pluie",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2203554-chantons-sous-la-pluie-pourquoi-le-tournage-a-ete-eprouvant-pour-les-acteurs/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11316765",
      "title": "Roma Elastica",
      "rating": "",
@@ -10016,15 +10164,6 @@
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316773-une-famille-de-singapour/",
      "status": "now_showing"
-    },
-    {
-     "slug": "11315467",
-     "title": "La Ciociara (version restaurée)",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11315467-la-ciociara-version-restauree/",
-     "status": "now_showing"
     }
    ]
   },
@@ -10035,7 +10174,7 @@
    "address": "16 place Garibaldi, 06000 Nice",
    "lat": 43.701,
    "lng": 7.2811,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11309169",
@@ -10092,21 +10231,41 @@
      "status": "now_showing"
     },
     {
-     "slug": "2140830",
-     "title": "Le Grinch (2000)",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2140830-le-grinch-2000/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11314775",
      "title": "Le Procès",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11314775-le-proces/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-648": {
+   "name": "Cinémathèque",
+   "city": "Nice",
+   "brand": "",
+   "address": "3 esplanade Kennedy, 06000 Nice",
+   "lat": 43.7068,
+   "lng": 7.2821,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "8931971",
+     "title": "La Légende de Baahubali : l'épopée",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/8931971-la-legende-de-baahubali-l-epopee/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2110017",
+     "title": "Un Jour à New York",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2110017-un-jour-a-new-york/",
      "status": "now_showing"
     }
    ]
@@ -10118,7 +10277,7 @@
    "address": "12 Place du Commerce, 44000 Nantes",
    "lat": 47.2134,
    "lng": -1.5582,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -10255,7 +10414,7 @@
    "address": "3 rue Corneille, 44000 Nantes",
    "lat": 47.2136,
    "lng": -1.5625,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -10348,6 +10507,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "11315471",
+     "title": "Route Algéricaine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11315471-route-algericaine/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11316773",
      "title": "Une famille de Singapour",
      "rating": "",
@@ -10374,7 +10542,7 @@
    "address": "79 boulevard de l'Egalité, 44000 Nantes",
    "lat": 47.2112,
    "lng": -1.5868,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11309169",
@@ -10413,12 +10581,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11303117",
-     "title": "Le Noël d'Ernest et Célestine",
+     "slug": "10916629",
+     "title": "Gabin",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916629-gabin/",
      "status": "now_showing"
     },
     {
@@ -10428,6 +10596,33 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11280738",
+     "title": "Congo Boy",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11312985",
+     "title": "Mon fils président",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312985-mon-fils-president/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311085",
+     "title": "Gruffalo, de père en fils",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
      "status": "now_showing"
     },
     {
@@ -10493,42 +10688,33 @@
    "address": "20 rue Frère-Louis, 44000 Nantes",
    "lat": 47.1954,
    "lng": -1.5384,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
-     "slug": "11311787",
-     "title": "Billie à la croisée des mondes",
+     "slug": "11311083",
+     "title": "Un bon petit soldat",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
      "status": "now_showing"
     },
     {
-     "slug": "11303117",
-     "title": "Le Noël d'Ernest et Célestine",
+     "slug": "11311085",
+     "title": "Gruffalo, de père en fils",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
      "status": "now_showing"
     },
     {
-     "slug": "11280738",
-     "title": "Congo Boy",
+     "slug": "2558468",
+     "title": "Si tu tends l'oreille",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299505",
-     "title": "Merci d'être venu",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299505-merci-d-etre-venu/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2558468-si-tu-tends-l-oreille/",
      "status": "now_showing"
     }
    ]
@@ -10540,13 +10726,13 @@
    "address": "235 rue Georges Méliès, 34000 Montpellier",
    "lat": 43.6044,
    "lng": 3.9154,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
      "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
-     "language": "VF/VO",
+     "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
      "status": "now_showing"
@@ -10606,19 +10792,19 @@
      "status": "now_showing"
     },
     {
-     "slug": "11310321",
-     "title": "Les braves (Coward)",
+     "slug": "11314223",
+     "title": "Le Chat chapeauté",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11314223-le-chat-chapeaute/",
      "status": "now_showing"
     },
     {
      "slug": "11311087",
      "title": "Wildwood-la prophétie de la forêt",
      "rating": "",
-     "language": "VF",
+     "language": "VF/VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11311087-wildwood-la-prophetie-de-la-foret/",
      "status": "now_showing"
@@ -10627,7 +10813,7 @@
      "slug": "11316769",
      "title": "I Play Rocky",
      "rating": "",
-     "language": "VF",
+     "language": "VF/VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316769-i-play-rocky/",
      "status": "now_showing"
@@ -10660,21 +10846,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2493219",
-     "title": "Dune",
+     "slug": "10091705",
+     "title": "BTS World Tour \"Arirang\" in Japan : Live viewing",
      "rating": "",
-     "language": "VF/VO",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2493219-dune-pour-comprendre-le-film-il-y-a-un-vocabulaire-et-un-univers-particulier-a-connaitre-on-vous-explique-tout/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10091705-bts-world-tour-arirang-in-japan-live-viewing/",
      "status": "now_showing"
     },
     {
-     "slug": "8384003",
-     "title": "Y a-t-il un flic pour sauver le monde ?",
+     "slug": "2493219",
+     "title": "Dune",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/8384003-y-a-t-il-un-flic-pour-sauver-le-monde/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2493219-dune-pour-comprendre-le-film-il-y-a-un-vocabulaire-et-un-univers-particulier-a-connaitre-on-vous-explique-tout/",
      "status": "now_showing"
     },
     {
@@ -10684,6 +10870,15 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316771-angry-birds-3-la-grande-envolee/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "8384003",
+     "title": "Y a-t-il un flic pour sauver le monde ?",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/8384003-y-a-t-il-un-flic-pour-sauver-le-monde/",
      "status": "now_showing"
     }
    ]
@@ -10695,22 +10890,13 @@
    "address": "10 Place de la Comédie, 34000 Montpellier",
    "lat": 43.6091,
    "lng": 3.8801,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
-    {
-     "slug": "11313559",
-     "title": "Jupiter",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
-     "status": "now_showing"
-    },
     {
      "slug": "5433313",
      "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
-     "language": "VF/VO",
+     "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
      "status": "now_showing"
@@ -10797,6 +10983,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "11310319",
+     "title": "Club Kid",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "status": "now_showing"
+    },
+    {
      "slug": "8384003",
      "title": "Y a-t-il un flic pour sauver le monde ?",
      "rating": "",
@@ -10814,7 +11009,7 @@
    "address": "5 rue de Verdun, 34000 Montpellier",
    "lat": 43.6077,
    "lng": 3.8803,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -10895,15 +11090,6 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11299497",
-     "title": "La Gradiva",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11299497-la-gradiva/",
      "status": "now_showing"
     },
     {
@@ -10996,17 +11182,8 @@
    "address": "5 avenue du Docteur Pezet, 34000 Montpellier",
    "lat": 43.629,
    "lng": 3.8691,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
-    {
-     "slug": "11309169",
-     "title": "Il faut brûler Maman",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11309169-il-faut-bruler-maman-notre-avis-sur-le-nouveau-film-d-albert-dupontel/",
-     "status": "now_showing"
-    },
     {
      "slug": "11311083",
      "title": "Un bon petit soldat",
@@ -11062,39 +11239,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "11083547",
-     "title": "Lucy Lost",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11083547-lucy-lost/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11306137",
-     "title": "Viendra la révolution",
+     "slug": "11310319",
+     "title": "Club Kid",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11306137-viendra-la-revolution/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
      "status": "now_showing"
     },
     {
-     "slug": "11248136",
-     "title": "Fini de rire ! L'humour politique au garde-à-vous ?",
+     "slug": "11303101",
+     "title": "Shaun le Mouton : La bêêête d'Halloween",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11248136-fini-de-rire-l-humour-politique-au-garde-a-vous/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303101-shaun-le-mouton-la-beeete-d-halloween/",
      "status": "now_showing"
     },
     {
-     "slug": "11311089",
-     "title": "Nina Roza",
+     "slug": "2500581",
+     "title": "La Faille",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311089-nina-roza/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2500581-la-faille/",
      "status": "now_showing"
     },
     {
@@ -11116,12 +11284,86 @@
      "status": "now_showing"
     },
     {
+     "slug": "2047221",
+     "title": "La Femme et le Pantin",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2047221-la-femme-et-le-pantin/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11316763",
      "title": "Six mois dans la maison rose et bleue",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316763-six-mois-dans-la-maison-rose-et-bleue/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-2439": {
+   "name": "Cinéma Nestor Burma",
+   "city": "Montpellier",
+   "brand": "",
+   "address": "2 Rue Marcellin Albert, Quartier Celleneuve, 34000 Montpellier",
+   "lat": 43.6079,
+   "lng": 3.8854,
+   "fetchedAt": "2026-12-29",
+   "films": [
+    {
+     "slug": "11310321",
+     "title": "Les braves (Coward)",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310321-les-braves-coward/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310303",
+     "title": "Malika",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310303-malika/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10916651",
+     "title": "Du fioul dans les artères",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10435888",
+     "title": "La Bataille De Gaulle : L'âge de fer",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10435888-la-bataille-de-gaulle-l-age-de-fer-faut-il-voir-le-blockbuster-historique-a-la-francaise-notre-avis-tranche/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11301841",
+     "title": "Joyeuse jungle !",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11301841-joyeuse-jungle/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "1872033",
+     "title": "L'Hiver féérique",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/1872033-l-hiver-feerique/",
      "status": "now_showing"
     }
    ]
@@ -11133,7 +11375,7 @@
    "address": "25 Avenue du Rhin, 67000 Strasbourg",
    "lat": 48.5731,
    "lng": 7.7639,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -11157,7 +11399,7 @@
      "slug": "5433313",
      "title": "Hunger Games : lever de soleil sur la moisson",
      "rating": "",
-     "language": "VF/VO",
+     "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/5433313-hunger-games-6-lever-de-soleil-sur-la-moisson-ce-dont-il-faut-se-souvenir-avant-de-voir-le-film/",
      "status": "now_showing"
@@ -11396,7 +11638,7 @@
    "address": "17 rue des Francs Bourgeois, 67000 Strasbourg",
    "lat": 48.5818,
    "lng": 7.7464,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "5433313",
@@ -11488,7 +11730,7 @@
    "address": "27 rue du Jeu-des-Enfants, 67000 Strasbourg",
    "lat": 48.5837,
    "lng": 7.7425,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11303117",
@@ -11616,8 +11858,17 @@
    "address": "3 rue des Francs-Bourgeois, 67000 Strasbourg",
    "lat": 48.5826,
    "lng": 7.7459,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
+    {
+     "slug": "2136804",
+     "title": "1984",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2136804-1984/",
+     "status": "now_showing"
+    },
     {
      "slug": "11312977",
      "title": "Les Horizons disparus",
@@ -11628,48 +11879,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "11311777",
-     "title": "La libertad doble",
+     "slug": "2165864",
+     "title": "Les Amants du Pont-Neuf",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2165864-les-amants-du-pont-neuf/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11305453",
+     "title": "Peking Opera Blues (version restaurée)",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311777-la-libertad-doble/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11305453-peking-opera-blues-version-restauree/",
      "status": "now_showing"
     },
     {
-     "slug": "2165974",
-     "title": "Mauvais Sang",
+     "slug": "2075285",
+     "title": "Showgirls",
      "rating": "",
-     "language": "VF",
+     "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2165974-mauvais-sang/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2200048",
-     "title": "Le Pôle Express",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2200048-le-pole-express/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2186796",
-     "title": "Pola X",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2186796-pola-x/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2144044",
-     "title": "Anastasia",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2144044-anastasia/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2075285-showgirls/",
      "status": "now_showing"
     },
     {
@@ -11682,30 +11915,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "1999929",
-     "title": "Barfly",
+     "slug": "2168660",
+     "title": "The Big Lebowski",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1999929-barfly/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2168660-the-big-lebowski/",
      "status": "now_showing"
     },
     {
-     "slug": "1835657",
-     "title": "How to Talk to Girls at Parties",
+     "slug": "2668522",
+     "title": "Ernest et Célestine: Le Voyage en Charabie",
      "rating": "",
-     "language": "VO",
+     "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1835657-how-to-talk-to-girls-at-parties/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2670372",
-     "title": "Aller jamais retour",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2670372-aller-jamais-retour/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2668522-ernest-et-celestine-le-voyage-en-charabie/",
      "status": "now_showing"
     }
    ]
@@ -11717,7 +11941,7 @@
    "address": "13 Rue Georges Bonnac, 33000 Bordeaux",
    "lat": 44.8405,
    "lng": -0.5819,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -11726,6 +11950,15 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11313559-jupiter/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310305",
+     "title": "Camembert",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310305-camembert/",
      "status": "now_showing"
     },
     {
@@ -11882,15 +12115,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "11316761",
-     "title": "Carmen, l'oiseau rebelle",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316761-carmen-l-oiseau-rebelle/",
-     "status": "now_showing"
-    },
-    {
      "slug": "10662288",
      "title": "La bola negra",
      "rating": "",
@@ -11926,7 +12150,7 @@
    "address": "7 Quai de Queyries, 33000 Bordeaux",
    "lat": 44.8416,
    "lng": -0.5621,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -12090,7 +12314,7 @@
    "address": "6 Rue Feneton, 33000 Bordeaux",
    "lat": 44.8375,
    "lng": -0.5874,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -12236,7 +12460,7 @@
    "address": "5 place Camille-Jullian, 33000 Bordeaux",
    "lat": 44.8392,
    "lng": -0.5724,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311781",
@@ -12254,6 +12478,15 @@
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310323",
+     "title": "Wild Horse Nine",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310323-wild-horse-nine/",
      "status": "now_showing"
     },
     {
@@ -12275,21 +12508,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "11312975",
+     "title": "Behemoth !",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11312975-behemoth/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11304827",
      "title": "Un peu avant minuit",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11304827-un-peu-avant-minuit/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916627",
-     "title": "Le Corset",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916627-le-corset/",
      "status": "now_showing"
     },
     {
@@ -12302,12 +12535,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "11310319",
-     "title": "Club Kid",
+     "slug": "11083547",
+     "title": "Lucy Lost",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11083547-lucy-lost/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11306137",
+     "title": "Viendra la révolution",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310319-club-kid/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11306137-viendra-la-revolution/",
      "status": "now_showing"
     },
     {
@@ -12329,21 +12571,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "10916649",
-     "title": "Notre salut",
+     "slug": "2500581",
+     "title": "La Faille",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916649-notre-salut/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2167354",
-     "title": "L'Espoir",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2167354-l-espoir/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2500581-la-faille/",
      "status": "now_showing"
     },
     {
@@ -12383,30 +12616,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "11315471",
-     "title": "Route Algéricaine",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11315471-route-algericaine/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11316775",
      "title": "The Baltimorons-Noël à Baltimore",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11316775-the-baltimorons-noel-a-baltimore/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11316763",
-     "title": "Six mois dans la maison rose et bleue",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11316763-six-mois-dans-la-maison-rose-et-bleue/",
      "status": "now_showing"
     },
     {
@@ -12427,7 +12642,7 @@
    "address": "40 rue de Béthune, 59000 Lille",
    "lat": 50.634,
    "lng": 3.0633,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -12538,15 +12753,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "1845447",
-     "title": "La La Land",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1845447-la-la-land-emma-stone-et-ryan-gosling-chantent-ils-vraiment-dans-le-film/",
-     "status": "now_showing"
-    },
-    {
      "slug": "11338359",
      "title": "Jumanji : Bienvenue dans notre monde",
      "rating": "",
@@ -12573,7 +12779,7 @@
    "address": "54 rue de Béthune, 59000 Lille",
    "lat": 50.6335,
    "lng": 3.063,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311087",
@@ -12648,6 +12854,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "11316763",
+     "title": "Six mois dans la maison rose et bleue",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11316763-six-mois-dans-la-maison-rose-et-bleue/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11316773",
      "title": "Une famille de Singapour",
      "rating": "",
@@ -12674,7 +12889,7 @@
    "address": "26 Rue des Ponts de Comines, 59000 Lille",
    "lat": 50.6366,
    "lng": 3.067,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311083",
@@ -12775,7 +12990,7 @@
    "address": "12 Rue Yvonne Jean Haffen, 35000 Rennes",
    "lat": 48.1062,
    "lng": -1.6754,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11313559",
@@ -12930,7 +13145,7 @@
    "address": "29 rue d'Antrain, 35000 Rennes",
    "lat": 48.1161,
    "lng": -1.6789,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11314215",
@@ -13049,7 +13264,7 @@
    "address": "1 rue Saint-Hélier, 35000 Rennes",
    "lat": 48.1078,
    "lng": -1.6724,
-   "fetchedAt": "2026-12-28",
+   "fetchedAt": "2026-12-29",
    "films": [
     {
      "slug": "11311083",
@@ -13061,21 +13276,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "11303117",
+     "title": "Le Noël d'Ernest et Célestine",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11303117-le-noel-d-ernest-et-celestine/",
+     "status": "now_showing"
+    },
+    {
      "slug": "11313557",
      "title": "Mariage au goût d'orange",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/11313557-mariage-au-gout-d-orange/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310307",
-     "title": "Dernier coup de chapeau pour Capelito",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310307-dernier-coup-de-chapeau-pour-capelito/",
      "status": "now_showing"
     },
     {
@@ -13098,40 +13313,125 @@
     }
    ]
   },
-  "linternaute-1317": {
-   "name": "Espace du Jeu de Paume",
+  "linternaute-94": {
+   "name": "Mac-Mahon",
    "city": "Paris",
    "brand": "",
-   "address": "place de la Concorde, 75001 Paris",
-   "lat": 48.8656,
-   "lng": 2.3212,
-   "fetchedAt": "2026-12-27",
+   "address": "5 avenue Mac-Mahon, 75017 Paris",
+   "lat": 48.8755,
+   "lng": 2.2945,
+   "fetchedAt": "2026-12-28",
    "films": [
     {
-     "slug": "2203512",
-     "title": "West Side Story",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2203512-west-side-story/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916659",
-     "title": "La Vie en relief-Jacques Henri Lartigue",
+     "slug": "2126261",
+     "title": "Le Président",
      "rating": "",
      "language": "VF",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916659-la-vie-en-relief-jacques-henri-lartigue/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2126261-le-president/",
      "status": "now_showing"
     },
     {
-     "slug": "2454227",
-     "title": "Wattstax, copie restaurée intégrale inédite",
+     "slug": "11338343",
+     "title": "Elémentaire, mon cher... Lock Holmes",
      "rating": "",
      "language": "VO",
      "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2454227-wattstax-copie-restauree-integrale-inedite/",
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11338343-elementaire-mon-cher-lock-holmes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11338353",
+     "title": "L'aigle s'est envolé",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11338353-l-aigle-s-est-envole/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2204238",
+     "title": "Les Tontons flingueurs",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2204238-les-tontons-flingueurs/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-1473": {
+   "name": "Cinémathèque française Musée du cinéma",
+   "city": "Paris",
+   "brand": "",
+   "address": "51 rue de Bercy, 75012 Paris",
+   "lat": 48.8368,
+   "lng": 2.3824,
+   "fetchedAt": "2026-12-28",
+   "films": [
+    {
+     "slug": "2167806",
+     "title": "Grizzly Man",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2167806-grizzly-man/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "10276275",
+     "title": "Tables séparées",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/10276275-tables-separees/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2053813",
+     "title": "La Reine de Broadway",
+     "rating": "",
+     "language": "VO",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/2053813-la-reine-de-broadway/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "linternaute-123": {
+   "name": "Cinéma Bellecombe",
+   "city": "Lyon",
+   "brand": "",
+   "address": "61 rue Inkermann, 69006 Lyon",
+   "lat": 45.7658,
+   "lng": 4.8659,
+   "fetchedAt": "2026-12-28",
+   "films": [
+    {
+     "slug": "11311787",
+     "title": "Billie à la croisée des mondes",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311787-billie-a-la-croisee-des-mondes/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11311083",
+     "title": "Un bon petit soldat",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "11310309",
+     "title": "Le Merveilleux hiver de Tom le chat",
+     "rating": "",
+     "language": "VF",
+     "releaseDate": null,
+     "url": "https://www.linternaute.com/cinema/tous-les-films/11310309-le-merveilleux-hiver-de-tom-le-chat/",
      "status": "now_showing"
     }
    ]
@@ -13199,205 +13499,6 @@
      "language": "VO",
      "releaseDate": null,
      "url": "https://www.linternaute.com/cinema/tous-les-films/2172304-histoire-de-fantomes-chinois/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-2605": {
-   "name": "Château de la Buzine",
-   "city": "Marseille",
-   "brand": "",
-   "address": "56 Traverse de la Buzine, 13011 Marseille",
-   "lat": 43.2955,
-   "lng": 5.5048,
-   "fetchedAt": "2026-12-27",
-   "films": [
-    {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310309",
-     "title": "Le Merveilleux hiver de Tom le chat",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310309-le-merveilleux-hiver-de-tom-le-chat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11311085",
-     "title": "Gruffalo, de père en fils",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311085-gruffalo-de-pere-en-fils/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11310329",
-     "title": "Peppa fête Noël",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11310329-peppa-fete-noel/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-136": {
-   "name": "Institut-Lumière",
-   "city": "Lyon",
-   "brand": "",
-   "address": "25 rue du Premier-Film, 69008 Lyon",
-   "lat": 45.745,
-   "lng": 4.8705,
-   "fetchedAt": "2026-12-27",
-   "films": [
-    {
-     "slug": "2204218",
-     "title": "La Vie est belle",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2204218-la-vie-est-belle/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "6467891",
-     "title": "Il faut sauver Noël",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/6467891-il-faut-sauver-noel/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2203610",
-     "title": "Seven",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2203610-seven/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2199234",
-     "title": "Ocean's Eleven",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2199234-ocean-s-eleven/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-648": {
-   "name": "Cinémathèque",
-   "city": "Nice",
-   "brand": "",
-   "address": "3 esplanade Kennedy, 06000 Nice",
-   "lat": 43.7068,
-   "lng": 7.2821,
-   "fetchedAt": "2026-12-27",
-   "films": [
-    {
-     "slug": "2205562",
-     "title": "Secrets et mensonges",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2205562-secrets-et-mensonges/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2175630",
-     "title": "Un Américain à Paris",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/2175630-un-americain-a-paris/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-2439": {
-   "name": "Cinéma Nestor Burma",
-   "city": "Montpellier",
-   "brand": "",
-   "address": "2 Rue Marcellin Albert, Quartier Celleneuve, 34000 Montpellier",
-   "lat": 43.6079,
-   "lng": 3.8854,
-   "fetchedAt": "2026-12-27",
-   "films": [
-    {
-     "slug": "11311083",
-     "title": "Un bon petit soldat",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11311083-un-bon-petit-soldat/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11280738",
-     "title": "Congo Boy",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11280738-congo-boy/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11304827",
-     "title": "Un peu avant minuit",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11304827-un-peu-avant-minuit/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "10916651",
-     "title": "Du fioul dans les artères",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/10916651-du-fioul-dans-les-arteres/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "11301841",
-     "title": "Joyeuse jungle !",
-     "rating": "",
-     "language": "VO",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/11301841-joyeuse-jungle/",
-     "status": "now_showing"
-    }
-   ]
-  },
-  "linternaute-3108": {
-   "name": "Fondation Jérôme Seydoux - Pathé",
-   "city": "Paris",
-   "brand": "",
-   "address": "73 avenue des Gobelins, 75013 Paris",
-   "lat": 48.8334,
-   "lng": 2.3545,
-   "fetchedAt": "2026-12-26",
-   "films": [
-    {
-     "slug": "1817793",
-     "title": "Point ne tueras",
-     "rating": "",
-     "language": "VF",
-     "releaseDate": null,
-     "url": "https://www.linternaute.com/cinema/tous-les-films/1817793-point-ne-tueras/",
      "status": "now_showing"
     }
    ]

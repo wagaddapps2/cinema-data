@@ -1,17 +1,35 @@
 {
- "updatedAt": "2026-12-28T15:38:49.289Z",
+ "updatedAt": "2026-12-29T01:31:11.003Z",
  "territory": "OM",
  "cinemas": {
   "elcinema-om": {
    "name": "Cinemas in Oman",
    "films": [
     {
-     "slug": "2103109",
-     "title": "Athimanoharam",
+     "slug": "2103307",
+     "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-29",
+     "url": "https://elcinema.com/en/work/2103307/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097128",
+     "title": "King",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103109/",
+     "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103288",
+     "title": "Al Oyoon Al Sahera",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2103288/",
      "status": "now_showing"
     },
     {
@@ -33,21 +51,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103288",
-     "title": "Al Oyoon Al Sahera",
+     "slug": "2103109",
+     "title": "Athimanoharam",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103288/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2097128/",
+     "url": "https://elcinema.com/en/work/2103109/",
      "status": "now_showing"
     },
     {
@@ -60,21 +69,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103965",
-     "title": "Dada",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2103965/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2098162",
      "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103965",
+     "title": "Dada",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2103965/",
      "status": "now_showing"
     },
     {
@@ -480,15 +489,6 @@
      "language": "",
      "releaseDate": "2027-03-11",
      "url": "https://elcinema.com/en/work/2103230/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103307",
-     "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103307/",
      "status": "coming_soon"
     },
     {
