@@ -1,19 +1,10 @@
 {
- "updatedAt": "2026-12-29T01:31:08.946Z",
+ "updatedAt": "2026-12-29T14:36:09.069Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
    "name": "Cinemas in Qatar",
    "films": [
-    {
-     "slug": "2103965",
-     "title": "Dada",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103965/",
-     "status": "now_showing"
-    },
     {
      "slug": "2098170",
      "title": "The Angry Birds Movie 3",
@@ -24,21 +15,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103965",
+     "title": "Dada",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2103965/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103847",
      "title": "Thagappan",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2103847/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -57,6 +48,15 @@
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -84,6 +84,15 @@
      "language": "",
      "releaseDate": "2026-12-15",
      "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101650",
+     "title": "Monster Mia",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2101650/",
      "status": "now_showing"
     },
     {
@@ -361,7 +370,7 @@
      "title": "Pendulum",
      "rating": "",
      "language": "",
-     "releaseDate": "2027-01-01",
+     "releaseDate": "2026-12-31",
      "url": "https://elcinema.com/en/work/2099951/",
      "status": "coming_soon"
     },

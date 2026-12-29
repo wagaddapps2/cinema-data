@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T01:29:38.068Z",
+ "updatedAt": "2026-12-29T14:34:34.063Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -339,12 +339,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "chickenhare-and-the-secret-of-the-groundhog",
+     "title": "Chickenhare and the Secret of the Groundhog",
+     "rating": "PG",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/chickenhare-and-the-secret-of-the-groundhog/en",
+     "status": "now_showing"
+    },
+    {
      "slug": "king-hindi",
      "title": "KING (HINDI)",
      "rating": "R15",
      "language": "",
      "releaseDate": null,
      "url": "https://kw.grandcinemasme.com/movie/king-hindi/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "paradise-lost",
+     "title": "PARADISE LOST",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/paradise-lost/en",
+     "status": "now_showing"
+    },
+    {
+     "slug": "the-night-driver",
+     "title": "The Night Driver",
+     "rating": "R15",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://kw.grandcinemasme.com/movie/the-night-driver/en",
      "status": "now_showing"
     },
     {
@@ -574,15 +601,6 @@
    "name": "Ozone Cinemas Khaitan",
    "films": [
     {
-     "slug": "asareeri-tamil",
-     "title": "Asareeri",
-     "rating": "R15",
-     "language": "Tamil",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/asareeri-tamil",
-     "status": "now_showing"
-    },
-    {
      "slug": "king-hindi",
      "title": "King",
      "rating": "R15",
@@ -625,6 +643,15 @@
      "language": "Tamil",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/irandu-vaanam-tamil",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "asareeri-tamil",
+     "title": "Asareeri",
+     "rating": "R15",
+     "language": "Tamil",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/asareeri-tamil",
      "status": "coming_soon"
     },
     {
@@ -1259,24 +1286,6 @@
    "name": "Cinescape 360",
    "films": [
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
      "rating": "",
@@ -1313,6 +1322,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
@@ -1346,6 +1364,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103109/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096404/",
      "status": "now_showing"
     }
    ]
@@ -1640,21 +1667,21 @@
    "name": "Cinescape Assima",
    "films": [
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -1667,21 +1694,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097128",
      "title": "King",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2102003/",
      "status": "now_showing"
     },
     {
