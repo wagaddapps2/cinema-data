@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-29T14:36:04.098Z",
+ "updatedAt": "2026-12-29T23:07:55.936Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
+    {
+     "slug": "2100677",
+     "title": "Mamsos",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-30",
+     "url": "https://elcinema.com/en/work/2100677/",
+     "status": "now_showing"
+    },
     {
      "slug": "2098170",
      "title": "The Angry Birds Movie 3",
@@ -15,21 +24,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103123",
      "title": "Al Deif Rakam 11",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2103123/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -105,21 +114,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099110",
-     "title": "Hexed",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2101718",
      "title": "You Can See Everything",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
      "url": "https://elcinema.com/en/work/2101718/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-26",
+     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -147,6 +156,15 @@
      "language": "",
      "releaseDate": "2026-11-19",
      "url": "https://elcinema.com/en/work/2101989/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102893",
+     "title": "Al Baraneya",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-13",
+     "url": "https://elcinema.com/en/work/2102893/",
      "status": "now_showing"
     },
     {
@@ -240,15 +258,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100677",
-     "title": "Mamsos",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-30",
-     "url": "https://elcinema.com/en/work/2100677/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2079268",
      "title": "Lords of War",
      "rating": "",
@@ -325,7 +334,7 @@
      "title": "Pendulum",
      "rating": "",
      "language": "",
-     "releaseDate": "2027-01-01",
+     "releaseDate": "2026-12-31",
      "url": "https://elcinema.com/en/work/2099951/",
      "status": "coming_soon"
     },
