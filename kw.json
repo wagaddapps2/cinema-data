@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T23:06:11.565Z",
+ "updatedAt": "2026-12-30T04:58:59.965Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -1286,6 +1286,24 @@
    "name": "Cinescape 360",
    "films": [
     {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
      "rating": "",
@@ -1322,15 +1340,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
@@ -1364,15 +1373,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103109/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096404/",
      "status": "now_showing"
     }
    ]
@@ -1667,21 +1667,21 @@
    "name": "Cinescape Assima",
    "films": [
     {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097036/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2098162",
      "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097036/",
      "status": "now_showing"
     },
     {

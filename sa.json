@@ -1,10 +1,28 @@
 {
- "updatedAt": "2026-12-29T23:07:59.679Z",
+ "updatedAt": "2026-12-30T05:00:30.496Z",
  "territory": "SA",
  "cinemas": {
   "elcinema-sa": {
    "name": "Cinemas in Saudi Arabia",
    "films": [
+    {
+     "slug": "2104340",
+     "title": "Paradise Lost",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-30",
+     "url": "https://elcinema.com/en/work/2104340/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103101",
+     "title": "Irandu Vaanam",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-30",
+     "url": "https://elcinema.com/en/work/2103101/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103307",
      "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
@@ -12,33 +30,6 @@
      "language": "",
      "releaseDate": "2026-12-29",
      "url": "https://elcinema.com/en/work/2103307/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2097128/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103847",
-     "title": "Thagappan",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103847/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2051308",
-     "title": "The King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2051308/",
      "status": "now_showing"
     },
     {
@@ -51,6 +42,24 @@
      "status": "now_showing"
     },
     {
+     "slug": "2051308",
+     "title": "The King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2051308/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103847",
+     "title": "Thagappan",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2103847/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097507",
      "title": "Artificial",
      "rating": "",
@@ -60,12 +69,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098170/",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -78,12 +96,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098162/",
+     "url": "https://elcinema.com/en/work/2098170/",
      "status": "now_showing"
     },
     {
@@ -123,15 +141,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2046784",
-     "title": "The Killing of a Sacred Deer",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-03",
-     "url": "https://elcinema.com/en/work/2046784/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
      "rating": "",
@@ -141,12 +150,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2096575",
-     "title": "Paper Tiger",
+     "slug": "2046784",
+     "title": "The Killing of a Sacred Deer",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2096575/",
+     "releaseDate": "2026-12-03",
+     "url": "https://elcinema.com/en/work/2046784/",
      "status": "now_showing"
     },
     {
@@ -156,6 +165,15 @@
      "language": "",
      "releaseDate": "2026-11-25",
      "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096575",
+     "title": "Paper Tiger",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2096575/",
      "status": "now_showing"
     },
     {
@@ -528,15 +546,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2103101",
-     "title": "Irandu Vaanam",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103101/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2103110",
      "title": "Voice Message",
      "rating": "",
@@ -705,15 +714,6 @@
      "language": "",
      "releaseDate": "2027-01-07",
      "url": "https://elcinema.com/en/work/2104095/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2104340",
-     "title": "Paradise Lost",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2104340/",
      "status": "coming_soon"
     },
     {
