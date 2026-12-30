@@ -1,10 +1,37 @@
 {
- "updatedAt": "2026-12-30T13:42:32.549Z",
+ "updatedAt": "2026-12-30T23:17:45.304Z",
  "territory": "EG",
  "cinemas": {
   "elcinema-eg": {
    "name": "Cinemas in Egypt",
    "films": [
+    {
+     "slug": "2103227",
+     "title": "Scorpion",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2103227/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099951",
+     "title": "Pendulum",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2099951/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101650",
+     "title": "Monster Mia",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2101650/",
+     "status": "now_showing"
+    },
     {
      "slug": "2100677",
      "title": "Mamsos",
@@ -12,24 +39,6 @@
      "language": "",
      "releaseDate": "2026-12-30",
      "url": "https://elcinema.com/en/work/2100677/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103123",
-     "title": "Al Deif Rakam 11",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103123/",
      "status": "now_showing"
     },
     {
@@ -42,12 +51,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103123",
+     "title": "Al Deif Rakam 11",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2103123/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097128",
      "title": "King",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2102003/",
      "status": "now_showing"
     },
     {
@@ -78,15 +105,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101205",
-     "title": "Bury the Devil",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2101205/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103599",
      "title": "Grin",
      "rating": "",
@@ -96,21 +114,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097394",
-     "title": "Focker In-Law",
+     "slug": "2101205",
+     "title": "Bury the Devil",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2097394/",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2101205/",
      "status": "now_showing"
     },
     {
-     "slug": "2096575",
-     "title": "Paper Tiger",
+     "slug": "2099110",
+     "title": "Hexed",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2096575/",
+     "url": "https://elcinema.com/en/work/2099110/",
      "status": "now_showing"
     },
     {
@@ -123,12 +141,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099110",
-     "title": "Hexed",
+     "slug": "2097394",
+     "title": "Focker In-Law",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-26",
-     "url": "https://elcinema.com/en/work/2099110/",
+     "url": "https://elcinema.com/en/work/2097394/",
      "status": "now_showing"
     },
     {
@@ -267,15 +285,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2096915",
-     "title": "Chickenhare and the Secret of the Groundhog",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096915/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2097666",
      "title": "The Beekeeper 2",
      "rating": "",
@@ -408,15 +417,6 @@
      "language": "",
      "releaseDate": "2027-01-29",
      "url": "https://elcinema.com/en/work/2103866/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2103967",
-     "title": "Frostbite",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103967/",
      "status": "coming_soon"
     }
    ]

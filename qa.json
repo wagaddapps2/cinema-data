@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-30T13:42:36.735Z",
+ "updatedAt": "2026-12-30T23:17:48.300Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
    "name": "Cinemas in Qatar",
    "films": [
+    {
+     "slug": "2104093",
+     "title": "2nd Miracle in Cell No. 7",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2104093/",
+     "status": "now_showing"
+    },
     {
      "slug": "2098170",
      "title": "The Angry Birds Movie 3",
@@ -12,24 +21,6 @@
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2098170/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103965",
-     "title": "Dada",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103965/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103847",
-     "title": "Thagappan",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103847/",
      "status": "now_showing"
     },
     {
@@ -60,15 +51,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2102003",
-     "title": "A Mouse Hunt for Christmas",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-20",
-     "url": "https://elcinema.com/en/work/2102003/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
@@ -87,48 +69,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101650",
-     "title": "Monster Mia",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2101650/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099776",
-     "title": "Violent Night 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-02",
-     "url": "https://elcinema.com/en/work/2099776/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-25",
      "url": "https://elcinema.com/en/work/2099110/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095116",
-     "title": "The Hunger Games: Sunrise on the Reaping",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -147,24 +93,6 @@
      "language": "",
      "releaseDate": "2026-11-05",
      "url": "https://elcinema.com/en/work/2095318/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2095765",
-     "title": "Spider-Man: Brand New Day - Extended Footage",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-07-29",
-     "url": "https://elcinema.com/en/work/2095765/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098251",
-     "title": "Curly Burly",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-02-05",
-     "url": "https://elcinema.com/en/work/2098251/",
      "status": "now_showing"
     },
     {
@@ -219,15 +147,6 @@
      "language": "",
      "releaseDate": "2027-02-12",
      "url": "https://elcinema.com/en/work/2096022/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2096915",
-     "title": "Chickenhare and the Secret of the Groundhog",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096915/",
      "status": "coming_soon"
     },
     {
@@ -384,6 +303,15 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2101358",
+     "title": "Josephine",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2101358/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2101516",
      "title": "The Further Mis-Adventures of Cliff Booth",
      "rating": "",
@@ -519,15 +447,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2103967",
-     "title": "Frostbite",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103967/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2103969",
      "title": "SB19 Wakas at Simula: The Trilogy Concert Finale in Cinemas",
      "rating": "",
@@ -582,21 +501,21 @@
      "status": "coming_soon"
     },
     {
+     "slug": "2104079",
+     "title": "Operation Tral",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-22",
+     "url": "https://elcinema.com/en/work/2104079/",
+     "status": "coming_soon"
+    },
+    {
      "slug": "2104080",
      "title": "The Young People",
      "rating": "",
      "language": "",
      "releaseDate": "2027-08-20",
      "url": "https://elcinema.com/en/work/2104080/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2104093",
-     "title": "2nd Miracle in Cell No. 7",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2104093/",
      "status": "coming_soon"
     },
     {
@@ -642,6 +561,24 @@
      "language": "",
      "releaseDate": "2027-01-08",
      "url": "https://elcinema.com/en/work/2104347/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2107305",
+     "title": "VISA - Vintara Saradaga",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-01",
+     "url": "https://elcinema.com/en/work/2107305/",
+     "status": "coming_soon"
+    },
+    {
+     "slug": "2107328",
+     "title": "Timur",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2107328/",
      "status": "coming_soon"
     }
    ]
