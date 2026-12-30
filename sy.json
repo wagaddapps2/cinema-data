@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-30T05:00:34.908Z",
+ "updatedAt": "2026-12-30T13:42:41.282Z",
  "territory": "SY",
  "cinemas": {
   "elcinema-sy": {
    "name": "Cinemas in Syria",
    "films": [
+    {
+     "slug": "2058535",
+     "title": "A Boy Called Christmas",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-30",
+     "url": "https://elcinema.com/en/work/2058535/",
+     "status": "now_showing"
+    },
     {
      "slug": "2095318",
      "title": "The Cat in the Hat",
@@ -12,6 +21,15 @@
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2095318/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2104359",
+     "title": "You Can't Leave",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2104359/",
      "status": "now_showing"
     },
     {
@@ -33,12 +51,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2104359",
-     "title": "You Can't Leave",
+     "slug": "2104335",
+     "title": "Al Ganb Al Akher Mn Al Shams",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2104359/",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2104335/",
      "status": "now_showing"
     },
     {
@@ -57,6 +75,15 @@
      "language": "",
      "releaseDate": "2026-11-12",
      "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2067535",
+     "title": "Cinderella",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2024-07-18",
+     "url": "https://elcinema.com/en/work/2067535/",
      "status": "now_showing"
     },
     {

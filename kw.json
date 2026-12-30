@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T04:58:59.965Z",
+ "updatedAt": "2026-12-30T13:41:05.772Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -22,19 +22,19 @@
      "status": "now_showing"
     },
     {
-     "slug": "dune-part-three",
-     "title": "Dune: Part Three",
-     "rating": "R15",
-     "language": "English",
-     "url": "https://kwt.voxcinemas.com/movies/dune-part-three",
-     "status": "now_showing"
-    },
-    {
      "slug": "jumanji-open-world",
      "title": "Jumanji: Open World",
      "rating": "PG12",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/jumanji-open-world",
+     "status": "now_showing"
+    },
+    {
+     "slug": "dune-part-three",
+     "title": "Dune: Part Three",
+     "rating": "R15",
+     "language": "English",
+     "url": "https://kwt.voxcinemas.com/movies/dune-part-three",
      "status": "now_showing"
     },
     {
@@ -54,14 +54,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "hadoota-arabic",
-     "title": "Hadoota",
-     "rating": "PG12",
-     "language": "Arabic",
-     "url": "https://kwt.voxcinemas.com/movies/hadoota-arabic",
-     "status": "now_showing"
-    },
-    {
      "slug": "al-oyoon-al-sahera-arabic",
      "title": "Al Oyoon Al Sahera",
      "rating": "R15",
@@ -70,11 +62,19 @@
      "status": "now_showing"
     },
     {
-     "slug": "athimanoharam-malayalam",
-     "title": "Athimanoharam",
-     "rating": "R18",
-     "language": "Malayalam",
-     "url": "https://kwt.voxcinemas.com/movies/athimanoharam-malayalam",
+     "slug": "hadoota-arabic",
+     "title": "Hadoota",
+     "rating": "PG12",
+     "language": "Arabic",
+     "url": "https://kwt.voxcinemas.com/movies/hadoota-arabic",
+     "status": "now_showing"
+    },
+    {
+     "slug": "paradise-lost-korean",
+     "title": "Paradise Lost",
+     "rating": "R15",
+     "language": "Korean",
+     "url": "https://kwt.voxcinemas.com/movies/paradise-lost-korean",
      "status": "now_showing"
     },
     {
@@ -107,14 +107,6 @@
      "rating": "R15",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/night-driver",
-     "status": "now_showing"
-    },
-    {
-     "slug": "paradise-lost-korean",
-     "title": "Paradise Lost",
-     "rating": "R15",
-     "language": "Korean",
-     "url": "https://kwt.voxcinemas.com/movies/paradise-lost-korean",
      "status": "now_showing"
     },
     {
@@ -601,6 +593,15 @@
    "name": "Ozone Cinemas Khaitan",
    "films": [
     {
+     "slug": "irandu-vaanam-tamil",
+     "title": "Irandu Vaanam",
+     "rating": "PG12",
+     "language": "Tamil",
+     "releaseDate": null,
+     "url": "https://www.ozonecinema.com/movies/irandu-vaanam-tamil",
+     "status": "now_showing"
+    },
+    {
      "slug": "king-hindi",
      "title": "King",
      "rating": "R15",
@@ -634,15 +635,6 @@
      "language": "English",
      "releaseDate": null,
      "url": "https://www.ozonecinema.com/movies/pendulum-english",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "irandu-vaanam-tamil",
-     "title": "Irandu Vaanam",
-     "rating": "",
-     "language": "Tamil",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/irandu-vaanam-tamil",
      "status": "coming_soon"
     },
     {
@@ -1011,15 +1003,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "irandu-vaanam-tamil",
-     "title": "Irandu Vaanam",
-     "rating": "",
-     "language": "Tamil",
-     "releaseDate": null,
-     "url": "https://www.ozonecinema.com/movies/irandu-vaanam-tamil",
-     "status": "coming_soon"
-    },
-    {
      "slug": "frostbite-english",
      "title": "Frostbite",
      "rating": "R15",
@@ -1286,24 +1269,6 @@
    "name": "Cinescape 360",
    "films": [
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
      "rating": "",
@@ -1340,6 +1305,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
@@ -1373,6 +1347,15 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103109/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096404/",
      "status": "now_showing"
     }
    ]
@@ -1667,21 +1650,21 @@
    "name": "Cinescape Assima",
    "films": [
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
