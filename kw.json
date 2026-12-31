@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T13:54:55.087Z",
+ "updatedAt": "2026-12-31T23:10:09.423Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -1387,21 +1387,21 @@
    "name": "Cinescape Ajial",
    "films": [
     {
-     "slug": "2103109",
-     "title": "Athimanoharam",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103109/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103101",
      "title": "Irandu Vaanam",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103101/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103109",
+     "title": "Athimanoharam",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103109/",
      "status": "now_showing"
     }
    ]
@@ -1425,15 +1425,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2097128/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -1668,48 +1659,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097128",
-     "title": "King",
+     "slug": "2096915",
+     "title": "Chickenhare and the Secret of the Groundhog",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097128/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2104344",
-     "title": "The Night Driver",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2104344/",
+     "url": "https://elcinema.com/en/work/2096915/",
      "status": "now_showing"
     },
     {
@@ -1722,12 +1677,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2096915",
-     "title": "Chickenhare and the Secret of the Groundhog",
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096915/",
+     "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2104344",
+     "title": "The Night Driver",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2104344/",
      "status": "now_showing"
     },
     {
@@ -1746,6 +1719,24 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2098170/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     }
    ]

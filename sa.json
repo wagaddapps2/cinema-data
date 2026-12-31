@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-31T13:56:34.427Z",
+ "updatedAt": "2026-12-31T23:11:42.102Z",
  "territory": "SA",
  "cinemas": {
   "elcinema-sa": {
    "name": "Cinemas in Saudi Arabia",
    "films": [
+    {
+     "slug": "2104094",
+     "title": "Asareeri",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-01",
+     "url": "https://elcinema.com/en/work/2104094/",
+     "status": "now_showing"
+    },
     {
      "slug": "2100677",
      "title": "Mamsos",
@@ -21,6 +30,15 @@
      "language": "",
      "releaseDate": "2026-12-31",
      "url": "https://elcinema.com/en/work/2008356/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099951",
+     "title": "Pendulum",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-30",
+     "url": "https://elcinema.com/en/work/2099951/",
      "status": "now_showing"
     },
     {
@@ -42,12 +60,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2099951",
-     "title": "Pendulum",
+     "slug": "2097507",
+     "title": "Artificial",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-30",
-     "url": "https://elcinema.com/en/work/2099951/",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2097507/",
      "status": "now_showing"
     },
     {
@@ -69,15 +87,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098170/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2098162",
      "title": "Jumanji: Open World",
      "rating": "",
@@ -87,30 +96,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2098170/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103109",
      "title": "Athimanoharam",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2103109/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2002016",
-     "title": "Before Sunset",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2002016/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2018112",
-     "title": "Rain Man",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-10",
-     "url": "https://elcinema.com/en/work/2018112/",
      "status": "now_showing"
     },
     {
@@ -132,6 +132,24 @@
      "status": "now_showing"
     },
     {
+     "slug": "2002016",
+     "title": "Before Sunset",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2002016/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2018112",
+     "title": "Rain Man",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2018112/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
      "rating": "",
@@ -150,21 +168,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097394",
-     "title": "Focker In-Law",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097394/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-25",
      "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097394",
+     "title": "Focker In-Law",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2097394/",
      "status": "now_showing"
     },
     {
@@ -186,21 +204,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2101718",
-     "title": "You Can See Everything",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-11-18",
-     "url": "https://elcinema.com/en/work/2101718/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2095116",
      "title": "The Hunger Games: Sunrise on the Reaping",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-18",
      "url": "https://elcinema.com/en/work/2095116/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2101718",
+     "title": "You Can See Everything",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2101718/",
      "status": "now_showing"
     },
     {
@@ -264,24 +282,6 @@
      "language": "",
      "releaseDate": "2026-06-25",
      "url": "https://elcinema.com/en/work/2099377/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097744",
-     "title": "A Matter of Life and Death",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2025-12-08",
-     "url": "https://elcinema.com/en/work/2097744/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097214",
-     "title": "Living Large",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2025-11-08",
-     "url": "https://elcinema.com/en/work/2097214/",
      "status": "now_showing"
     },
     {
@@ -687,15 +687,6 @@
      "language": "",
      "releaseDate": "2027-08-20",
      "url": "https://elcinema.com/en/work/2104080/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2104094",
-     "title": "Asareeri",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-01-01",
-     "url": "https://elcinema.com/en/work/2104094/",
      "status": "coming_soon"
     },
     {

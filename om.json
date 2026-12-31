@@ -1,10 +1,28 @@
 {
- "updatedAt": "2026-12-31T13:56:38.205Z",
+ "updatedAt": "2026-12-31T23:11:45.639Z",
  "territory": "OM",
  "cinemas": {
   "elcinema-om": {
    "name": "Cinemas in Oman",
    "films": [
+    {
+     "slug": "2104094",
+     "title": "Asareeri",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-01",
+     "url": "https://elcinema.com/en/work/2104094/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103637",
+     "title": "Mysaa",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2103637/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103101",
      "title": "Irandu Vaanam",
@@ -12,6 +30,15 @@
      "language": "",
      "releaseDate": "2026-12-30",
      "url": "https://elcinema.com/en/work/2103101/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103109",
+     "title": "Athimanoharam",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2103109/",
      "status": "now_showing"
     },
     {
@@ -33,30 +60,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103109",
-     "title": "Athimanoharam",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2103109/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2103288/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103965",
-     "title": "Dada",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2103965/",
      "status": "now_showing"
     },
     {
@@ -507,15 +516,6 @@
      "language": "",
      "releaseDate": "2027-08-20",
      "url": "https://elcinema.com/en/work/2104080/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2104094",
-     "title": "Asareeri",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-01-01",
-     "url": "https://elcinema.com/en/work/2104094/",
      "status": "coming_soon"
     },
     {

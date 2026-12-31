@@ -1,10 +1,28 @@
 {
- "updatedAt": "2026-12-31T13:56:37.089Z",
+ "updatedAt": "2026-12-31T23:11:44.482Z",
  "territory": "BH",
  "cinemas": {
   "elcinema-bh": {
    "name": "Cinemas in Bahrain",
    "films": [
+    {
+     "slug": "2103637",
+     "title": "Mysaa",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-01",
+     "url": "https://elcinema.com/en/work/2103637/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2051308",
+     "title": "The King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2027-01-01",
+     "url": "https://elcinema.com/en/work/2051308/",
+     "status": "now_showing"
+    },
     {
      "slug": "2107303",
      "title": "Reality",
@@ -12,33 +30,6 @@
      "language": "",
      "releaseDate": "2026-12-31",
      "url": "https://elcinema.com/en/work/2107303/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2107359",
-     "title": "The Irony of Fate, or Enjoy Your Bath!",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-31",
-     "url": "https://elcinema.com/en/work/2107359/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2107358",
-     "title": "The Irony of Fate 2",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-31",
-     "url": "https://elcinema.com/en/work/2107358/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2099951",
-     "title": "Pendulum",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-30",
-     "url": "https://elcinema.com/en/work/2099951/",
      "status": "now_showing"
     },
     {
@@ -51,30 +42,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2099951",
+     "title": "Pendulum",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-30",
+     "url": "https://elcinema.com/en/work/2099951/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2098170",
      "title": "The Angry Birds Movie 3",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2098170/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2097128/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103109",
-     "title": "Athimanoharam",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2103109/",
      "status": "now_showing"
     },
     {
@@ -87,12 +69,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2098162",
      "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103109",
+     "title": "Athimanoharam",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2103109/",
      "status": "now_showing"
     },
     {
@@ -129,6 +129,15 @@
      "language": "",
      "releaseDate": "2026-11-11",
      "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095318",
+     "title": "The Cat in the Hat",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-04",
+     "url": "https://elcinema.com/en/work/2095318/",
      "status": "now_showing"
     },
     {
@@ -534,15 +543,6 @@
      "language": "",
      "releaseDate": "2027-08-20",
      "url": "https://elcinema.com/en/work/2104080/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2104094",
-     "title": "Asareeri",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-01-01",
-     "url": "https://elcinema.com/en/work/2104094/",
      "status": "coming_soon"
     },
     {
