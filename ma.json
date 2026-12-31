@@ -1,10 +1,28 @@
 {
- "updatedAt": "2026-12-31T05:04:33.934Z",
+ "updatedAt": "2026-12-31T13:56:41.376Z",
  "territory": "MA",
  "cinemas": {
   "elcinema-ma": {
    "name": "Cinemas in Morocco",
    "films": [
+    {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2104348",
+     "title": "All But My Mother",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-30",
+     "url": "https://elcinema.com/en/work/2104348/",
+     "status": "now_showing"
+    },
     {
      "slug": "2098170",
      "title": "The Angry Birds Movie 3",
@@ -12,33 +30,6 @@
      "language": "",
      "releaseDate": "2026-12-27",
      "url": "https://elcinema.com/en/work/2098170/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-16",
-     "url": "https://elcinema.com/en/work/2097036/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103900",
-     "title": "Al-Hiboush",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-16",
-     "url": "https://elcinema.com/en/work/2103900/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-02",
-     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -84,15 +75,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2102273/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2104348",
-     "title": "All But My Mother",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-30",
-     "url": "https://elcinema.com/en/work/2104348/",
      "status": "coming_soon"
     }
    ]

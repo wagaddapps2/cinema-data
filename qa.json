@@ -1,17 +1,26 @@
 {
- "updatedAt": "2026-12-31T05:04:29.824Z",
+ "updatedAt": "2026-12-31T13:56:35.881Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
    "name": "Cinemas in Qatar",
    "films": [
     {
-     "slug": "2104340",
-     "title": "Paradise Lost",
+     "slug": "2043996",
+     "title": "Kabali",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-31",
-     "url": "https://elcinema.com/en/work/2104340/",
+     "url": "https://elcinema.com/en/work/2043996/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103101",
+     "title": "Irandu Vaanam",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2103101/",
      "status": "now_showing"
     },
     {
@@ -24,12 +33,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2103101",
-     "title": "Irandu Vaanam",
+     "slug": "2104340",
+     "title": "Paradise Lost",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-31",
-     "url": "https://elcinema.com/en/work/2103101/",
+     "url": "https://elcinema.com/en/work/2104340/",
      "status": "now_showing"
     },
     {
@@ -51,6 +60,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2098162",
      "title": "Jumanji: Open World",
      "rating": "",
@@ -66,15 +84,6 @@
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2103109/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2097128/",
      "status": "now_showing"
     },
     {
@@ -105,12 +114,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097394",
-     "title": "Focker In-Law",
+     "slug": "2101650",
+     "title": "Monster Mia",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-11-25",
-     "url": "https://elcinema.com/en/work/2097394/",
+     "releaseDate": "2026-12-10",
+     "url": "https://elcinema.com/en/work/2101650/",
      "status": "now_showing"
     },
     {

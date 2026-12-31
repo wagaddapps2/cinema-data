@@ -1,19 +1,10 @@
 {
- "updatedAt": "2026-12-31T05:04:31.728Z",
+ "updatedAt": "2026-12-31T13:56:38.205Z",
  "territory": "OM",
  "cinemas": {
   "elcinema-om": {
    "name": "Cinemas in Oman",
    "films": [
-    {
-     "slug": "2103637",
-     "title": "Mysaa",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-31",
-     "url": "https://elcinema.com/en/work/2103637/",
-     "status": "now_showing"
-    },
     {
      "slug": "2103101",
      "title": "Irandu Vaanam",
@@ -21,6 +12,15 @@
      "language": "",
      "releaseDate": "2026-12-30",
      "url": "https://elcinema.com/en/work/2103101/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2097128/",
      "status": "now_showing"
     },
     {
@@ -42,15 +42,6 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2097128/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
      "rating": "",
@@ -60,21 +51,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103965",
      "title": "Dada",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2103965/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {

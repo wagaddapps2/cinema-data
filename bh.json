@@ -1,17 +1,35 @@
 {
- "updatedAt": "2026-12-31T05:04:30.674Z",
+ "updatedAt": "2026-12-31T13:56:37.089Z",
  "territory": "BH",
  "cinemas": {
   "elcinema-bh": {
    "name": "Cinemas in Bahrain",
    "films": [
     {
-     "slug": "2103101",
-     "title": "Irandu Vaanam",
+     "slug": "2107303",
+     "title": "Reality",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-30",
-     "url": "https://elcinema.com/en/work/2103101/",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2107303/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2107359",
+     "title": "The Irony of Fate, or Enjoy Your Bath!",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2107359/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2107358",
+     "title": "The Irony of Fate 2",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2107358/",
      "status": "now_showing"
     },
     {
@@ -24,21 +42,21 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103101",
+     "title": "Irandu Vaanam",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-30",
+     "url": "https://elcinema.com/en/work/2103101/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2098170",
      "title": "The Angry Birds Movie 3",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2098170/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103288",
-     "title": "Al Oyoon Al Sahera",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2103288/",
      "status": "now_showing"
     },
     {
@@ -51,21 +69,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2103109",
      "title": "Athimanoharam",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-23",
      "url": "https://elcinema.com/en/work/2103109/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103288",
+     "title": "Al Oyoon Al Sahera",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2103288/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -84,6 +111,24 @@
      "language": "",
      "releaseDate": "2026-12-15",
      "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-11",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
