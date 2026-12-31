@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-30T23:17:48.300Z",
+ "updatedAt": "2026-12-31T05:04:29.824Z",
  "territory": "QA",
  "cinemas": {
   "elcinema-qa": {
    "name": "Cinemas in Qatar",
    "films": [
+    {
+     "slug": "2104340",
+     "title": "Paradise Lost",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2104340/",
+     "status": "now_showing"
+    },
     {
      "slug": "2104093",
      "title": "2nd Miracle in Cell No. 7",
@@ -15,12 +24,39 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103101",
+     "title": "Irandu Vaanam",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2103101/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2107303",
+     "title": "Reality",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2107303/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2098170",
      "title": "The Angry Birds Movie 3",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2098170/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -42,12 +78,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
+     "slug": "2102003",
+     "title": "A Mouse Hunt for Christmas",
      "rating": "",
      "language": "",
-     "releaseDate": "2026-12-23",
-     "url": "https://elcinema.com/en/work/2098162/",
+     "releaseDate": "2026-12-20",
+     "url": "https://elcinema.com/en/work/2102003/",
      "status": "now_showing"
     },
     {
@@ -69,12 +105,30 @@
      "status": "now_showing"
     },
     {
+     "slug": "2097394",
+     "title": "Focker In-Law",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2097394/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2099110",
      "title": "Hexed",
      "rating": "",
      "language": "",
      "releaseDate": "2026-11-25",
      "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095116",
+     "title": "The Hunger Games: Sunrise on the Reaping",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-18",
+     "url": "https://elcinema.com/en/work/2095116/",
      "status": "now_showing"
     },
     {
@@ -93,6 +147,24 @@
      "language": "",
      "releaseDate": "2026-11-05",
      "url": "https://elcinema.com/en/work/2095318/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2095765",
+     "title": "Spider-Man: Brand New Day - Extended Footage",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-07-29",
+     "url": "https://elcinema.com/en/work/2095765/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098251",
+     "title": "Curly Burly",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-02-05",
+     "url": "https://elcinema.com/en/work/2098251/",
      "status": "now_showing"
     },
     {
@@ -228,15 +300,6 @@
      "language": "",
      "releaseDate": "2027-02-05",
      "url": "https://elcinema.com/en/work/2099545/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099731",
-     "title": "Victorian Psycho",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099731/",
      "status": "coming_soon"
     },
     {
@@ -429,15 +492,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2103637",
-     "title": "Mysaa",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103637/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2103866",
      "title": "Visitation",
      "rating": "",
@@ -534,15 +588,6 @@
      "language": "",
      "releaseDate": "2027-01-07",
      "url": "https://elcinema.com/en/work/2104095/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2104344",
-     "title": "The Night Driver",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2104344/",
      "status": "coming_soon"
     },
     {

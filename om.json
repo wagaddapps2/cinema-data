@@ -1,10 +1,19 @@
 {
- "updatedAt": "2026-12-30T23:17:49.434Z",
+ "updatedAt": "2026-12-31T05:04:31.728Z",
  "territory": "OM",
  "cinemas": {
   "elcinema-om": {
    "name": "Cinemas in Oman",
    "films": [
+    {
+     "slug": "2103637",
+     "title": "Mysaa",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-31",
+     "url": "https://elcinema.com/en/work/2103637/",
+     "status": "now_showing"
+    },
     {
      "slug": "2103101",
      "title": "Irandu Vaanam",
@@ -12,15 +21,6 @@
      "language": "",
      "releaseDate": "2026-12-30",
      "url": "https://elcinema.com/en/work/2103101/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2097128/",
      "status": "now_showing"
     },
     {
@@ -42,6 +42,15 @@
      "status": "now_showing"
     },
     {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2097128/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2103288",
      "title": "Al Oyoon Al Sahera",
      "rating": "",
@@ -60,12 +69,48 @@
      "status": "now_showing"
     },
     {
+     "slug": "2103965",
+     "title": "Dada",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-23",
+     "url": "https://elcinema.com/en/work/2103965/",
+     "status": "now_showing"
+    },
+    {
      "slug": "2097036",
      "title": "Avengers: Doomsday",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-16",
      "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-15",
+     "url": "https://elcinema.com/en/work/2096404/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2099110",
+     "title": "Hexed",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-25",
+     "url": "https://elcinema.com/en/work/2099110/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-11-11",
+     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     },
     {
@@ -201,15 +246,6 @@
      "language": "",
      "releaseDate": "2027-02-05",
      "url": "https://elcinema.com/en/work/2099545/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2099731",
-     "title": "Victorian Psycho",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2099731/",
      "status": "coming_soon"
     },
     {
@@ -402,15 +438,6 @@
      "status": "coming_soon"
     },
     {
-     "slug": "2103637",
-     "title": "Mysaa",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103637/",
-     "status": "coming_soon"
-    },
-    {
      "slug": "2103866",
      "title": "Visitation",
      "rating": "",
@@ -507,15 +534,6 @@
      "language": "",
      "releaseDate": "2027-01-07",
      "url": "https://elcinema.com/en/work/2104095/",
-     "status": "coming_soon"
-    },
-    {
-     "slug": "2104344",
-     "title": "The Night Driver",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2104344/",
      "status": "coming_soon"
     },
     {
