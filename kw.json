@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T14:31:09.344Z",
+ "updatedAt": "2027-01-01T23:15:37.261Z",
  "territory": "KW",
  "cinemas": {
   "vox-kw": {
@@ -8,7 +8,7 @@
     {
      "slug": "avengers-doomsday-infinity-vision",
      "title": "Avengers: Doomsday (Infinity Vision)",
-     "rating": "PG12",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
      "status": "now_showing"
@@ -16,7 +16,7 @@
     {
      "slug": "avengers-doomsday",
      "title": "Avengers: Doomsday",
-     "rating": "PG12",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/avengers-doomsday",
      "status": "now_showing"
@@ -24,7 +24,7 @@
     {
      "slug": "jumanji-open-world",
      "title": "Jumanji: Open World",
-     "rating": "PG12",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/jumanji-open-world",
      "status": "now_showing"
@@ -32,7 +32,7 @@
     {
      "slug": "dune-part-three",
      "title": "Dune: Part Three",
-     "rating": "R15",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/dune-part-three",
      "status": "now_showing"
@@ -40,7 +40,7 @@
     {
      "slug": "king-hindi",
      "title": "King",
-     "rating": "R15",
+     "rating": "18TC",
      "language": "Hindi",
      "url": "https://kwt.voxcinemas.com/movies/king-hindi",
      "status": "now_showing"
@@ -64,7 +64,7 @@
     {
      "slug": "hadoota-arabic",
      "title": "Hadoota",
-     "rating": "PG12",
+     "rating": "18TC",
      "language": "Arabic",
      "url": "https://kwt.voxcinemas.com/movies/hadoota-arabic",
      "status": "now_showing"
@@ -80,7 +80,7 @@
     {
      "slug": "hexed",
      "title": "Hexed",
-     "rating": "PG",
+     "rating": "18TC",
      "language": "English",
      "url": "https://kwt.voxcinemas.com/movies/hexed",
      "status": "now_showing"
@@ -1507,39 +1507,21 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103101/",
      "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
     }
    ]
   },
   "cinescape-3101210": {
    "name": "Cinescape Avenues",
    "films": [
-    {
-     "slug": "2098162",
-     "title": "Jumanji: Open World",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098162/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2103288",
-     "title": "Al Oyoon Al Sahera",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103288/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2104344",
-     "title": "The Night Driver",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2104344/",
-     "status": "now_showing"
-    },
     {
      "slug": "2096404",
      "title": "Dune: Part Three",
@@ -1550,21 +1532,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2100998",
-     "title": "Hadoota",
+     "slug": "2098162",
+     "title": "Jumanji: Open World",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097036/",
+     "url": "https://elcinema.com/en/work/2098162/",
      "status": "now_showing"
     },
     {
@@ -1577,12 +1550,12 @@
      "status": "now_showing"
     },
     {
-     "slug": "2104340",
-     "title": "Paradise Lost",
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2104340/",
+     "url": "https://elcinema.com/en/work/2097036/",
      "status": "now_showing"
     },
     {
@@ -1602,20 +1575,6 @@
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2103109/",
      "status": "now_showing"
-    }
-   ]
-  },
-  "cinescape-3101339": {
-   "name": "Cinescape 1954 Film House",
-   "films": [
-    {
-     "slug": "2097036",
-     "title": "Avengers: Doomsday",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097036/",
-     "status": "now_showing"
     },
     {
      "slug": "2103288",
@@ -1627,12 +1586,44 @@
      "status": "now_showing"
     },
     {
-     "slug": "2098170",
-     "title": "The Angry Birds Movie 3",
+     "slug": "2104344",
+     "title": "The Night Driver",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2098170/",
+     "url": "https://elcinema.com/en/work/2104344/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2100998",
+     "title": "Hadoota",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2104340",
+     "title": "Paradise Lost",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2104340/",
+     "status": "now_showing"
+    }
+   ]
+  },
+  "cinescape-3101339": {
+   "name": "Cinescape 1954 Film House",
+   "films": [
+    {
+     "slug": "2103288",
+     "title": "Al Oyoon Al Sahera",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103288/",
      "status": "now_showing"
     },
     {
@@ -1642,6 +1633,24 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2098162/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097036",
+     "title": "Avengers: Doomsday",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2097036/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2098170",
+     "title": "The Angry Birds Movie 3",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2098170/",
      "status": "now_showing"
     }
    ]
@@ -1659,21 +1668,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2096915",
-     "title": "Chickenhare and the Secret of the Groundhog",
+     "slug": "2097128",
+     "title": "King",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096915/",
+     "url": "https://elcinema.com/en/work/2097128/",
      "status": "now_showing"
     },
     {
-     "slug": "2103288",
-     "title": "Al Oyoon Al Sahera",
+     "slug": "2100998",
+     "title": "Hadoota",
      "rating": "",
      "language": "",
      "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2103288/",
+     "url": "https://elcinema.com/en/work/2100998/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096404",
+     "title": "Dune: Part Three",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096404/",
      "status": "now_showing"
     },
     {
@@ -1686,21 +1704,30 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2097128/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2104344",
      "title": "The Night Driver",
      "rating": "",
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2104344/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2103288",
+     "title": "Al Oyoon Al Sahera",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2103288/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2096915",
+     "title": "Chickenhare and the Secret of the Groundhog",
+     "rating": "",
+     "language": "",
+     "releaseDate": null,
+     "url": "https://elcinema.com/en/work/2096915/",
      "status": "now_showing"
     },
     {
@@ -1719,24 +1746,6 @@
      "language": "",
      "releaseDate": null,
      "url": "https://elcinema.com/en/work/2098170/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2096404",
-     "title": "Dune: Part Three",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2096404/",
-     "status": "now_showing"
-    },
-    {
-     "slug": "2100998",
-     "title": "Hadoota",
-     "rating": "",
-     "language": "",
-     "releaseDate": null,
-     "url": "https://elcinema.com/en/work/2100998/",
      "status": "now_showing"
     }
    ]

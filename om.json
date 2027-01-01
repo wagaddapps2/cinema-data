@@ -1,19 +1,10 @@
 {
- "updatedAt": "2027-01-01T14:32:44.567Z",
+ "updatedAt": "2027-01-01T23:17:17.603Z",
  "territory": "OM",
  "cinemas": {
   "elcinema-om": {
    "name": "Cinemas in Oman",
    "films": [
-    {
-     "slug": "2104094",
-     "title": "Asareeri",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2027-01-01",
-     "url": "https://elcinema.com/en/work/2104094/",
-     "status": "now_showing"
-    },
     {
      "slug": "2103637",
      "title": "Mysaa",
@@ -42,21 +33,21 @@
      "status": "now_showing"
     },
     {
-     "slug": "2097128",
-     "title": "King",
-     "rating": "",
-     "language": "",
-     "releaseDate": "2026-12-24",
-     "url": "https://elcinema.com/en/work/2097128/",
-     "status": "now_showing"
-    },
-    {
      "slug": "2098170",
      "title": "The Angry Birds Movie 3",
      "rating": "",
      "language": "",
      "releaseDate": "2026-12-24",
      "url": "https://elcinema.com/en/work/2098170/",
+     "status": "now_showing"
+    },
+    {
+     "slug": "2097128",
+     "title": "King",
+     "rating": "",
+     "language": "",
+     "releaseDate": "2026-12-24",
+     "url": "https://elcinema.com/en/work/2097128/",
      "status": "now_showing"
     },
     {
